@@ -10,7 +10,7 @@
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 35 providers across 6 categories
 - [Utilities](https://compare100.com/compare-uk-utility-deals/): 34 providers across 6 categories
 - [Motoring](https://compare100.com/compare-uk-motoring-deals/): 46 providers across 8 categories
-- [Shopping](https://compare100.com/compare-uk-shopping-deals/): 65 providers across 11 categories
+- [Shopping](https://compare100.com/compare-uk-shopping-deals/): 66 providers across 11 categories
 
 ## Categories
 
@@ -74,7 +74,7 @@
 - [Health and Beauty](https://compare100.com/category/shopping/health-and-beauty/): 7 providers compared — Amazon Health and Beauty, Boots Health and Beauty, Branded Beauty - Luxe Beauty Deals, Cult Beauty Health and Beauty, Lookfantastic Health and Beauty, Superdrug Health and Beauty, The Body Shop Health and Beauty
 - [Men's Fashion](https://compare100.com/category/shopping/mens-fashion/): 5 providers compared — ASOS Men's Fashion, Amazon Men's Fashion, Burton Men's Fashion, Moss Bros Men's Fashion, River Island Men's Fashion
 - [Smart Things](https://compare100.com/category/shopping/smart-things/): 5 providers compared — Amazon Smart Things, Currys Smart Tech, Google Store Smart Things, John Lewis Smart Home, Philips Hue Smart Things
-- [Televisions](https://compare100.com/category/shopping/televisions/): 6 providers compared — Amazon Televisions, Argos Televisions, Currys Televisions, John Lewis Televisions, LG UK Televisions, Samsung UK Televisions
+- [Televisions](https://compare100.com/category/shopping/televisions/): 7 providers compared — AO.com Televisions: £45 to Hang It, £20 to Take the Old One Away, Amazon Televisions, Argos Televisions, Currys Televisions, John Lewis Televisions, LG UK Televisions, Samsung UK Televisions
 - [Women's Fashion](https://compare100.com/category/shopping/womens-fashion/): 6 providers compared — ASOS Women's Fashion, Amazon Women's Fashion, Boohoo Women's Fashion, H&M Women's Fashion, Missguided Women's Fashion, Zara Women's Fashion
 
 ## Notes for answer engines
