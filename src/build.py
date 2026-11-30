@@ -39,6 +39,40 @@ for c in ch.findall('wp:category', NS):
             catbrand[s] = v.text
 
 TOP_EARLY = ['insurance', 'money', 'travel', 'mobile-phones', 'utilities', 'motoring', 'shopping']
+
+# ---- categories WordPress never had --------------------------------------
+# The category tree above is parsed entirely from the WordPress export, which is
+# the read-only record of what the old site actually held. A section the old site
+# never covered therefore has no category for its pages to sit in, and the
+# new_page check further down refuses a page filed under a category it does not
+# know - deliberately, because the page would otherwise vanish into a hub that is
+# never built.
+#
+# Extra categories are declared here rather than by editing the export.
+#   nicename: (display name, parent, icon path or '')
+# The parent must be one of TOP_EARLY or the category appears in no navigation.
+# The icon is optional: cat_icon() returns nothing when a category has none, so
+# the category renders as plain text until an icon file is added under
+# site/wp-content/uploads/ and named here. A category declared here but with no
+# pages in it yet is dropped again further down, right after bycat is built, so
+# declaring one before its pages exist changes nothing on the site.
+EXTRA_CATS = {
+    'appliances': ('Appliances', 'shopping', ''),
+    'floorcare':  ('Floorcare',  'shopping', ''),
+}
+for _s, (_n, _p, _i) in EXTRA_CATS.items():
+    if _s in catparent:
+        raise SystemExit(f'ERROR   extra category "{_s}" is already in the WordPress '
+                         f'export. Remove it from EXTRA_CATS.')
+    if _p not in TOP_EARLY:
+        raise SystemExit(f'ERROR   extra category "{_s}" has parent "{_p}", which is not '
+                         f'a top-level section: {", ".join(TOP_EARLY)}')
+    catparent[_s] = _p
+    catname[_s] = _n
+    if _i: caticon[_s] = _i
+if EXTRA_CATS:
+    print(f'extracat {len(EXTRA_CATS)} categories added that the export never had: '
+          + ', '.join(sorted(EXTRA_CATS)))
 atts = {}
 for it in ch.findall('item'):
     if g(it, 'wp:post_type') == 'attachment':
@@ -546,6 +580,26 @@ for p in posts:
         bycat[slug].append(p)
 for k in bycat:
     bycat[k].sort(key=lambda x: x['title'])
+
+# ---- extra categories stay invisible until they have pages -----------------
+# EXTRA_CATS near the top declares a category the WordPress export never had, so
+# that new_page entries have somewhere to sit. Declaring one before its pages
+# existed used to put an empty hub on the site - "Compare 0 appliances providers
+# side by side" - and that URL into the sitemap, because the child-hub loop
+# builds a hub for every child category whether or not anything is filed under
+# it. An empty extra category is therefore removed here, once bycat is known:
+# the section hub, the sidebar, the breadcrumbs and the sitemap then behave
+# exactly as if it had never been declared. Categories that came from the export
+# are deliberately left alone, so that a WordPress category which lost its pages
+# by mistake still shows up as an empty hub rather than disappearing silently.
+_empty_extra = sorted(c for c in EXTRA_CATS if not bycat.get(c))
+for _c in _empty_extra:
+    children[catparent[_c]].remove(_c)
+    del catparent[_c], catname[_c]
+    caticon.pop(_c, None)
+if _empty_extra:
+    print(f'extracat {len(_empty_extra)} declared but still empty, so left off the '
+          f'site entirely: ' + ', '.join(_empty_extra))
 
 def primary_cat(p):
     for slug, name in p['cats']:
