@@ -10,7 +10,7 @@
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 35 providers across 6 categories
 - [Utilities](https://compare100.com/compare-uk-utility-deals/): 34 providers across 6 categories
 - [Motoring](https://compare100.com/compare-uk-motoring-deals/): 46 providers across 8 categories
-- [Shopping](https://compare100.com/compare-uk-shopping-deals/): 67 providers across 12 categories
+- [Shopping](https://compare100.com/compare-uk-shopping-deals/): 68 providers across 13 categories
 
 ## Categories
 
@@ -69,6 +69,7 @@
 - [Children's Fashion](https://compare100.com/category/shopping/childrens-fashion/): 6 providers compared — Amazon Children's Fashion, Gap Kids Children's Fashion, JoJo Maman Bébé Children's Fashion, Marks & Spencer Children's Fashion, Next Children's Fashion, Vertbaudet Children's Fashion
 - [Computers](https://compare100.com/category/shopping/computers/): 5 providers compared — Amazon Computers, Dell UK Computers, Ebuyer Computers, HP UK Computers, Lenovo UK Computers
 - [Fitness & Wearables](https://compare100.com/category/shopping/fitness-and-wearables/): 6 providers compared — Amazon Fitness & Wearables, Apple Watch Fitness & Wearables, Fitbit Fitness & Wearables, Garmin Fitness & Wearables, Polar Fitness & Wearables, Samsung Wearables Fitness & Wearables
+- [Floorcare](https://compare100.com/category/shopping/floorcare/): 1 providers compared — AO.com Floorcare: Free to Send Back, Unless You Have Actually Used It
 - [Furniture](https://compare100.com/category/shopping/furniture/): 6 providers compared — Amazon Furniture, Dunelm Furniture, Habitat Furniture, IKEA Furniture, Made.com Furniture, Wayfair Furniture
 - [Gaming and Accessories](https://compare100.com/category/shopping/gaming-and-accessories/): 7 providers compared — Amazon Gaming and Accessories, Argos Gaming and Accessories, Currys Gaming and Accessories, GAME Gaming and Accessories, Game Over Bean Bags – Gaming Seating for Comfort & Support, Logitech G Gaming and Accessories, Razer Gaming and Accessories
 - [Groceries](https://compare100.com/category/shopping/groceries/): 6 providers compared — Amazon Groceries, Asda Groceries, Ocado Groceries, Sainsbury's Groceries, Tesco Groceries, Waitrose Groceries
