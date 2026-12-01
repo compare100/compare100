@@ -27691,7 +27691,7 @@
    },
    {
     "label": "Credit",
-    "value": "NewDay Ltd lends and AO Retail Limited brokers. Buy now pay later on products “costing £200 or more”, paying nothing for 6 or 12 months; instalments over “24, 36 or 48 months”; no deposits. No representative APR is printed"
+    "value": "“29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, lent by NewDay Ltd with AO Retail Limited as broker. Buy now pay later on products “costing £200 or more”; instalments over “24, 36 or 48 months”; no deposits"
    },
    {
     "label": "Membership returns",
@@ -27729,8 +27729,8 @@
     "html": "<p>AO states its returns policy in three places and gets three different answers. The returns page is the generous one, and it is headed “Free 100 Day Returns”. Its rule reads: “If you want to return an item, just let us know within 100 days of delivery and you can get it back to us in a number of ways, completely free of charge.” Larger items are collected by AO's own drivers at no charge. Smaller ones can go back through Drop at Shop, which the page calls “totally free!”. And “Selected TV &amp; entertainment, computing, smart tech, gardening and DIY products” can go back through DPD and CollectPlus, where AO says “Don't worry though, it's all still free!”</p><p>AO's general terms say something narrower and older sounding: tell AO “within 30 days to receive a refund of the cost of the product”, alongside the statutory “14-day cooling-off period for distance (e.g. online) sales”. Those same terms say “Our charges for collecting any items you would like to return are shown on our Returns page”. The returns page shows no charges. Read on 30 November 2026 it contains no pound sign anywhere, and says collection is free three separate times.</p><p>Then the membership terms sell “an extended period of 100 days from delivery to return your product” as a benefit of paying an annual fee, which is the same hundred days the public returns page already gives to everybody who has paid nothing. Three AO pages, one promise, and 70 days between the best version and the worst. The returns page is the one to hold AO to, because it is the most specific and the most recently written, but it is worth having it open rather than trusting the terms.</p><p>What the returns page adds, and what matters far more on a television than the number of days, is a condition. “We'll give you a full refund if it's unused, including delivery costs.” And: “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” AO is explicit that you may open the box, saying “We're happy for you to unpack the item and inspect it properly”, but a television you have sat and watched is a used television. If AO has wall-mounted it for £45, it is an installed one, and AO adds that it is not “under any obligation to refund any charges for services that have already been performed”.</p><p>Two more television-specific details sit in the small print. TV and entertainment products are on the list AO “can't exchange”, so an unwanted set is refunded rather than swapped. And the Drop at Shop size bands rule out most televisions: the largest band AO accepts is “Large (20kg) - max length 100cm, max width 50cm, max depth 50cm - e.g. coffee machine, 28” TV”. A 28-inch set is the biggest television AO expects anybody to carry into a shop. Anything larger goes back on an AO van, which the returns page says costs nothing.</p>"
    },
    {
-    "heading": "The finance page names the lender but not the rate",
-    "html": "<p>AO brokers credit rather than lending it: “Credit is provided by NewDay Ltd. AO Retail Limited acts as a credit broker for NewDay Ltd on an exclusive basis and is not a lender.” Three shapes of credit are described. Buy now pay later means you “pay nothing for 6 or 12 months, depending on which option you are offered”. There is a 0% instalment plan, described without a term length. And standard instalment plans “spread the cost of the appliance and interest over 24, 36 or 48 months”.</p><p>The floors are printed. Buy now pay later “is only offered on products costing £200 or more”, and the same £200 minimum applies to instalment plans, which on AO's own television range rules credit out at the cheaper end. Flexible Credit has “no minimum spend”. Deposits are not an option: “deposits and split payments … can't be taken”. The minimum monthly payment is “the higher of either £5” or the contractual amount.</p><p>What the page does not print is a representative APR. For a 48-month plan carrying interest, the rate is the number that matters most, and on the finance FAQ page read on 30 November 2026 it is absent. Anyone considering the 24, 36 or 48-month plans should get the APR and the total amount payable in writing from the credit agreement before signing, because nothing on AO's own FAQ page allows the cost of borrowing to be worked out in advance.</p>"
+    "heading": "29.9% APR, printed at the foot of the page rather than on the finance page",
+    "html": "<p>AO brokers credit rather than lending it: “Credit is provided by NewDay Ltd. AO Retail Limited acts as a credit broker for NewDay Ltd on an exclusive basis and is not a lender.” Three shapes of credit are described. Buy now pay later means you “pay nothing for 6 or 12 months, depending on which option you are offered”. There is a 0% instalment plan, described without a term length. And standard instalment plans “spread the cost of the appliance and interest over 24, 36 or 48 months”.</p><p>The floors are printed. Buy now pay later “is only offered on products costing £200 or more”, and the same £200 minimum applies to instalment plans, which on AO's own television range rules credit out at the cheaper end. Flexible Credit has “no minimum spend”. Deposits are not an option: “deposits and split payments … can't be taken”. The minimum monthly payment is “the higher of either £5” or the contractual amount.</p><p>The rate is published, though not where anyone would look for it. AO's finance FAQ carries no representative APR at all. The figure sits instead in a block at the foot of AO's category pages, headed “AO Finance Representative example”, and it reads “29.9% APR Representative (variable)”, “29.9% PA Purchase rate (variable)” and “£1,200 Assumed credit limit”, with the note that “Credit is provided by NewDay Ltd who will determine your APR, credit limit and available offers.” The company details are in the same footer: NewDay Ltd of 7 Handyside Street, London, N1C 4DA, with both NewDay and AO Retail Limited “authorised and regulated by the Financial Conduct Authority”.</p><p>29.9% is the going rate for this kind of retail credit rather than an outlier. Currys quotes exactly the same figure, 29.9% APR representative on an assumed £1,200 limit, through a different lender. What differs between the two is that Currys also publishes interest-free terms of 12, 24 and 36 months and a 9.9% purchase rate over 48 months, where AO describes a 0% instalment plan without saying how long it runs. So on a television bought over 48 months with interest, 29.9% is the number to work from, and the total amount payable still has to come from the credit agreement itself.</p>"
    },
    {
     "heading": "The old television goes to a plant AO owns",
@@ -27754,7 +27754,7 @@
    "Northern Ireland pays £32, cannot pick a delivery date online, and is barred from the membership whose main benefit is free delivery.",
    "The island postcodes, from the Hebrides and Shetland to the Isles of Scilly, are told only that “delivery fees may be higher”, with no figure anywhere.",
    "The membership fee is not printed on the membership terms page, which also gives no trial length and leaves its own cooling-off section without a number, yet the membership renews automatically each year and can only be cancelled by telephone on 0161 235 0563.",
-   "No representative APR appears on AO's finance FAQ page, even though the instalment plans run to 48 months and carry interest.",
+   "The representative APR, “29.9% APR Representative (variable)”, is printed in a footer block on category pages and not on AO's finance FAQ, which is where anyone comparing credit would actually look.",
    "A television you have actually watched is not returnable in full: “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item”, and a set AO has wall-mounted counts as installed.",
    "Three AO pages disagree about the returns window. The returns page says 100 days free for everybody, the general terms still say 30 days and refer to collection charges the returns page does not print, and the membership sells the same 100 days as a paid benefit.",
    "The only cover quoted on a television is the manufacturer's, “a minimum of 1 year”. AO adds nothing of its own to that."
@@ -27791,7 +27791,7 @@
    },
    {
     "q": "Is AO's credit worth using on a television?",
-    "a": "<p>It depends on a number AO does not publish. Credit comes from NewDay Ltd, with “AO Retail Limited acts as a credit broker for NewDay Ltd on an exclusive basis and is not a lender”. Buy now pay later lets you “pay nothing for 6 or 12 months”, and both that and the instalment plans are “only offered on products costing £200 or more”. Standard instalment plans “spread the cost of the appliance and interest over 24, 36 or 48 months”, and the minimum monthly payment is “the higher of either £5” or the contractual amount. Deposits and split payments cannot be taken. No representative APR appears on AO's finance FAQ page, so on any interest-bearing plan ask for the APR and the total amount payable in writing before you sign.</p>"
+    "a": "<p>It depends on a number AO does not publish. Credit comes from NewDay Ltd, with “AO Retail Limited acts as a credit broker for NewDay Ltd on an exclusive basis and is not a lender”. Buy now pay later lets you “pay nothing for 6 or 12 months”, and both that and the instalment plans are “only offered on products costing £200 or more”. Standard instalment plans “spread the cost of the appliance and interest over 24, 36 or 48 months”, and the minimum monthly payment is “the higher of either £5” or the contractual amount. Deposits and split payments cannot be taken. The representative rate is “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, printed in a footer block on AO's category pages rather than on the finance FAQ. On any interest-bearing plan, still ask for the total amount payable in writing before you sign.</p>"
    }
   ]
  },
@@ -27907,7 +27907,7 @@
    },
    {
     "heading": "What the guarantee covers once the installer has gone",
-    "html": "<p>Nothing AO sells carries a retailer guarantee on top of the maker's. The terms are explicit: “your manufacturer warranty will usually cover you for a minimum of 1 year for repairs, including parts and labour”, with some manufacturers offering up to 10 years and all of it limited to domestic use. On an appliance expected to last a decade, one year is the floor to plan around unless the manufacturer says otherwise in writing.</p><p>On returns, three AO pages give three different answers, and the difference is worth 70 days. AO's returns page is headed “Free 100 Day Returns” and says “If you want to return an item, just let us know within 100 days of delivery and you can get it back to us in a number of ways, completely free of charge”, with its own drivers collecting larger items at no charge. AO's general terms say something narrower: tell AO “within 30 days to receive a refund of the cost of the product”, and “Our charges for collecting any items you would like to return are shown on our Returns page”, which prints no charges at all and no pound sign anywhere. The membership terms then offer “an extended period of 100 days from delivery to return your product” as a paid benefit, which is the same 100 days the returns page already gives everybody.</p><p>The returns page is the one to rely on, because it is the most specific and the most recent-sounding, but the condition that actually bites on an appliance is not the window. It is this: “We'll give you a full refund if it's unused, including delivery costs”, and “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” Once the installer has connected a washing machine and run a test cycle, the appliance has been installed. AO also says it is not “under any obligation to refund any charges for services that have already been performed”, and that selecting additional services within the 100 days means “your cancellation rights will have been waived”. The £115 integrated fitting, on that reading, is spent the moment it is done. Refunds arrive within 14 days of collection or drop-off.</p><p>Membership adds free delivery on any date you choose including next day, and free Unpack and Remove &amp; Recycle, which on an appliance purchase is £25 of services. The membership terms do not print the annual fee anywhere, give no trial length, and leave the length of their own cooling-off period blank under a heading that promises it. Cancellation is by telephone only, on 0161 235 0563, effective “from the anniversary of your last payment”, with the membership renewing automatically each year. Northern Ireland customers “are not eligible to become members”.</p><p>Credit comes from NewDay Ltd, with AO Retail Limited acting as credit broker. Buy now pay later is “only offered on products costing £200 or more” and lets you “pay nothing for 6 or 12 months”. Instalment plans run “over 24, 36 or 48 months”, the minimum monthly payment is “the higher of either £5” or the contractual amount, and deposits cannot be taken. No representative APR appears on the finance FAQ, so on any interest-bearing plan the rate and the total amount payable have to come from the credit agreement itself.</p>"
+    "html": "<p>Nothing AO sells carries a retailer guarantee on top of the maker's. The terms are explicit: “your manufacturer warranty will usually cover you for a minimum of 1 year for repairs, including parts and labour”, with some manufacturers offering up to 10 years and all of it limited to domestic use. On an appliance expected to last a decade, one year is the floor to plan around unless the manufacturer says otherwise in writing.</p><p>On returns, three AO pages give three different answers, and the difference is worth 70 days. AO's returns page is headed “Free 100 Day Returns” and says “If you want to return an item, just let us know within 100 days of delivery and you can get it back to us in a number of ways, completely free of charge”, with its own drivers collecting larger items at no charge. AO's general terms say something narrower: tell AO “within 30 days to receive a refund of the cost of the product”, and “Our charges for collecting any items you would like to return are shown on our Returns page”, which prints no charges at all and no pound sign anywhere. The membership terms then offer “an extended period of 100 days from delivery to return your product” as a paid benefit, which is the same 100 days the returns page already gives everybody.</p><p>The returns page is the one to rely on, because it is the most specific and the most recent-sounding, but the condition that actually bites on an appliance is not the window. It is this: “We'll give you a full refund if it's unused, including delivery costs”, and “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” Once the installer has connected a washing machine and run a test cycle, the appliance has been installed. AO also says it is not “under any obligation to refund any charges for services that have already been performed”, and that selecting additional services within the 100 days means “your cancellation rights will have been waived”. The £115 integrated fitting, on that reading, is spent the moment it is done. Refunds arrive within 14 days of collection or drop-off.</p><p>Membership adds free delivery on any date you choose including next day, and free Unpack and Remove &amp; Recycle, which on an appliance purchase is £25 of services. The membership terms do not print the annual fee anywhere, give no trial length, and leave the length of their own cooling-off period blank under a heading that promises it. Cancellation is by telephone only, on 0161 235 0563, effective “from the anniversary of your last payment”, with the membership renewing automatically each year. Northern Ireland customers “are not eligible to become members”.</p><p>Credit comes from NewDay Ltd, with AO Retail Limited acting as credit broker. Buy now pay later is “only offered on products costing £200 or more” and lets you “pay nothing for 6 or 12 months”. Instalment plans run “over 24, 36 or 48 months”, the minimum monthly payment is “the higher of either £5” or the contractual amount, and deposits cannot be taken. The representative rate is not on the finance FAQ at all: it sits in a block at the foot of AO's category pages headed “AO Finance Representative example”, reading “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”. That is the same headline rate Currys quotes through a different lender, so on an interest-bearing plan 29.9% is the figure to work from, with the total amount payable coming from the credit agreement itself.</p>"
    }
   ],
   "pros": [
@@ -28122,7 +28122,7 @@
    },
    {
     "q": "Can I pay monthly for a vacuum cleaner from AO?",
-    "a": "<p>Usually not. AO's finance FAQ says buy now pay later “is only offered on products costing £200 or more” and applies the same £200 minimum to instalment plans, and a large part of any floorcare range sits below that. Where finance does apply, credit comes from NewDay Ltd with AO Retail Limited acting as a credit broker, buy now pay later means paying “nothing for 6 or 12 months”, instalment plans run “over 24, 36 or 48 months”, deposits cannot be taken and the minimum monthly payment is “the higher of either £5” or the contractual amount. No representative APR appears on the page, so on any interest-bearing plan ask for the rate and the total amount payable before signing.</p>"
+    "a": "<p>Usually not. AO's finance FAQ says buy now pay later “is only offered on products costing £200 or more” and applies the same £200 minimum to instalment plans, and a large part of any floorcare range sits below that. Where finance does apply, credit comes from NewDay Ltd with AO Retail Limited acting as a credit broker, buy now pay later means paying “nothing for 6 or 12 months”, instalment plans run “over 24, 36 or 48 months”, deposits cannot be taken and the minimum monthly payment is “the higher of either £5” or the contractual amount. The representative rate is not on the finance FAQ but in a footer block on AO's category pages, reading “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”. On a machine costing a couple of hundred pounds that rate makes paying outright the obvious choice.</p>"
    },
    {
     "q": "What guarantee comes with a vacuum cleaner from AO?",
@@ -28948,6 +28948,497 @@
    {
     "q": "Is the £39.99 the same as AO's other membership?",
     "a": "<p>No, and they are easy to confuse. The £39.99 is AO Mobile's annual fee, and AO prints it on the AO Mobile pages. AO's other membership, which gives free delivery on any chosen date, free Unpack, free Remove &amp; Recycle and a 100-day return window across the site, does not print its annual fee anywhere on its own terms page, gives no trial length and leaves its own cooling-off section without a number. What the two do have in common is the benefit list: the AO Mobile membership is described as bringing “member-only savings, free delivery, free Unpack, Remove &amp; Recycle” as well. If you are quoted a membership price, check which membership is being sold.</p>"
+   }
+  ]
+ },
+ {
+  "slug": "ao-com-computers",
+  "new_page": true,
+  "title": "AO.com Computers: A Free Set-Up Service You Cannot Add to the Basket",
+  "meta_title": "AO.com Computers: Free Set-Up, and No Exchanges",
+  "meta_description": "AO advertises a free laptop set-up service that does not appear on its laptop pages, and computing is one of the few things AO says it cannot exchange.",
+  "checked": "30 November 2026",
+  "date": "2026-11-30",
+  "logo": "",
+  "offer_url": "https://mention-me.com/m/ol/xy1qejsb-andrew-king",
+  "btn": "See AO's computing range",
+  "cats": [
+   [
+    "computers",
+    "Computers"
+   ]
+  ],
+  "disclosure": "the link on this page is our own ao.com refer-a-friend link rather than an affiliate link, so if you order through it AO may give us a referral reward. It costs you nothing extra. Every figure below was read from AO's own pages on 30 November 2026, including two places where AO's own pages disagree with each other.",
+  "headline": {
+   "label": "Changing your mind on a computer",
+   "value": "Refund only. Computing is on AO's own list of things it “can't exchange”, and a used machine is capped at “up to 50%”"
+  },
+  "key_facts": [
+   {
+    "label": "No exchanges on computing",
+    "value": "AO lists the categories it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”. A computer can be refunded, not swapped"
+   },
+   {
+    "label": "The free set-up service",
+    "value": "AO's installation page lists a “Free Laptop Set-up Service”: “Our experts will set up your new Windows laptop, so you don't have to.” Nothing else about it is stated"
+   },
+   {
+    "label": "Where it is not",
+    "value": "No set-up, data transfer or installation line appeared on the AO laptop and desktop product pages read on 30 November 2026, unlike the priced service lines on a television page"
+   },
+   {
+    "label": "Guarantee",
+    "value": "“Manufacturer Warranty 1 Year” on both the Acer Aspire Lite laptop and the Acer Aspire TC-102 desktop. AO adds no cover of its own"
+   },
+   {
+    "label": "Returning it",
+    "value": "“within 100 days of delivery”, “completely free of charge”, on AO's returns page. AO's terms and its Click &amp; Collect page both still say 30 days"
+   },
+   {
+    "label": "The condition on that refund",
+    "value": "Full “if it's unused”. Otherwise “a partial refund up to 50% of the cost of the item”, which on a signed-in laptop is a live risk"
+   },
+   {
+    "label": "The free return route",
+    "value": "“Selected TV &amp; entertainment, computing, smart tech, gardening and DIY products” go back through DPD and CollectPlus, and AO says “it's all still free!”"
+   },
+   {
+    "label": "Drop at Shop",
+    "value": "A laptop is AO's own worked example: “Small (10kg) - max length 60cm, max width 50cm, max depth 50cm - e.g. laptop, kettle, toaster”"
+   },
+   {
+    "label": "Collecting instead",
+    "value": "Click &amp; Collect through Yodel at “over 7,000 locations across the UK”, free, with “10 days to collect once it's been delivered”"
+   },
+   {
+    "label": "The catch on collecting",
+    "value": "“We can't offer finance on any Click &amp; Collect orders”, and “other services like installation, disposal and recycling won't be available”"
+   },
+   {
+    "label": "Credit",
+    "value": "“29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, lent by NewDay Ltd with AO Retail Limited as broker"
+   },
+   {
+    "label": "The £200 floor",
+    "value": "Buy now pay later and instalment plans are both “only offered on products costing £200 or more”, which rules out the cheaper end of the laptop range"
+   },
+   {
+    "label": "Price matching",
+    "value": "“If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”, with AO adding “We'll match all retailers, even in the sales!”"
+   },
+   {
+    "label": "A contradiction on AO's own listing",
+    "value": "The Acer Aspire TC-102 desktop is titled “512GB SSD” and specified at “512GB”, while the overview text on the same page praises its “1TB SSD”"
+   },
+   {
+    "label": "When the section was last written",
+    "value": "AO's computing page carries “Published 01/07/2026”. Its Click &amp; Collect page carries “Published 24/02/2021”"
+   }
+  ],
+  "intro": "<p>AO gives you 100 days to send a computer back, free of charge, and will not exchange it for a different one. Computing is one of five categories AO says it “can't exchange”, the full list being “TV &amp; entertainment, computing, smart tech, gardening and DIY products”. The remedy for a wrong or faulty machine is a refund and a fresh order.</p><p>The refund has a condition of its own. It is full “if it's unused”, and otherwise “a partial refund up to 50% of the cost of the item”. On a machine you have switched on, signed into and started moving files onto, that clause is the whole risk of the purchase. A hundred days sounds generous until you notice the clock is not what matters: what matters is whether you have used it, and a computer you have not used is one you cannot have formed a view about.</p><p>The other thing worth knowing before you choose is that AO advertises a “Free Laptop Set-up Service” on its installation page, described in a single sentence: “Our experts will set up your new Windows laptop, so you don't have to.” There is no price, no scope, no mention of where it happens, and on the laptop and desktop pages read on 30 November 2026 there was no set-up line to add at all.</p>",
+  "sections": [
+   {
+    "heading": "The set-up service AO advertises and does not sell",
+    "html": "<p>AO's installation page lists exactly two services for anything that is not a kitchen appliance. One is “TV Wall Mounting”, which on a television product page appears as a priced line reading “TV Set Up” at £45. The other is the “Free Laptop Set-up Service”, whose entire description is “Our experts will set up your new Windows laptop, so you don't have to.”</p><p>That is all AO says about it. The page does not say what setting up includes, whether it means unboxing and running the Windows out-of-box experience or something more, whether it happens at delivery or in advance, how long it takes, or what is excluded. It does not say whether data can be moved from an old machine, which is the one part of a new computer most people would actually pay somebody to do.</p><p>More to the point, it did not appear where you would need it. On an AO television page the services are listed under the set as priced lines: “TV Set Up” at £45, “Remove &amp; Recycle” at £20 or free to members, “Unpack” at £5 or free. On the Acer Aspire Lite laptop page and the Acer Aspire TC-102 desktop page read on 30 November 2026, no set-up line, no data transfer line and no service line of any kind appeared.</p><p>There are two innocent explanations: the service may be offered later in the basket, or it may attach only to some machines. Neither is stated. If the free set-up is part of why you are buying from AO rather than elsewhere, it is worth confirming it exists on the specific machine before you order, because nothing on the product page commits AO to it.</p><p>One thing AO does commit to, in writing and with a phone number, is matching a price: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”, with the broader claim that “We'll match all retailers, even in the sales!” On a laptop, where the same model number is sold by a dozen retailers at a dozen prices, that is a more useful promise than most.</p>"
+   },
+   {
+    "heading": "Refund, not exchange, and the word that halves it",
+    "html": "<p>AO's returns page is generous at first reading. It is headed “Free 100 Day Returns” and says “If you want to return an item, just let us know within 100 days of delivery and you can get it back to us in a number of ways, completely free of charge.” Computing has its own named route: “Selected TV &amp; entertainment, computing, smart tech, gardening and DIY products” go back through DPD and CollectPlus, and AO says “Don't worry though, it's all still free!”. A laptop is also AO's own worked example of a Drop at Shop item, in the band it describes as “Small (10kg) - max length 60cm, max width 50cm, max depth 50cm - e.g. laptop, kettle, toaster”.</p><p>So getting the machine back to AO is free, easy and takes a hundred days. What happens next is where computing is treated differently from almost everything else AO sells.</p><p>The same five categories that get the free courier route are the categories AO says it “can't exchange”. A refund is the only remedy. That sounds like a technicality and is not: if a laptop arrives faulty, the fastest route to a working laptop is a swap, and here the route is a refund, a wait for the money, and a fresh order at whatever the price is that week.</p><p>Then the condition. “We'll give you a full refund if it's unused, including delivery costs.” And: “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” AO adds that “We're happy for you to unpack the item and inspect it properly”, which is fair, but on a computer the gap between inspecting and using is a single power button. Signing into a Microsoft account, letting Windows update and copying across a documents folder are not inspection by any ordinary reading.</p><p>There is also the familiar AO problem of three documents and three answers. The returns page says 100 days. The general terms say “within 30 days to receive a refund of the cost of the product”. And the Click &amp; Collect page carries a tile headed “30 day returns ,  How to return your product to us within 30 days”. The returns page is the most specific and the most generous, and it is the one to have open if it ever matters.</p>"
+   },
+   {
+    "heading": "Collecting it yourself is free, and costs you the finance",
+    "html": "<p>For a laptop, Click &amp; Collect is often the sensible option, and AO's page on it is unusually detailed. The service runs with Yodel, across “over 7,000 locations across the UK”, and the page sets out the timings: “You might be able to pick a delivery date, but if not, it'll be delivered within 3 days”, orders “can be delivered as late as 9pm”, reminders go out if you have not collected after three days and again after seven, and “You'll have 10 days to collect once it's been delivered”. Collecting needs “your unique barcode and a valid ID”.</p><p>The exclusions are where the decision actually sits, and AO prints them. Some products are “simply too big for Click &amp; Collect”, and you find out at the checkout. “Because the products are going to a store, other services like installation, disposal and recycling won't be available”, which on a laptop means the free set-up service, whatever it turns out to be, is off the table. And the one that catches people: “We can't offer finance on any Click &amp; Collect orders.”</p><p>So on a laptop over £200, which is where AO's credit starts, the choice is between collecting it free and paying monthly for it, and you cannot do both. The service is also not available at all “if you live in the Republic of Ireland, the Isle of Man and the Channel Islands”.</p><p>One inconsistency is worth flagging because it changes the plan. AO's Click &amp; Collect page gives “over 7,000 locations” and up to three days. The banner on AO's smart tech section says something different: “Collect your item free next day with thousands of local Collect shops available.” Next day and within three days are not the same promise, and the two sentences sit on the same website. The detailed page is dated: it carries “Published 24/02/2021”, which is over five years old, so if the next-day claim is the newer one it is the banner rather than the policy page that has been updated.</p><p>If the machine is coming to the house instead, small items may arrive by “our partners DPD” with “a 1-hour timeslot”, which is tighter than the four-hour window AO's own vans give, and a missed delivery on a small item is charged at “up to £24.99”.</p>"
+   },
+   {
+    "heading": "29.9%, a £200 floor, and what the credit actually costs",
+    "html": "<p>AO's finance FAQ describes the shapes of credit without pricing any of them. The rate is published elsewhere: in a block at the foot of AO's category pages, headed “AO Finance Representative example”, giving “29.9% APR Representative (variable)”, “29.9% PA Purchase rate (variable)” and a “£1,200 Assumed credit limit”, with the note that “Credit is provided by NewDay Ltd who will determine your APR, credit limit and available offers.” NewDay Ltd is at 7 Handyside Street, London, N1C 4DA, and both it and AO Retail Limited are “authorised and regulated by the Financial Conduct Authority”.</p><p>29.9% is the standard rate for this kind of retail account rather than an outlier. Currys publishes exactly the same figure on the same assumed £1,200 limit through a different lender. The difference is in what sits alongside it: Currys also publishes interest-free terms of 12, 24 and 36 months and a 9.9% purchase rate over 48 months, while AO's FAQ mentions a 0% instalment plan without saying how long it runs.</p><p>The entry conditions are printed. Buy now pay later “is only offered on products costing £200 or more”, and the same £200 minimum applies to instalment plans, so a budget laptop at £179 cannot be financed at all. Buy now pay later means you “pay nothing for 6 or 12 months, depending on which option you are offered”. Standard instalment plans “spread the cost of the appliance and interest over 24, 36 or 48 months”. Deposits and split payments “can't be taken”, and the minimum monthly payment is “the higher of either £5” or the contractual amount.</p><p>A laptop is a four-year purchase at best. Spreading one over 48 months at 29.9% means still paying for a machine that is out of support, which is an argument for the 6 or 12-month buy now pay later option if the money will genuinely be there, and against the long instalment plans. Get the total amount payable from the credit agreement before signing either way.</p>"
+   },
+   {
+    "heading": "A year's cover, and a specification that argues with itself",
+    "html": "<p>Cover on a computer bought from AO is the manufacturer's alone. Both AO product pages read on 30 November 2026 printed the same line: “Manufacturer Warranty 1 Year”, on the Acer Aspire Lite laptop and on the Acer Aspire TC-102 desktop. AO's terms put it the same way across the site, saying a manufacturer warranty “will usually cover you for a minimum of 1 year for repairs, including parts and labour”, for domestic use only. AO adds nothing of its own, which is why it sells AO Care separately, an insurance policy “provided by Domestic &amp; General Insurance PLC” under “Financial Services Register Number 202111”, on which AO states that it “is paid a commission”.</p><p>The listings themselves are worth reading carefully, because one of the two contradicted itself. The Acer Aspire TC-102 is titled “512GB SSD”, and its specification table says “Storage Capacity 512GB”. The overview text on the same page tells you its “1TB SSD” gives plenty of space. Two of those three agree; the page does not resolve which is right. On a desktop, storage is one of the three numbers anybody actually compares, and a page that gives two different answers to it is a page to check against the manufacturer's own specification before buying.</p><p>For the record, the machines themselves were specified clearly enough otherwise. The Aspire Lite is a 15.6-inch laptop at 1920 x 1080 on a TN panel, with 8 GB of DDR4, a 128GB SSD, an Intel N150 with four cores, and a claimed battery life of “up to 12.5 hours”. The Aspire TC-102 pairs an Intel Core 5 210H, eight cores at 2.2 GHz rising to 4.8 GHz, with 8 GB of DDR4.</p><p>Two of those figures deserve a word of warning that AO does not give. A 128GB SSD is small enough that Windows updates become a recurring problem within a couple of years, and 8 GB of RAM is the current floor rather than a comfortable amount. Neither is a fault in the machine at its price. Both are the sort of thing a free set-up service would not fix and a 50% refund cap would make expensive to discover.</p>"
+   }
+  ],
+  "pros": [
+   "Returning a computer is free and the window is long: “within 100 days of delivery”, “completely free of charge”, on AO's returns page.",
+   "Computing has its own named free return route through DPD and CollectPlus, where AO says “it's all still free!”.",
+   "A laptop is AO's own worked example of a Drop at Shop item, so it can be handed in at a shop rather than waiting for a collection.",
+   "Click &amp; Collect is free, runs through Yodel at “over 7,000 locations across the UK”, and allows “10 days to collect once it's been delivered”.",
+   "AO publishes a price match with a phone number: “call 0161 470 1100 and we'll match it”, and claims to match “all retailers, even in the sales!”.",
+   "Small items may arrive by DPD with “a 1-hour timeslot”, which is tighter than the four-hour window AO's own vans give.",
+   "The credit terms are published, at “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, which matches what Currys quotes.",
+   "AO advertises a “Free Laptop Set-up Service”, and free is a better price than any competitor charges for the same thing."
+  ],
+  "cons": [
+   "Computing is on AO's own list of things it “can't exchange”, so a wrong or faulty machine is refunded rather than swapped.",
+   "A computer you have switched on and signed into is a used computer, and AO caps a used product at “a partial refund up to 50% of the cost of the item”.",
+   "The free laptop set-up service is described in a single sentence, with no scope, no location, no duration and nothing about transferring data from an old machine.",
+   "No set-up or service line appeared on either AO computer product page read on 30 November 2026, although priced service lines do appear on AO's television pages.",
+   "Choosing Click &amp; Collect means losing the services and the credit: “We can't offer finance on any Click &amp; Collect orders”, and installation, disposal and recycling “won't be available”.",
+   "Buy now pay later and instalments are “only offered on products costing £200 or more”, so cheaper laptops cannot be financed at all.",
+   "The only cover is “Manufacturer Warranty 1 Year”, on a machine most people expect to keep for four or five.",
+   "AO's Acer Aspire TC-102 listing describes a “1TB SSD” in its overview while its title and specification both say 512GB, and nothing on the page resolves it.",
+   "Three AO documents give three return windows: 100 days on the returns page, 30 days in the terms, and a “30 day returns” tile on the Click &amp; Collect page.",
+   "That Click &amp; Collect page is stamped “Published 24/02/2021”, and its “within 3 days” promise does not match the “free next day” banner AO runs elsewhere on the site."
+  ],
+  "verdict": "<p>AO is a reasonable place to buy a computer and an awkward place to be wrong about one. The logistics are good: free returns for a hundred days, a named free courier route for computing, Click &amp; Collect at seven thousand Yodel points, a price match with a phone number attached, and a DPD delivery with a one-hour window rather than a four-hour one.</p><p>The risk is concentrated in one sentence. Computing cannot be exchanged, and a used machine is capped at half the price. Those two together mean the decision has to be right before the box is opened, because every ordinary step of setting a computer up moves it from the full-refund column to the half-refund one. Choose on the specification, not on the hundred days.</p><p>Two practical points. If the free laptop set-up matters to you, confirm it exists on the machine you are buying, because it is advertised on a services page and did not appear on either product page we read. And if you want to collect it rather than wait in, remember that collecting removes the finance and the services, so on anything over £200 you are choosing between the two.</p>",
+  "faqs": [
+   {
+    "q": "Can I exchange a computer bought from AO?",
+    "a": "<p>No. AO names the categories it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”, so a computer can only be refunded. In practice that means a faulty or wrong machine goes back, you wait for the money, and you place a fresh order at whatever the price is then. The return itself is free and the window is long, “within 100 days of delivery” according to AO's returns page, with computing having its own named route back through DPD and CollectPlus that AO says is “all still free!”. A laptop is also inside AO's Drop at Shop size band, which it illustrates with the example “e.g. laptop, kettle, toaster”.</p>"
+   },
+   {
+    "q": "Will I get all my money back if I send a laptop back?",
+    "a": "<p>Only if you have not used it. AO's returns page says “We'll give you a full refund if it's unused, including delivery costs”, and then: “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” AO is happy for you to “unpack the item and inspect it properly”, but on a computer that line is very close to the power button. Signing into an account, letting Windows update, or copying files across would all read as use. So on a machine you are unsure about, the hundred days protects you against the wrong box arriving, not against choosing the wrong model. Decide on the specification first.</p>"
+   },
+   {
+    "q": "Does AO set up a new laptop for you?",
+    "a": "<p>It advertises doing so, for nothing, and says almost nothing else about it. AO's installation page lists a “Free Laptop Set-up Service” described in one sentence: “Our experts will set up your new Windows laptop, so you don't have to.” There is no statement of what it includes, where it happens, how long it takes or what is excluded, and nothing about moving data from an old machine. On the AO laptop and desktop product pages read on 30 November 2026, no set-up line appeared at all, although priced service lines such as “TV Set Up” at £45 do appear on AO's television pages. Confirm it is available on your machine before ordering, and note that Click &amp; Collect orders lose it: “other services like installation, disposal and recycling won't be available”.</p>"
+   },
+   {
+    "q": "What guarantee comes with a computer from AO?",
+    "a": "<p>One year, from the manufacturer. Both AO computer listings read on 30 November 2026 printed “Manufacturer Warranty 1 Year”, and AO's own terms say a manufacturer warranty “will usually cover you for a minimum of 1 year for repairs, including parts and labour”, for domestic use only. AO adds no retailer guarantee of its own. It does sell AO Care, which it states is “provided by Domestic &amp; General Insurance PLC”, regulated “under Financial Services Register Number 202111”, and on which “AO is paid a commission”. That policy prints no price on the page that sells it. Separately from any of this, a fault confirmed within 30 days of delivery brings a refund rather than a repair.</p>"
+   },
+   {
+    "q": "Can I pay monthly for a computer at AO, and what does it cost?",
+    "a": "<p>Yes on anything over £200, and the rate is 29.9%. Buy now pay later and instalment plans are both “only offered on products costing £200 or more”. The representative figures are not on AO's finance FAQ but in a block at the foot of its category pages: “29.9% APR Representative (variable)”, “29.9% PA Purchase rate (variable)” and a “£1,200 Assumed credit limit”, with credit “provided by NewDay Ltd” and AO Retail Limited acting as broker. Buy now pay later means paying “nothing for 6 or 12 months”; instalment plans run “over 24, 36 or 48 months”; deposits cannot be taken and the minimum monthly payment is “the higher of either £5”. A 48-month plan on a laptop outlasts the laptop, so get the total amount payable in writing first.</p>"
+   },
+   {
+    "q": "Is Click &amp; Collect worth using for a laptop?",
+    "a": "<p>Often, as long as you are paying outright. It is free, runs with Yodel across “over 7,000 locations across the UK”, and gives you “10 days to collect once it's been delivered”, with reminders after three days and seven. You need “your unique barcode and a valid ID”. The trade-offs are published: “We can't offer finance on any Click &amp; Collect orders”, and “other services like installation, disposal and recycling won't be available”, which takes the free laptop set-up off the table. It is unavailable “if you live in the Republic of Ireland, the Isle of Man and the Channel Islands”. One caution: AO's Click &amp; Collect page says delivery “within 3 days” while a banner elsewhere on the site promises collection “free next day”, and the detailed page is stamped “Published 24/02/2021”.</p>"
+   },
+   {
+    "q": "Are AO's computer listings accurate?",
+    "a": "<p>Mostly, with one example worth knowing about. The Acer Aspire TC-102 desktop is titled “512GB SSD” and its specification table says “Storage Capacity 512GB”, while the overview text on the same page praises the space its “1TB SSD” gives you. The page does not resolve the difference. That is a single listing and not a pattern, but storage is one of the few figures anyone actually compares between machines, so it is worth checking a specification against the manufacturer's own page before buying. The rest of both listings read cleanly: the Aspire Lite is specified as a 15.6-inch 1920 x 1080 TN panel, 8 GB DDR4, a 128GB SSD, an Intel N150 and “up to 12.5 hours” of battery.</p>"
+   },
+   {
+    "q": "Will AO match a cheaper price on a computer?",
+    "a": "<p>It says so, and gives a number to ring: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it.” The claim AO makes alongside it is broad, “We'll match all retailers, even in the sales!”, which is wider than most price promises, since many exclude marketplace sellers or sale periods. On computing this is worth using, because the same model number is typically sold by a dozen retailers at a dozen prices and the differences are large. The full conditions sit on AO's price match page rather than on the banner, so read those before relying on it, and have the competing listing in front of you when you call.</p>"
+   }
+  ]
+ },
+ {
+  "slug": "ao-com-gaming-and-accessories",
+  "new_page": true,
+  "title": "AO.com Gaming: £35 of Member Discounts Across Ten Products",
+  "meta_title": "AO.com Gaming: What the Member Price Actually Saves",
+  "meta_description": "Ten gaming products on AO, priced on 30 November 2026, save £35 in total at the member price. AO does not print what the membership costs.",
+  "checked": "30 November 2026",
+  "date": "2026-11-30",
+  "logo": "",
+  "offer_url": "https://mention-me.com/m/ol/xy1qejsb-andrew-king",
+  "btn": "See AO's gaming range",
+  "cats": [
+   [
+    "gaming-and-accessories",
+    "Gaming and Accessories"
+   ]
+  ],
+  "disclosure": "the link on this page is our own ao.com refer-a-friend link rather than an affiliate link, so if you order through it AO may give us a referral reward. It costs you nothing extra. Every price below was read from AO's own gaming page on 30 November 2026 and is quoted as AO printed it, alongside the arithmetic those prices produce.",
+  "headline": {
+   "label": "What AO membership saves on gaming",
+   "value": "£35 across the ten products AO was showing on 30 November 2026, or 3.9% of £901, against a membership fee AO does not print"
+  },
+  "key_facts": [
+   {
+    "label": "Nintendo Switch 2, 256GB",
+    "value": "£419, or £415 at the “AO Member price”. A £4 saving, which is 0.95% of the price"
+   },
+   {
+    "label": "Xbox controllers",
+    "value": "Carbon Black £59 or £55 to members, Robot White £59 or £55, Pulse Red £65 or £61, Forza Horizon 6 Limited Edition £85 or £80"
+   },
+   {
+    "label": "PlayStation DualSense",
+    "value": "Sterling Silver at £50, “was £65, save £15”, or £46 to members"
+   },
+   {
+    "label": "Games",
+    "value": "Marvel's Spider-Man 2 for PS5 at £30, “was £60, save £30”, or £29 to members. Zelda: Breath of the Wild £48 or £44. Mario Kart World £61 or £57"
+   },
+   {
+    "label": "The PS5 Media Remote",
+    "value": "£25, or £24 to members. A £1 saving"
+   },
+   {
+    "label": "The whole shelf",
+    "value": "Those ten products total £901 at the regular price and £866 at the member price: £35 saved, 3.9%"
+   },
+   {
+    "label": "What the membership costs",
+    "value": "Not stated. AO's membership terms describe “an annual membership fee” and print no figure anywhere. The £39.99 elsewhere on ao.com is AO Mobile, a different product"
+   },
+   {
+    "label": "No exchanges",
+    "value": "Gaming sits under computing, and AO lists the categories it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”"
+   },
+   {
+    "label": "Returning it",
+    "value": "“within 100 days of delivery”, “completely free of charge”, with the same categories going back free through DPD and CollectPlus"
+   },
+   {
+    "label": "The catch",
+    "value": "A full refund applies “if it's unused”. Otherwise “a partial refund up to 50% of the cost of the item”, and a console you have signed into is used"
+   },
+   {
+    "label": "Credit",
+    "value": "“29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, from NewDay Ltd with AO Retail Limited as broker"
+   },
+   {
+    "label": "The £200 floor",
+    "value": "Finance is “only offered on products costing £200 or more”, so a £419 console qualifies and no controller or game does"
+   },
+   {
+    "label": "Collecting it",
+    "value": "Click &amp; Collect through Yodel at “over 7,000 locations”, free, but “We can't offer finance on any Click &amp; Collect orders”"
+   },
+   {
+    "label": "If nobody is in",
+    "value": "“Small item (e.g. kettle, toaster, air fryer, laptop, phone, iPad) – up to £24.99”, which is more than half the price of most controllers"
+   },
+   {
+    "label": "Price matching",
+    "value": "“If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”"
+   }
+  ],
+  "intro": "<p>AO shows a member price beside the regular price on every gaming product, and on 30 November 2026 the ten products on its gaming page came to £901 at the regular price and £866 at the member price. That is £35 saved across the lot, or 3.9%.</p><p>Per item the discounts are small and oddly flat: £4 off a £419 Nintendo Switch 2, £4 off a £59 Xbox controller, £1 off a £25 remote. The saving on the console is 0.95%. The saving on the remote is 4%. There is no obvious logic to it beyond a few pounds here and there, which is a perfectly normal way to run a loyalty scheme and worth seeing in numbers rather than in the abstract.</p><p>The figure that would make those numbers mean something is the one AO does not print. Its membership terms page describes membership as “purchased by paying an annual membership fee” and gives no amount anywhere, no trial length, and nothing under its own “Cooling off period” heading. So the question of whether the member price is worth having cannot be answered from AO's own pages, and the £39.99 that appears elsewhere on ao.com belongs to AO Mobile, which is a different product entirely.</p>",
+  "sections": [
+   {
+    "heading": "Ten products, two prices each, and what the gap adds up to",
+    "html": "<p>These are the prices AO was showing on its gaming page on 30 November 2026, regular price first and “AO Member price” second.</p><p>Nintendo Switch 2 256GB in black, £419 or £415. PlayStation DualSense controller in Sterling Silver, £50 or £46, marked “was £65, save £15”. Xbox controller in Carbon Black, £59 or £55. Xbox controller in Robot White, £59 or £55. Xbox controller in Pulse Red, £65 or £61. Xbox controller, Forza Horizon 6 Limited Edition, £85 or £80. PlayStation PS5 Media Remote in white, £25 or £24. Marvel's Spider-Man 2 for PS5 on disc, £30 or £29, marked “was £60, save £30”. The Legend of Zelda: Breath of the Wild for Switch, £48 or £44. Mario Kart World for Switch 2, £61 or £57.</p><p>Added up, that is £901 at the regular price and £866 at the member price. The member saves £35, which is 3.9% of the shelf.</p><p>The pattern inside that total is worth a second look. Eight of the ten products save either £4 or £5. Two save £1. Nothing scales with the price: the £419 console saves the same £4 as a £59 controller. In percentage terms the console is the worst deal of the ten at 0.95%, and the £25 remote is among the best at 4%. If you are joining a membership to buy a console, that is the opposite of what you would assume.</p><p>Two of the ten carry genuine reductions rather than member pricing, and those are the larger numbers by some distance. Spider-Man 2 at £30 “was £60, save £30” is half price. The DualSense at £50 “was £65, save £15” is a £15 cut. Neither depends on membership. On a page where the loyalty saving tops out at £5, an ordinary sale is worth six times more than the scheme.</p>"
+   },
+   {
+    "heading": "The number that would settle it is the one AO will not print",
+    "html": "<p>A 3.9% discount is either excellent or pointless depending entirely on what the membership costs, and AO's membership terms page does not say.</p><p>Read on 30 November 2026, that page described membership as “purchased by paying an annual membership fee” and carried no pound figure anywhere on it. It gave no trial length. It carried a heading reading “Cooling off period – changing your mind” with no period stated underneath. What it did describe was the exit: cancel “at any time” by telephone on 0161 235 0563, with the cancellation taking effect “from the anniversary of your last payment”, benefits running to the end of the period, and the membership renewing automatically each year. It also excludes a whole region: “customers in Northern Ireland are not eligible to become members”.</p><p>There is a £39.99 annual fee on ao.com, and it is not this one. It belongs to AO Mobile, the SIM-only product, where AO prints it plainly as “For just £39.99 for the whole year”. Treating that as the price of the shopping membership would be a mistake, and nothing on AO's pages invites the comparison.</p><p>The arithmetic to do, once you know the fee, is simple. At a 3.9% saving, you would need to spend about 26 times the annual fee on gaming at these rates before the discount alone pays for it. The membership does more than discount, of course: it also makes delivery free on any chosen date, Unpack free and Remove &amp; Recycle free. But Unpack and Remove &amp; Recycle are appliance services worth nothing on a controller, and on gaming the delivery charge is the only one left, and AO does not publish that either.</p><p>So on gaming alone, the membership is a bet on an unpublished fee buying an unpublished delivery saving plus a measured 3.9%. On gaming bought alongside a washing machine, it is a different and much better proposition, and that is probably the point of it.</p>"
+   },
+   {
+    "heading": "£419 buys you credit, £59 does not",
+    "html": "<p>AO's finance has a floor and a console clears it. Buy now pay later and instalment plans are both “only offered on products costing £200 or more”, so the £419 Nintendo Switch 2 qualifies and every controller, remote and game on the page does not.</p><p>The rate is published, though not on the finance FAQ. It sits at the foot of AO's category pages, including the gaming page itself, in a block headed “AO Finance Representative example”: “29.9% APR Representative (variable)”, “29.9% PA Purchase rate (variable)”, “£1,200 Assumed credit limit”, with credit “provided by NewDay Ltd who will determine your APR, credit limit and available offers” and AO Retail Limited acting as broker on an exclusive basis.</p><p>Buy now pay later means you “pay nothing for 6 or 12 months, depending on which option you are offered”, which on a console bought in November and paid for in the new year is a reasonable use of it, provided the money genuinely arrives. Instalment plans run “over 24, 36 or 48 months”, deposits “can't be taken”, and the minimum monthly payment is “the higher of either £5” or the contractual amount.</p><p>Thirty-six or forty-eight months of 29.9% on a games console is a long time to pay for a machine that will have been superseded, and there is a specific trap on this page worth naming: a £419 console qualifies for finance, but adding a £59 controller to the same order does not change the arithmetic in your favour, and buying the console on Click &amp; Collect removes the finance altogether, because AO states plainly that “We can't offer finance on any Click &amp; Collect orders.”</p>"
+   },
+   {
+    "heading": "No exchanges, and a console that has been set up is a used console",
+    "html": "<p>Gaming lives under computing on AO's site, and computing is one of five categories AO says it “can't exchange”: “TV &amp; entertainment, computing, smart tech, gardening and DIY products”. A console or controller that arrives wrong or faulty is refunded, not swapped.</p><p>The return itself is easy and free. AO's returns page is headed “Free 100 Day Returns” and gives “within 100 days of delivery”, “completely free of charge”. The same five categories have a named courier route back, with AO saying “Selected TV &amp; entertainment, computing, smart tech, gardening and DIY products” go through DPD and CollectPlus and “it's all still free!”. Everything on this page fits inside AO's Drop at Shop small band, published as “max length 60cm, max width 50cm, max depth 50cm”, so it can also be handed in at a shop.</p><p>The condition is the usual one and it bites hard here. A full refund applies “if it's unused, including delivery costs”, while “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” A console that has been powered on, signed into a Nintendo, PlayStation or Xbox account and updated is used by any reading. On a £419 Switch 2 that is a £209 difference, and on a sealed game it is the difference between a full refund and half of £61.</p><p>Two further details make gaming awkward in a way appliances are not. Digital content and account linkage do not come back out of a console once they have gone in, and nothing on AO's returns page addresses what happens to a machine that has been tied to an account. And a missed delivery on anything in this category is charged at “up to £24.99”, which is almost half the price of most of the controllers above.</p>"
+   },
+   {
+    "heading": "What AO is good at here, and what it is not",
+    "html": "<p>AO is a white-goods company that also sells consoles, and the shape of that shows in what it does well.</p><p>Logistics are the strength. Delivery runs “7 days a week”, small items may come by “our partners DPD” with “a 1-hour timeslot”, and Click &amp; Collect is free through Yodel at “over 7,000 locations across the UK”, with “10 days to collect once it's been delivered”. Collecting needs “your unique barcode and a valid ID”. For something the size of a controller, a one-hour window or a collection point is a better arrangement than most specialist retailers offer.</p><p>Price matching is the other strength, and it comes with a phone number: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”, with AO claiming it will match “all retailers, even in the sales!”. On gaming hardware, where prices are near-identical across a dozen shops and then suddenly are not, that is worth using.</p><p>The weakness is range and depth. AO's gaming page was showing ten products on 30 November 2026 under the heading “Shop all”, across desktops, laptops, monitors, consoles and accessories. That is a shelf, not a catalogue, and the advice AO offers alongside it is pitched at beginners: its own tips tell you to set a Windows power plan to High Performance, to turn on Performance Mode on a PS5 or Xbox, and to change a console's DNS to 1.1.1.1 or 8.8.8.8. All sound enough, and none of it is why anybody chooses a retailer.</p><p>The honest summary is that AO is a convenient place to buy a console or a controller at a competitive price with good delivery, and not a place to browse a gaming range. If you know exactly what you want, the price match and the one-hour delivery window do real work. If you are still deciding, there is not enough here to decide from.</p>"
+   }
+  ],
+  "pros": [
+   "Both prices are printed on every product, so the member discount can be checked rather than assumed.",
+   "Genuine reductions sit alongside the member pricing and are much larger: Spider-Man 2 at £30 “was £60, save £30”, and the DualSense at £50 “was £65, save £15”.",
+   "Click &amp; Collect is free through Yodel at “over 7,000 locations across the UK”, with “10 days to collect once it's been delivered”.",
+   "Small items may arrive by DPD with “a 1-hour timeslot”, which is far tighter than most retailers manage on a controller.",
+   "Returns are free for “within 100 days of delivery”, with a named courier route for this category that AO says is “all still free!”.",
+   "AO price matches with a phone number, “call 0161 470 1100”, and claims to match “all retailers, even in the sales!”.",
+   "A console at £419 clears the £200 floor for buy now pay later, which allows “nothing for 6 or 12 months” if the money will be there.",
+   "The credit terms are published at “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, the same headline rate Currys quotes."
+  ],
+  "cons": [
+   "The member saving is small and flat: £35 across the ten products listed, 3.9%, with £4 off a £419 console and £1 off a £25 remote.",
+   "AO does not publish what the membership costs. Its terms page describes “an annual membership fee” and prints no figure, no trial length and nothing under its own cooling-off heading.",
+   "The membership renews automatically each year, can only be cancelled by telephone on 0161 235 0563, and excludes Northern Ireland entirely.",
+   "Two of the membership's benefits, free Unpack and free Remove &amp; Recycle, are appliance services worth nothing on a console or a game.",
+   "Gaming cannot be exchanged, because it falls under computing on AO's no-exchange list.",
+   "A console that has been switched on and signed into is used, and AO caps a used product at “up to 50% of the cost of the item”, which on a £419 Switch 2 is £209.",
+   "Nothing on AO's returns page addresses what happens to a console that has been linked to a Nintendo, PlayStation or Xbox account.",
+   "A missed delivery is charged at “up to £24.99”, close to half the price of most of the controllers listed.",
+   "Choosing Click &amp; Collect removes the credit option: “We can't offer finance on any Click &amp; Collect orders.”",
+   "The range is shallow. AO's gaming page was showing ten products under “Shop all” on 30 November 2026, across five sub-categories."
+  ],
+  "verdict": "<p>Buy a specific thing here, do not browse here. AO's gaming page was showing ten products on 30 November 2026, and the company's real strengths are logistics and price: a free Yodel collection at seven thousand points, a one-hour DPD window on small items, free returns for a hundred days, and a price match with a phone number on it.</p><p>Do not join the membership for the gaming prices. Measured across those ten products the member discount is £35 on £901, and AO will not tell you what the membership costs, so the sum cannot be done. The ordinary sale prices on the same page were worth six times more than the loyalty scheme.</p><p>And be certain before you open it. Gaming falls under computing, which AO will not exchange, and a console you have signed into is a used console capped at half the price. On a £419 Switch 2 that clause is worth £209, which is a lot to pay for changing your mind after the first evening.</p>",
+  "faqs": [
+   {
+    "q": "Is AO's membership worth it for gaming?",
+    "a": "<p>The saving can be measured and the cost cannot, which is most of the answer. Across the ten gaming products AO was showing on 30 November 2026, the regular prices totalled £901 and the member prices £866: £35, or 3.9%. Per item it is flat rather than proportional, so a £419 Nintendo Switch 2 saves £4, the same as a £59 controller, while a £25 remote saves £1. AO's membership terms page describes “an annual membership fee” without printing a figure anywhere, so you cannot work out the break-even. The £39.99 you may see on ao.com is the AO Mobile fee, which is a different product. If you are buying an appliance in the same year the membership does more, because it also makes delivery, Unpack and Remove &amp; Recycle free.</p>"
+   },
+   {
+    "q": "What did a Nintendo Switch 2 cost at AO?",
+    "a": "<p>£419 for the 256GB console in black, or £415 at the “AO Member price”, read from AO's own gaming page on 30 November 2026. The £4 member saving is 0.95% of the price, which makes the console the weakest member discount on the page in percentage terms. At £419 it does clear AO's £200 floor for credit, so it can be bought on buy now pay later, paying “nothing for 6 or 12 months”, or on an instalment plan over “24, 36 or 48 months” at a representative “29.9% APR Representative (variable)”. If you buy it on Click &amp; Collect, note that AO states “We can't offer finance on any Click &amp; Collect orders”, so you have to choose between collecting it free and paying monthly.</p>"
+   },
+   {
+    "q": "Can I send a console or a game back to AO?",
+    "a": "<p>Yes, free, and the window is long, but you cannot swap it and you may not get it all back. AO's returns page gives “within 100 days of delivery”, “completely free of charge”, and this category has a named courier route back through DPD and CollectPlus that AO says is “all still free!”. What you cannot do is exchange: AO lists the things it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”, and gaming sits under computing. The refund itself depends on condition: full “if it's unused”, otherwise “a partial refund up to 50% of the cost of the item”. A console that has been switched on and signed into an account is used, and on a £419 machine that clause is worth £209.</p>"
+   },
+   {
+    "q": "What did AO charge for controllers and games?",
+    "a": "<p>On 30 November 2026, with the member price second: Xbox controller in Carbon Black £59 or £55, in Robot White £59 or £55, in Pulse Red £65 or £61, and the Forza Horizon 6 Limited Edition £85 or £80. The PlayStation DualSense in Sterling Silver was £50 or £46, marked “was £65, save £15”. A PS5 Media Remote was £25 or £24. On games, Marvel's Spider-Man 2 for PS5 on disc was £30 or £29, marked “was £60, save £30”, The Legend of Zelda: Breath of the Wild was £48 or £44, and Mario Kart World for Switch 2 was £61 or £57. None of these clears AO's £200 finance floor, so all are cash purchases.</p>"
+   },
+   {
+    "q": "Can I pay monthly for a games console at AO?",
+    "a": "<p>Only above £200, which a console clears and nothing else on the page does. Buy now pay later and instalment plans are both “only offered on products costing £200 or more”. The representative figures sit at the foot of AO's category pages rather than on its finance FAQ: “29.9% APR Representative (variable)”, “29.9% PA Purchase rate (variable)” and a “£1,200 Assumed credit limit”, with credit “provided by NewDay Ltd” and AO Retail Limited acting as credit broker. Buy now pay later means paying “nothing for 6 or 12 months”; instalments run “over 24, 36 or 48 months”; deposits cannot be taken and the minimum monthly payment is “the higher of either £5”. Thirty-six months at 29.9% outlasts most console generations, so weigh it carefully.</p>"
+   },
+   {
+    "q": "How quickly does AO deliver gaming kit?",
+    "a": "<p>Quickly, and with a tighter window than most. Deliveries run “7 days a week”, and small items like controllers and games may come through “our partners DPD”, which gives “a 1-hour timeslot” rather than the four-hour window AO's own vans use. There is also free Click &amp; Collect through Yodel at “over 7,000 locations across the UK”, with “10 days to collect once it's been delivered” and reminders after three days and seven; you need “your unique barcode and a valid ID” to pick it up. The thing to avoid is not being in: a missed delivery on a small item is charged at “up to £24.99”, which on a £59 controller is more than a third of the price again.</p>"
+   },
+   {
+    "q": "Does AO have a good gaming range?",
+    "a": "<p>No, and that is a fair description rather than a criticism. AO's gaming page was showing ten products under its “Shop all” heading on 30 November 2026, covering desktops, laptops, monitors, consoles and accessories between them. It is a shelf of popular items rather than a catalogue, and the advice alongside it is pitched at newcomers: AO's own tips suggest setting a Windows power plan to High Performance, turning on Performance Mode on a PS5 or Xbox, and changing a console's DNS to 1.1.1.1 or 8.8.8.8. If you know the exact product you want, the price match and the delivery are competitive. If you want to compare twenty graphics cards, this is not the place.</p>"
+   },
+   {
+    "q": "Will AO match a cheaper price on a console?",
+    "a": "<p>It says so, and publishes a number to ring: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it.” The claim attached to it is unusually wide, “We'll match all retailers, even in the sales!”, since many price promises exclude sale periods or marketplace sellers. Gaming hardware is a good category to test it in, because console and controller prices sit within a pound or two of each other across most retailers until one of them runs a promotion. The detailed conditions are on AO's price match page rather than in the banner, so read those first and have the competing listing open when you call.</p>"
+   }
+  ]
+ },
+ {
+  "slug": "ao-com-smart-things",
+  "new_page": true,
+  "title": "AO.com Smart Tech: 7 Categories in the Menu, 6 on the Page, and No Exchanges",
+  "meta_title": "AO.com Smart Tech: Compatibility, Returns and Costs",
+  "meta_description": "AO warns that some smart tech only works with certain brands, then puts smart tech on the list of things it cannot exchange. What that combination means.",
+  "checked": "30 November 2026",
+  "date": "2026-11-30",
+  "logo": "",
+  "offer_url": "https://mention-me.com/m/ol/xy1qejsb-andrew-king",
+  "btn": "See AO's smart tech range",
+  "cats": [
+   [
+    "smart-things",
+    "Smart Things"
+   ]
+  ],
+  "disclosure": "the link on this page is our own ao.com refer-a-friend link rather than an affiliate link, so if you order through it AO may give us a referral reward. It costs you nothing extra. Every figure and quotation below was read from AO's own pages on 30 November 2026.",
+  "headline": {
+   "label": "If the smart device turns out not to work with your system",
+   "value": "No exchange, and a used one is capped at “a partial refund up to 50% of the cost of the item”"
+  },
+  "key_facts": [
+   {
+    "label": "AO's own compatibility warning",
+    "value": "“while most of the big names are compatible with each other, there's still the odd bit of tech that'll only work with certain brands, so check the specs before you buy”"
+   },
+   {
+    "label": "And the other condition AO names",
+    "value": "“it's important to make sure you have reliable internet connection”, which AO puts before choosing any smart device"
+   },
+   {
+    "label": "No exchanges on smart tech",
+    "value": "AO lists what it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”. The remedy is a refund"
+   },
+   {
+    "label": "The refund condition",
+    "value": "Full “if it's unused”. Otherwise “a partial refund up to 50% of the cost of the item”, and a device paired to an app has been used"
+   },
+   {
+    "label": "Returning it",
+    "value": "“within 100 days of delivery”, “completely free of charge”, with smart tech named in the free DPD and CollectPlus route"
+   },
+   {
+    "label": "What is in the section",
+    "value": "The menu lists seven: smart security, smart heating, smart lighting, smart speakers, smart watches, smart tracking and smart bundles"
+   },
+   {
+    "label": "What is actually on the page",
+    "value": "Six tiles: smart security, smart lighting, smart speakers, smart wearables, smart tracking and smart bundles. Smart heating has no tile of its own"
+   },
+   {
+    "label": "Collecting it",
+    "value": "Click &amp; Collect through Yodel at “over 7,000 locations across the UK”, free, with “10 days to collect once it's been delivered”"
+   },
+   {
+    "label": "The collection trade-off",
+    "value": "“We can't offer finance on any Click &amp; Collect orders”, and “other services like installation, disposal and recycling won't be available”"
+   },
+   {
+    "label": "If nobody is in",
+    "value": "“Small item (e.g. kettle, toaster, air fryer, laptop, phone, iPad) – up to £24.99”, which on a smart plug or bulb exceeds the price of the product"
+   },
+   {
+    "label": "Credit",
+    "value": "“29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, from NewDay Ltd with AO Retail Limited as broker"
+   },
+   {
+    "label": "Why that rarely applies here",
+    "value": "Buy now pay later and instalments are both “only offered on products costing £200 or more”, above most of this category"
+   },
+   {
+    "label": "Guarantee",
+    "value": "The manufacturer's. AO's terms give “a minimum of 1 year for repairs, including parts and labour”, and AO adds no cover of its own"
+   },
+   {
+    "label": "Price matching",
+    "value": "“If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”"
+   },
+   {
+    "label": "When the section was last written",
+    "value": "AO's smart tech page carries “Published 09/10/2026”. Its Click &amp; Collect page carries “Published 24/02/2021”"
+   }
+  ],
+  "intro": "<p>Pair a smart device to an app and AO will give you back up to 50% of what you paid for it, not 100%. That single clause decides how to buy smart tech here, because AO also refuses to exchange it: the categories it says it “can't exchange” are “TV &amp; entertainment, computing, smart tech, gardening and DIY products”.</p><p>AO's own page gives the warning that goes with that rule, and it is a good one: “while most of the big names are compatible with each other, there's still the odd bit of tech that'll only work with certain brands, so check the specs before you buy”, preceded by a reminder that “it's important to make sure you have reliable internet connection”.</p><p>Put the two together and the shape of the purchase is clear. If the doorbell you buy turns out not to talk to the system you already own, you cannot swap it. You can return it, which AO makes free and allows for 100 days, but a full refund applies only “if it's unused”, and a device that has been paired to an app has been used. The checking has to happen before the box is opened, which is exactly what AO's own sentence tells you, and AO's listings give you nothing to check against.</p>",
+  "sections": [
+   {
+    "heading": "The one sentence on AO's page worth more than the rest of it",
+    "html": "<p>Buried under the marketing copy on AO's smart tech page is the most useful sentence in the section: “Before you choose your next smart gadget, it's important to make sure you have reliable internet connection. And while most of the big names are compatible with each other, there's still the odd bit of tech that'll only work with certain brands, so check the specs before you buy.”</p><p>That is an honest warning from a retailer about the thing most likely to go wrong with what it is selling, and most retailers do not print it. Smart home kit fails for two reasons far more often than it fails on quality: the wifi does not reach where the device has to live, and the device speaks a protocol the rest of the house does not.</p><p>What AO does not then do is help you check. The page's own structure is a list of departments rather than a compatibility guide: smart security, smart lighting, smart speakers, smart wearables, smart tracking and smart bundles, with Ring doorbells, security cameras and smart speakers named in the prose. Nothing on it tells you which hub a given device needs, which assistants it answers to, or whether it will work without a subscription.</p><p>A small oddity, for anyone navigating the section: the menu at the top of AO's smart tech page lists seven categories, including smart heating, while the tiles on the page itself show six and have no smart heating tile. The menu also calls one of them “smart watches” where the tile calls it “smart wearables”. Neither matters much, but it means the menu and the page are not describing quite the same section, and smart heating has to be reached from the menu.</p><p>There is also a typo on the page: its smart security description offers cameras, doorbells and “montion sensors”. Harmless, and worth mentioning only because the page is stamped “Published 09/10/2026”, which is recent enough that nobody has read it since.</p>"
+   },
+   {
+    "heading": "No exchange, and half your money if you have paired it",
+    "html": "<p>AO names five categories it “can't exchange”: “TV &amp; entertainment, computing, smart tech, gardening and DIY products”. Smart tech is on the list, which means that when a device turns out to be the wrong one, AO's answer is a refund rather than a swap.</p><p>The refund route itself is genuinely good. AO's returns page is headed “Free 100 Day Returns” and gives “within 100 days of delivery”, “completely free of charge”. Smart tech is one of the categories with its own named courier route home, with AO saying those products go back through DPD and CollectPlus and “it's all still free!”. Everything in this category also fits AO's Drop at Shop small band, published as “max length 60cm, max width 50cm, max depth 50cm”, so it can be handed in at a shop instead.</p><p>Then the clause that decides what you actually get. “We'll give you a full refund if it's unused, including delivery costs.” And: “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” AO says it is “happy for you to unpack the item and inspect it properly”.</p><p>On a smart device, inspecting it properly is almost meaningless. You cannot tell whether a doorbell works with your phone, your wifi and your existing cameras by looking at it. The only test is to install it, connect it to an app and create an account, and every one of those steps is use. AO's own advice to “check the specs before you buy” is, in effect, the company telling you that its returns policy will not cover a compatibility mistake.</p><p>There is one more AO habit worth knowing here: three of its pages give three different return windows. The returns page says 100 days. The general terms say “within 30 days to receive a refund of the cost of the product”. And AO's Click &amp; Collect page carries a tile headed “30 day returns”. The returns page is the most specific and most generous of the three, and it is the one to have to hand.</p>"
+   },
+   {
+    "heading": "What it costs to get a £20 smart plug to your door",
+    "html": "<p>Smart tech is the cheapest thing AO sells, and that changes which charges matter. There is nothing to install, nothing to disconnect, no old appliance to take away. The entire cost on top of the device is delivery, and that is the one figure AO does not publish anywhere: “Our delivery costs vary with our flexible options - you can see the price when you checkout.”</p><p>Two delivery-related figures are published, and both are large relative to this category. A missed delivery on a small item is charged at “up to £24.99”, which on a smart plug or a pair of bulbs is more than the product cost. And delivery to Northern Ireland is a flat “£32”, with AO adding that “you won't be able to pick a delivery date online”. On a £25 smart speaker, that is a doubling.</p><p>Click &amp; Collect is therefore the obvious route here, and it is free. AO runs it with Yodel across “over 7,000 locations across the UK”. The timings are published: “You might be able to pick a delivery date, but if not, it'll be delivered within 3 days”, orders “can be delivered as late as 9pm”, and “You'll have 10 days to collect once it's been delivered”, with reminders after three days and seven. You need “your unique barcode and a valid ID”.</p><p>The exclusions matter less on smart tech than elsewhere, which is why it suits this category. AO says that with Click &amp; Collect “other services like installation, disposal and recycling won't be available”, none of which applies to a smart bulb, and that “We can't offer finance on any Click &amp; Collect orders”, which also does not apply because nothing here reaches the finance threshold. The service is unavailable “if you live in the Republic of Ireland, the Isle of Man and the Channel Islands”.</p><p>One inconsistency to be aware of when planning. The banner on AO's smart tech section promises “Collect your item free next day with thousands of local Collect shops available”, while the Click &amp; Collect page itself says “within 3 days” and “over 7,000 locations”. The detailed page is stamped “Published 24/02/2021”. Next day and three days are different promises, so check what the checkout actually offers before relying on either.</p>"
+   },
+   {
+    "heading": "The finance that does not reach this category, and the cover that does not stretch",
+    "html": "<p>AO's credit terms are published at the foot of its category pages, including the smart tech page, in a block headed “AO Finance Representative example”: “29.9% APR Representative (variable)”, “29.9% PA Purchase rate (variable)” and a “£1,200 Assumed credit limit”, with credit “provided by NewDay Ltd who will determine your APR, credit limit and available offers” and AO Retail Limited acting as broker on an exclusive basis. Both companies are “authorised and regulated by the Financial Conduct Authority”.</p><p>For smart tech, none of it matters, and for a published reason. Buy now pay later and instalment plans are both “only offered on products costing £200 or more”. A doorbell, a set of bulbs, a plug, a tracker and most speakers sit well below that, so the finance badge on the page is decoration here. Where somebody does build a whole system at once, or buys a smart watch at the expensive end, the £200 floor can be cleared and 29.9% becomes the rate to weigh.</p><p>Cover is the manufacturer's alone. AO's terms say a manufacturer warranty “will usually cover you for a minimum of 1 year for repairs, including parts and labour”, with some manufacturers offering up to 10 years, all of it for domestic use only. AO adds nothing of its own. Separately, a fault confirmed within 30 days of delivery brings a full refund rather than a repair.</p><p>In smart tech the manufacturer's guarantee is only half the question, and the half AO cannot answer is the more important one: how long the device will keep receiving security updates, and whether the features you bought it for depend on a subscription that can change. Nothing on AO's smart tech page addresses either. For a camera or a doorbell sitting on the outside of a house, those are the terms that decide whether it is still useful in five years, and they have to come from the manufacturer.</p><p>Where AO is genuinely useful on price is its price match, which comes with a telephone number: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”, with the claim that it will match “all retailers, even in the sales!”. Smart tech is heavily discounted and heavily bundled, so the same doorbell is often several prices at once.</p>"
+   }
+  ],
+  "pros": [
+   "AO prints the warning that matters most in this category: some kit “will only work with certain brands, so check the specs before you buy”, and it tells you to check your internet first.",
+   "Returns are free and long: “within 100 days of delivery”, “completely free of charge”, on AO's returns page.",
+   "Smart tech has its own named free courier route back, through DPD and CollectPlus, which AO says is “all still free!”.",
+   "Everything in the category fits AO's Drop at Shop small band, so it can be handed in at a shop rather than waiting for a collection.",
+   "Click &amp; Collect is free through Yodel at “over 7,000 locations across the UK”, and its exclusions barely touch this category.",
+   "Collection allows “10 days to collect once it's been delivered”, with reminders after three days and seven.",
+   "AO price matches with a phone number, “call 0161 470 1100”, and claims to match “all retailers, even in the sales!”.",
+   "Delivery runs seven days a week, and small items may arrive by DPD with “a 1-hour timeslot”."
+  ],
+  "cons": [
+   "Smart tech is on AO's list of things it “can't exchange”, so a device that does not fit your system is refunded rather than swapped.",
+   "Pairing a device to an app is use, and AO caps a used product at “a partial refund up to 50% of the cost of the item”.",
+   "AO tells you to check compatibility but gives you nothing to check it with: no hub requirements, no assistant support and no subscription information on its category page.",
+   "Nothing on AO's smart tech page addresses how long a device will receive security updates, which on a camera or doorbell is the term that matters most.",
+   "The delivery charge is not published, and on a category this cheap it is the only charge there is.",
+   "A missed delivery is charged at “up to £24.99”, which exceeds the price of a smart plug or a pair of bulbs.",
+   "Northern Ireland pays a flat “£32” delivery and cannot pick a date online, which can double the cost of a small smart device.",
+   "Finance is irrelevant here, because buy now pay later and instalments are both “only offered on products costing £200 or more”.",
+   "The menu lists seven smart categories and the page shows six tiles, with smart heating reachable only from the menu.",
+   "AO's Click &amp; Collect page promises delivery “within 3 days” while a banner on the smart tech section promises “free next day”, and the detailed page is stamped “Published 24/02/2021”."
+  ],
+  "verdict": "<p>AO is a fine place to buy a smart device you have already decided on, and a poor place to decide. Its own page tells you that some kit only works with certain brands and that you should check the specs first, which is honest and correct, and then offers nothing to check them against: no hub requirements, no assistant compatibility, no subscription terms, and nothing about how long a device will be supported.</p><p>That matters more here than in any other category AO sells, because smart tech cannot be exchanged and a device you have paired to an app is capped at half its price on a refund. The hundred days of free returns protects you against a broken doorbell, not against one that will not talk to your cameras.</p><p>So do the compatibility work on the manufacturer's site, and then come back for the price and the logistics, which is where AO is good. Use Click &amp; Collect, because it is free and its exclusions do not bite on anything this small, and use the price match on 0161 470 1100, because smart tech prices move constantly. Just do not buy anything here you have not already checked elsewhere.</p>",
+  "faqs": [
+   {
+    "q": "Can I exchange a smart device if it does not work with my system?",
+    "a": "<p>No. AO lists the categories it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”, so the only remedy is a refund and a fresh order. Worse, the refund depends on whether you have used it: a full refund applies “if it's unused”, while “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.” On a smart device there is no way to test compatibility without installing it and pairing it to an app, both of which are use. This is why AO's own advice, “check the specs before you buy”, is not a throwaway line: its returns policy will not cover a compatibility mistake.</p>"
+   },
+   {
+    "q": "Does AO tell you whether smart tech will work together?",
+    "a": "<p>It tells you to check, and does not help you check. The sentence on AO's smart tech page reads: “while most of the big names are compatible with each other, there's still the odd bit of tech that'll only work with certain brands, so check the specs before you buy”, preceded by a reminder that “it's important to make sure you have reliable internet connection”. Both are accurate and more than most retailers print. What is missing is the information itself: AO's category page names Ring doorbells, security cameras and smart speakers but gives no hub requirements, no list of which assistants a device answers to, and nothing about subscriptions. Do that research on the manufacturer's site before ordering.</p>"
+   },
+   {
+    "q": "How much does AO charge to deliver a smart plug or a doorbell?",
+    "a": "<p>AO does not say. Its delivery page states that “Our delivery costs vary with our flexible options - you can see the price when you checkout”, and on a category with nothing to install that is the only charge there is. Two related figures are published and both are large next to a cheap device: a missed delivery on a small item costs “up to £24.99”, and delivery to Northern Ireland is a flat “£32” with no online date choice. The sensible route is free Click &amp; Collect through Yodel at “over 7,000 locations across the UK”, where none of the usual exclusions matter, since a smart bulb needs no installation, disposal or recycling and does not reach the £200 finance threshold.</p>"
+   },
+   {
+    "q": "How long do I have to collect a Click &amp; Collect order?",
+    "a": "<p>Ten days. AO's Click &amp; Collect page says “You'll have 10 days to collect once it's been delivered”, with a reminder sent if you have not collected within three days and another after seven. Getting it there takes up to three days: “You might be able to pick a delivery date, but if not, it'll be delivered within 3 days”, and orders “can be delivered as late as 9pm”. You need “your unique barcode and a valid ID” to pick it up. Be aware that a banner elsewhere on AO's site promises collection “free next day”, which does not match the three days on the policy page, and that the policy page is stamped “Published 24/02/2021”.</p>"
+   },
+   {
+    "q": "What guarantee comes with smart tech from AO?",
+    "a": "<p>The manufacturer's, and AO adds nothing of its own. Its terms say a manufacturer warranty “will usually cover you for a minimum of 1 year for repairs, including parts and labour”, with some manufacturers offering up to 10 years and all of it limited to domestic use. A fault confirmed within 30 days of delivery brings a refund rather than a repair. The bigger question in this category is not the guarantee at all but the support period: how long a camera, doorbell or hub will keep getting security updates, and whether its features depend on a subscription. Nothing on AO's smart tech page addresses either, and for anything mounted on the outside of a house those terms matter more than the warranty.</p>"
+   },
+   {
+    "q": "Can I pay monthly for smart home kit at AO?",
+    "a": "<p>Usually not. Buy now pay later and instalment plans are both “only offered on products costing £200 or more”, and most of this category, bulbs, plugs, trackers, doorbells and speakers, sits well below that. Where a purchase does clear £200, such as a whole system bought at once or a smart watch at the expensive end, the published terms apply: “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, with credit “provided by NewDay Ltd” and AO Retail Limited acting as credit broker. Buy now pay later means paying “nothing for 6 or 12 months”; instalments run “over 24, 36 or 48 months”; and deposits cannot be taken.</p>"
+   },
+   {
+    "q": "What does AO's smart tech section actually cover?",
+    "a": "<p>Seven categories in the menu and six on the page. The menu lists smart security, smart heating, smart lighting, smart speakers, smart watches, smart tracking and smart bundles. The page itself shows six tiles, covering smart security, smart lighting, smart speakers, smart wearables, smart tracking and smart bundles, with no smart heating tile, so heating has to be reached through the menu. AO's own description of the section is “smart home devices, home security systems, smart speakers, fitness trackers and wearables from leading brands”, and its prose names Ring doorbells, security cameras and smart speakers specifically. The page is stamped “Published 09/10/2026”.</p>"
+   },
+   {
+    "q": "Will AO match a cheaper price on smart tech?",
+    "a": "<p>It says so and gives a number: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”, alongside the claim that it will match “all retailers, even in the sales!”. Smart tech is worth testing that on, because it is one of the most heavily discounted and most heavily bundled categories in consumer electronics, and the same doorbell or bulb pack can be several different prices in the same week. The detailed conditions sit on AO's price match page rather than in the banner, so read those before relying on it, and have the competing listing in front of you when you ring.</p>"
    }
   ]
  }
