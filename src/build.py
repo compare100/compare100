@@ -57,8 +57,10 @@ TOP_EARLY = ['insurance', 'money', 'travel', 'mobile-phones', 'utilities', 'moto
 # pages in it yet is dropped again further down, right after bycat is built, so
 # declaring one before its pages exist changes nothing on the site.
 EXTRA_CATS = {
-    'appliances': ('Appliances', 'shopping', ''),
-    'floorcare':  ('Floorcare',  'shopping', ''),
+    'appliances': ('Appliances', 'shopping',
+                   '/wp-content/uploads/2026/12/Appliances-Icon-Compare100.webp'),
+    'floorcare':  ('Floorcare',  'shopping',
+                   '/wp-content/uploads/2026/12/Floorcare-Icon-Compare100.webp'),
 }
 for _s, (_n, _p, _i) in EXTRA_CATS.items():
     if _s in catparent:

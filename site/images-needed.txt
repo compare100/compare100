@@ -399,4 +399,6 @@
 /wp-content/uploads/2026/01/business-mobile.webp
 /wp-content/uploads/2026/10/Alfred-Logo.webp
 /wp-content/uploads/2026/12/AO-Logo.webp
+/wp-content/uploads/2026/12/Appliances-Icon-Compare100.webp
+/wp-content/uploads/2026/12/Floorcare-Icon-Compare100.webp
 /wp-content/uploads/icons/icon-180.png
