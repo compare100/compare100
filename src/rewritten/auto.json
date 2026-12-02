@@ -34544,7 +34544,8 @@
     "q": "Is AO's credit worth using on a television?",
     "a": "<p>It depends on a number AO does not publish. Credit comes from NewDay Ltd, with “AO Retail Limited acts as a credit broker for NewDay Ltd on an exclusive basis and is not a lender”. Buy now pay later lets you “pay nothing for 6 or 12 months”, and both that and the instalment plans are “only offered on products costing £200 or more”. Standard instalment plans “spread the cost of the appliance and interest over 24, 36 or 48 months”, and the minimum monthly payment is “the higher of either £5” or the contractual amount. Deposits and split payments cannot be taken. The representative rate is “29.9% APR Representative (variable)” on a “£1,200 Assumed credit limit”, printed in a footer block on AO's category pages rather than on the finance FAQ. On any interest-bearing plan, still ask for the total amount payable in writing before you sign.</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Televisions"
  },
  {
   "slug": "ao-com-appliances",
@@ -34718,7 +34719,8 @@
     "q": "What guarantee comes with an appliance bought from AO?",
     "a": "<p>The manufacturer's, and nothing else. AO's terms say “your manufacturer warranty will usually cover you for a minimum of 1 year for repairs, including parts and labour”, with some makers offering up to 10 years, all of it for domestic use only. AO adds no retailer guarantee of its own. A fault confirmed within the first 30 days of delivery brings a full refund rather than a repair. On changing your mind rather than on faults, AO's returns page is headed “Free 100 Day Returns” and gives everybody 100 days free, while AO's general terms still say 30 days and refer to collection charges that the returns page does not print. The catch on an appliance is the condition rather than the clock: a full refund applies “if it's unused”, and “If the product has been used or installed, you'll be entitled to a partial refund up to 50% of the cost of the item.”</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Appliances"
  },
  {
   "slug": "ao-com-floorcare",
@@ -34883,7 +34885,8 @@
     "q": "Can I swap a vacuum cleaner for a different one rather than get a refund?",
     "a": "<p>Yes. AO lists the categories it “can't exchange” as “TV &amp; entertainment, computing, smart tech, gardening and DIY products”, and floorcare is not among them. That makes a vacuum cleaner one of the easier things to swap at AO, which matters in a category where the usual mistake is buying the right brand in the wrong format: a cordless when the house needed a corded upright, or a bagless when somebody in the house has an allergy. The same condition rules still apply, so the swap is cleanest on a machine that has not been used. If you have bought a bundle, AO says “you must return all items to qualify for a full refund of the price you paid”.</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Floorcare"
  },
  {
   "slug": "currys-appliances",
@@ -35051,7 +35054,8 @@
     "q": "What is the cheapest way to get a washing machine delivered and fitted by Currys?",
     "a": "<p>All-day standard delivery at “From £20”, installation at £30, and carrying the old machine to a store yourself rather than paying £25 for collection. That is £50 of services on top of the machine. The expensive version of the same order is a next-day delivery in a chosen window at “From £45”, installation at £30 and collection at £25, which is £100. The gap between the two is £50, or a sixth of a £300 machine, and every figure in it is published before you choose. If the appliance might not fit through the door, “Door removal &amp; replacement” is £30 on the same list, which is cheaper to order than to improvise on the day.</p>"
    }
-  ]
+  ],
+  "short_title": "Currys Appliances"
  },
  {
   "slug": "amazon-appliances",
@@ -35207,7 +35211,8 @@
     "q": "How big is Amazon's appliance operation?",
     "a": "<p>Amazon publishes very little that answers this directly. Its seller pages lead with scale rather than category detail, quoting “over 200 million Prime members worldwide”, and the refrigerator guide points at Statista and Grand View Research for UK market growth without printing a figure from either. No seller count, no third-party share of appliance sales and no UK appliance market size appears on the pages read on 30 November 2026. What is published is the fee structure, which is specific and dated, and it is more informative about how the category actually works than a market-size statistic would be.</p>"
    }
-  ]
+  ],
+  "short_title": "Amazon Appliances"
  },
  {
   "slug": "currys-floorcare",
@@ -35374,7 +35379,8 @@
     "q": "What does Currys count as a small item, and why does it matter?",
     "a": "<p>Currys publishes the definition because it decides how something is delivered and returned. Small items are “audio products, cameras, computers, gaming products, small appliances and TVs (43” &amp; under)”, and large items are “major appliances like dishwashers, washing machines, tumble dryers, fridges, freezers, ovens and TVs (over 43”)”. A vacuum cleaner is a small appliance, so none of the large-item delivery, installation or £25 recycling charges apply to it. That is mostly good news: a vacuum needs no installation, and the free in-store recycling route covers anything you can carry. The one practical consequence is that the published appliance price table is no guide at all to what a vacuum costs to have delivered.</p>"
    }
-  ]
+  ],
+  "short_title": "Currys Floorcare"
  },
  {
   "slug": "amazon-floorcare",
@@ -35532,7 +35538,8 @@
     "q": "How much does it cost somebody to sell a vacuum cleaner on Amazon?",
     "a": "<p>Amazon publishes the fixed costs plainly: “The Individual plan costs £0.75 per unit sold, and the Professional plan costs £25 (excl. VAT) per month no matter how many units you sell.” On top of that sits a referral fee, which Amazon describes as “a percentage of the total price ... or a minimum amount, whichever is greater”, with “Most referral fees are between 8% and 15%”. Sellers using Amazon's warehouses also pay fulfilment and storage, and a “fuel and logistics-related surcharge” that the pricing page says rises “from 1.5% to 2%” from 2 November 2026. The appliance-specific referral row did not render on Amazon's pricing page when it was read on 30 November 2026, so the exact floorcare rate is not quoted here.</p>"
    }
-  ]
+  ],
+  "short_title": "Amazon Floorcare"
  },
  {
   "slug": "ao-com-no-contract-phones",
@@ -35700,7 +35707,8 @@
     "q": "Is the £39.99 the same as AO's other membership?",
     "a": "<p>No, and they are easy to confuse. The £39.99 is AO Mobile's annual fee, and AO prints it on the AO Mobile pages. AO's other membership, which gives free delivery on any chosen date, free Unpack, free Remove &amp; Recycle and a 100-day return window across the site, does not print its annual fee anywhere on its own terms page, gives no trial length and leaves its own cooling-off section without a number. What the two do have in common is the benefit list: the AO Mobile membership is described as bringing “member-only savings, free delivery, free Unpack, Remove &amp; Recycle” as well. If you are quoted a membership price, check which membership is being sold.</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Phones"
  },
  {
   "slug": "ao-com-computers",
@@ -35865,7 +35873,8 @@
     "q": "Will AO match a cheaper price on a computer?",
     "a": "<p>It says so, and gives a number to ring: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it.” The claim AO makes alongside it is broad, “We'll match all retailers, even in the sales!”, which is wider than most price promises, since many exclude marketplace sellers or sale periods. On computing this is worth using, because the same model number is typically sold by a dozen retailers at a dozen prices and the differences are large. The full conditions sit on AO's price match page rather than on the banner, so read those before relying on it, and have the competing listing in front of you when you call.</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Computers"
  },
  {
   "slug": "ao-com-gaming-and-accessories",
@@ -36030,7 +36039,8 @@
     "q": "Will AO match a cheaper price on a console?",
     "a": "<p>It says so, and publishes a number to ring: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it.” The claim attached to it is unusually wide, “We'll match all retailers, even in the sales!”, since many price promises exclude sale periods or marketplace sellers. Gaming hardware is a good category to test it in, because console and controller prices sit within a pound or two of each other across most retailers until one of them runs a promotion. The detailed conditions are on AO's price match page rather than in the banner, so read those first and have the competing listing open when you call.</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Gaming"
  },
  {
   "slug": "ao-com-smart-things",
@@ -36191,6 +36201,7 @@
     "q": "Will AO match a cheaper price on smart tech?",
     "a": "<p>It says so and gives a number: “If you find your product cheaper somewhere else, call 0161 470 1100 and we'll match it”, alongside the claim that it will match “all retailers, even in the sales!”. Smart tech is worth testing that on, because it is one of the most heavily discounted and most heavily bundled categories in consumer electronics, and the same doorbell or bulb pack can be several different prices in the same week. The detailed conditions sit on AO's price match page rather than in the banner, so read those before relying on it, and have the competing listing in front of you when you ring.</p>"
    }
-  ]
+  ],
+  "short_title": "AO.com Smart Tech"
  }
 ]

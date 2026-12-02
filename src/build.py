@@ -299,8 +299,16 @@ for _slug, _pg in sorted(REWRITTEN.items()):
                          f'not exist: {", ".join(_bad)}')
     _d = (_pg.get('date') or _checked_to_iso(_pg.get('checked', ''))
           or datetime.now().strftime('%Y-%m-%d'))
+    # A rewritten page carries two names and they are not interchangeable. The
+    # <h1> wants the editorial headline; the logo's alt text, the breadcrumb,
+    # the hub table link, the sibling grid caption and the CTA all want a short
+    # brand name. On a WordPress page those are the rewritten title and the
+    # original post title respectively. A new_page has no post title to fall
+    # back on, so it supplies one here as "short_title", and without it the
+    # headline ends up read aloud in place of a brand name.
     posts.append(dict(
-        title=_pg.get('title', _slug), slug=_slug, type='post',
+        title=_pg.get('short_title') or _pg.get('title', _slug),
+        slug=_slug, type='post',
         date=_d, modified=_d, content='', excerpt='',
         seo_title=_pg.get('meta_title', ''), seo_desc=_pg.get('meta_description', ''),
         focuskw='', logo=_pg.get('logo', ''),
