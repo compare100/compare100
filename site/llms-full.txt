@@ -136,7 +136,7 @@
 #### Loans
 
 - [Barclays Personal Loan](https://compare100.com/barclays-personal-loan/): Barclays lends £1,000 to £50,000, quotes a personal rate with no credit-score hit and charges 30 days' interest to settle early. Rates re-checked Oct 
-- [NatWest Personal Loan](https://compare100.com/natwest-personal-loan/): NatWest Personal Loan: Borrow £1k-£50k from 3.9% APR. No fees, flexible terms & overpayments. Compare loans on Compare100.com today.
+- [NatWest Personal Loan](https://compare100.com/natwest-personal-loan/): NatWest lends £1,000 to £50,000 at 7.3% APR representative, with money the same day if you apply before 5:45pm. The rates, terms and the catches.
 - [Santander Personal Loan](https://compare100.com/santander-personal-loan/): Santander now prints five loan rates by amount borrowed: 10.6%, 8.1%, 7.5%, 6.7% and 6.9% APR. Rates, bands and settlement terms checked 23 October 20
 - [Tesco Bank Personal Loan](https://compare100.com/tesco-bank-personal-loan/): Tesco Bank Personal Loan: Borrow £1k-£35k from 3.4% APR. No fees, flexible terms & overpayments. Compare loans on Compare100.com today.
 
@@ -151,7 +151,7 @@
 #### Pensions
 
 - [Aviva Pension](https://compare100.com/aviva-pension/): Aviva Pension: 0.35% a year to £500,000, nothing above and nothing on cash, £25 a month to start, 5,000+ funds. Charges and complaints, checked Novemb
-- [Legal & General Pension](https://compare100.com/legal-general-pension/): Legal & General Pension: Low fees, up to £60k contributions, tax relief. Investment options. Compare pensions on Compare100.com.
+- [Legal & General Pension](https://compare100.com/legal-general-pension/): L&G's Personal Pension costs 0.25% plus 0.31% in fund charges — 0.56% a year, or £5.60 per £1,000. What that buys, and what the £100 minimum gets you.
 - [PensionBee Pension](https://compare100.com/pensionbee-pension/): PensionBee Pension: Simple, low fees, £60k contributions, tax relief. App-based. Compare pensions on Compare100.com.
 - [Scottish Widows Pension](https://compare100.com/scottish-widows-pension/): Scottish Widows Pension: Low fees from 0.6%, up to £60k contributions, tax relief. Ethical funds. Compare pensions on Compare100.com today.
 - [Standard Life Pension](https://compare100.com/standard-life-pension/): Standard Life Pension: Low fees, £60k contributions, tax relief. Wide investments. Compare pensions on Compare100.com.
@@ -180,7 +180,7 @@
 - [APH Airport Parking](https://compare100.com/aph-airport-parking/): APH has parked cars since 1980 and scored 80% with Which? in March 2026. Gatwick park and ride from £7.49 a day, plus the cancellation tiers to read f
 - [Airport Parking Shop Airport Parking](https://compare100.com/airport-parking-shop-airport-parking/): Manchester parking at £4.82 a day and Gatwick at £7.20 on 24 September 2026. The eight brokers behind the results, the cancellation fees and who you p
 - [Holiday Extras Airport Parking](https://compare100.com/holiday-extras-airport-parking/): What Holiday Extras airport parking costs at Gatwick and Heathrow, how its three fare types differ, and what a cancellation voucher is really worth.
-- [Looking4Parking Airport Parking](https://compare100.com/looking4parking-airport-parking/): Looking4Parking Airport Parking: From £3.50/day. Secure, 60% off. Best Price Guarantee. Compare deals on Compare100.com.
+- [Looking4Parking Airport Parking](https://compare100.com/looking4parking-airport-parking/): Looking4.com is Manchester Airports Group's parking site. Eight days at Gatwick from £47.99, 1,200 car parks, and the £9.50 cancellation fee explained
 - [Park and Go Airport Parking](https://compare100.com/park-and-go-airport-parking/): Park and Go is a booking agent for 70-odd UK airport car parks. We priced eight days at Heathrow at £81 keeping your own keys, and read the small prin
 - [Purple Parking Airport Parking – Compare Park & Ride vs Meet and Greet](https://compare100.com/purple-parking-airport-parking/): Purple Parking covers 31 UK airports and ports, with Gatwick parking from £33.75 a week. Who you really book with, what it costs, and the terms that b
 
@@ -189,14 +189,14 @@
 - [Campsites.co.uk Campsites and Resorts](https://compare100.com/campsites-co-uk-campsites-and-resorts/): Campsites.co.uk lists 3,200+ UK camping, glamping and touring sites with no booking fee. Who really sets the deposit, and what the price promise does.
 - [Eurocamp Campsites and Resorts](https://compare100.com/eurocamp-campsites-and-resorts/): Eurocamp takes a £99 early-bird deposit and the balance 56 days out. We read its own booking pages to see what the price covers and where the protecti
 - [Gusto Camp Campsites and Resorts](https://compare100.com/gusto-camp-campsites-and-resorts/): Gustocamp rents luxury mobile homes at Italian campsites for a 20% deposit. It sells no travel, holds no ATOL, and charges the full cost from 28 days 
-- [Hipcamp Campsites and Resorts](https://compare100.com/hipcamp-campsites-and-resorts/): Hipcamp Campsites & Resorts: UK outdoor stays. 300,000+ sites worldwide. Private land, fire pits, pet-friendly. Photos, reviews. Compare now!
+- [Hipcamp Campsites and Resorts](https://compare100.com/hipcamp-campsites-and-resorts/): Hipcamp lists 11,765 UK campsites, from £15 a night for a tent pitch to £200 for a treehouse. What you pay up front, and who covers what.
 - [Pitchup Campsites and Resorts](https://compare100.com/pitchup-campsites-and-resorts/): Pitchup.com lists 6,371 campsites and holiday parks, charges campers no booking fee and takes a 15% deposit. What its rate parity rule means for your 
 
 #### Cheap Flights
 
-- [Google Flights Cheap Flights](https://compare100.com/google-flights-cheap-flights/): Google Flights: Fast, smart search for cheap flights. Compare fares, track trends, set alerts. Find deals on Compare100.com.
-- [Kayak Cheap Flights](https://compare100.com/kayak-cheap-flights/): Kayak Cheap Flights: Award-winning search. Compare fares, use Price Forecast & Explore tools. Find deals on Compare100.com.
-- [Momondo Cheap Flights](https://compare100.com/momondo-cheap-flights/): Momondo Cheap Flights: Compare millions of fares. Best prices, Price Calendar, Flight Insight. Compare on Compare100.com.
+- [Google Flights Cheap Flights](https://compare100.com/google-flights-cheap-flights/): Google Flights searches 300+ airlines and agents for nothing and adds no fee of its own. What the price covers, who you buy from, and what UK users mi
+- [Kayak Cheap Flights](https://compare100.com/kayak-cheap-flights/): KAYAK searches 700+ travel sites for nothing. What the free search covers, how the results are ordered in KAYAK's own words, and who you book with.
+- [Momondo Cheap Flights](https://compare100.com/momondo-cheap-flights/): momondo is free to search with no booking fee. What it really costs, who you book with, how results are ordered, and the date under its booking advice
 - [Secret Flight Club Cheap Flights](https://compare100.com/secret-flight-club-cheap-flights/): Secret Flight Club emails flight deals for £36 a year after a 7-day trial. It books nothing itself, renews with no notice and refunds nothing.
 - [Skyscanner Cheap Flights](https://compare100.com/skyscanner-cheap-flights/): Skyscanner Cheap Flights: Leading platform for best prices. Track drops, explore anywhere. No hidden fees. Compare deals on Compare100.com.
 
@@ -212,7 +212,7 @@
 
 - [Avis Holiday Car Hire](https://compare100.com/avis-holiday-car-hire/): Avis UK's damage excess runs £1,600 to £2,500 by car group, or £0 with Vehicle Cover. Age rules, the £300 hold and Which?'s 64% score, checked October
 - [Europcar Holiday Car Hire](https://compare100.com/europcar-holiday-car-hire/): Europcar's excess is £2,000 on a small car, £0 with Premium Protection at £60.50 a day. The damage matrix, the fees and four years of its own tariffs.
-- [Holiday Autos Holiday Car Hire](https://compare100.com/holiday-autos-holiday-car-hire/): Holiday Autos Car Hire: 30K+ locations from £12/day. Free cancel, no CC fees. Compare providers. Book on Compare100.com.
+- [Holiday Autos Holiday Car Hire](https://compare100.com/holiday-autos-holiday-car-hire/): Holiday Autos searches 550 car hire suppliers and refunds up to £2,500 of excess. What its Premium Insurance covers, what it costs and what it leaves 
 - [Rentalcars.com Holiday Car Hire](https://compare100.com/rentalcars-com-holiday-car-hire/): Rentalcars.com Holiday Car Hire: 60K+ locations, from £15/day. Top brands. No hidden fees. Compare on Compare100.com.
 - [Sixt Holiday Car Hire](https://compare100.com/sixt-holiday-car-hire/): Sixt Holiday Car Hire: Premium rentals, 2.1K+ locations. Luxury fleet, Sixt+ monthly. Free cancel. Compare on Compare100.com.
 
@@ -230,7 +230,7 @@
 - [Booking.com Hotels](https://compare100.com/booking-com-hotels/): Booking.com lists 4.4 million places to stay. Since July 2024 hotels have been free to price their own sites lower. How to use that before you book.
 - [Expedia Hotels](https://compare100.com/expedia-hotels/): Expedia lists London rooms from £59 a night including taxes. What ATOL 5788 covers, what One Key pays back, and what a hotel-only booking does not get
 - [HotelPlanner Hotels](https://compare100.com/hotelplanner-hotels/): HotelPlanner lists London rooms from $60 and puts its average three-star London group rate at $111.36. How the bidding works, and what the terms say.
-- [Hotels.com Hotels](https://compare100.com/hotels-com-hotels/): Hotels.com Hotels: 435K+ properties. Rewards (10 nights get 1 free), free cancellations, price match. Book on Compare100.com.
+- [Hotels.com Hotels](https://compare100.com/hotels-com-hotels/): Hotels.com lists London rooms from £64 a night, taxes and fees in. Ten nights earns £100 back, but rooms under £75 do not count. 14 November 2026.
 - [LateRooms.com – Last-Minute Hotel Deals](https://compare100.com/laterooms-hotel-deals/): LateRooms lists UK rooms from £18 a night and London from £34, and free membership cuts up to 15% more. Prices and small print, checked 19 September 2
 - [Luxury Escapes – Exclusive Hotel Deals](https://compare100.com/luxury-escapes-exclusive-hotel-deals/): Luxury Escapes shows member and non-member prices openly, from £219 for two nights. It says it is ATOL protected but publishes no ATOL number we could
 - [Trip.com – Global Hotel Deals](https://compare100.com/trip-com-global-hotel-deals/): Trip.com holds ATOL 11572 for flight-only sales through a UK company. Hotels run under Singapore law, and we found London, Kentucky in the results.
@@ -239,15 +239,15 @@
 
 - [Avanti West Coast Train Tickets](https://compare100.com/avanti-west-coast-train-tickets/): Avanti charges £0 booking fee and pays Delay Repay from 15 minutes late. The automatic claim, the £5 station refund fee and the 7 March 2027 handover.
 - [Eurostar Train Tickets](https://compare100.com/eurostar-train-tickets/): Eurostar charges £0 to book online and £12 by phone or at a station. Fares from £39, the refund fees, check-in times and what a delay actually pays.
-- [LNER Train Tickets](https://compare100.com/lner-train-tickets/): LNER Train Tickets: UK high-speed rail. London to Edinburgh, Leeds, Newcastle from £15. Azuma trains, Wi-Fi, savings. Book now!
-- [National Rail Train Tickets](https://compare100.com/national-rail-train-tickets/): National Rail Train Tickets: UK rail journeys. 2,700+ stations. Live updates, digital tickets. Save with Advance fares. Compare trips now!
+- [LNER Train Tickets](https://compare100.com/lner-train-tickets/): LNER adds no booking fee and its best London to Newcastle Advance single was £27.60. Fares, the 70min Flex ticket, Delay Repay and the refund rules.
+- [National Rail Train Tickets](https://compare100.com/national-rail-train-tickets/): National Rail charges no booking fee because it sells no tickets. The Conditions of Travel, the 60-minute compensation floor, refunds and railcard pri
 - [Trainline Train Tickets](https://compare100.com/trainline-train-tickets/): Trainline's booking fee runs from 59p to £2.79, and nothing in the app on the day. The refund ladders, the 1 April 2026 rule change and who pays for d
 
 #### UK Boating Holidays
 
 - [Anglo Welsh UK Boating Holidays: Explore Iconic UK Canals with No License Needed in 2025](https://compare100.com/anglo-welsh-uk-boating-holidays/): Anglo Welsh hires narrowboats for 2 to 12 from nine wharves. Week and short-break prices, the £110 fuel deposit, the £50 waiver and what it leaves out
 - [Black Prince Holidays UK Boating Holidays](https://compare100.com/black-prince-holidays-uk-boating-holidays/): Black Prince Holidays: 9 bases from £75/day. No experience, training, pet-friendly. Book UK canal trip on Compare100.com.
-- [Le Boat Boating Holidays: Your Ultimate Guide to Self-Drive UK Canal & River Adventures in 2025](https://compare100.com/le-boat-uk-boating-holidays/): Le Boat Boating Holidays: Self-drive UK, no license needed. Full training. Family boats. Book on Compare100.com.
+- [Le Boat Boating Holidays: Your Ultimate Guide to Self-Drive UK Canal & River Adventures in 2025](https://compare100.com/le-boat-uk-boating-holidays/): Le Boat hires cruisers from Benson, Chertsey and Laggan from £1,079 a week. The three British bases, the engine-hour fuel charge and the deposit, expl
 - [Richardsons Boating Holidays UK Boating Holidays](https://compare100.com/richardsons-boating-holidays-uk-boating-holidays/): Richardsons Boating Holidays: Norfolk Broads from £65/day. No license, pet-friendly. Book UK canal trip on Compare100.com.
 - [SamBoat Boat Rental: Hire a Yacht, Catamaran or Motorboat Worldwide](https://compare100.com/samboat-boat-rental/): SamBoat lists 50,000+ boats worldwide and 161 in the UK. What a week costs, the 20% commission, the deposit rules and who you deal with if it goes wro
 - [Waterways Holidays UK Boating Holidays: Explore 40+ UK Waterways with No Experience Needed in 2025](https://compare100.com/waterways-holidays-uk-boating-holidays/): Waterways Holidays: 40+ UK locations from £70/day. No experience, full training, flexible. Book canal escape on Compare100.com.
@@ -256,7 +256,7 @@
 
 - [Cruise Critic Worldwide Cruises: Your Essential Guide to Reviews & Deals in 2025](https://compare100.com/cruise-critic-worldwide-cruises/): Cruise Critic carries 700,000+ reviews of 1,100 ships and charges readers nothing. We checked its ratings, partner fares and small print on 23 October
 - [Cruise Nation Worldwide Cruises: Your Gateway to Unbeatable Cruise Deals in 2025](https://compare100.com/cruise-nation-worldwide-cruises/): Cruise Nation sells 7-night cruises from £395pp and bundles flights, hotels and port taxes. Who you contract with, what the fees are and what is prote
-- [MSC Cruises Worldwide Cruises: Elegant Voyages & Family Adventures in 2025](https://compare100.com/msc-cruises-worldwide-cruises/): MSC Cruises Worldwide Cruises: 150+ destinations, all-inclusive from £250. Modern fleet. Compare deals on Compare100.com.
+- [MSC Cruises Worldwide Cruises: Elegant Voyages & Family Adventures in 2025](https://compare100.com/msc-cruises-worldwide-cruises/): MSC puts port taxes and service charges in the fare, saving about £100 a week per person. What Bella, Fantastica and Aurea buy, checked 21 November 20
 - [P&O Cruises Worldwide Cruises: Luxurious Sea Journeys & Tailored Experiences in 2025](https://compare100.com/po-cruises-worldwide-cruises/): P&O Cruises Worldwide Cruises: 200+ destinations from £299. Adults-only/family, modern ships. Book your luxury cruise on Compare100.com.
 - [Royal Caribbean Worldwide Cruises: Your Ultimate Adventure for Global Exploration in 2025](https://compare100.com/royal-caribbean-worldwide-cruises/): Royal Caribbean Worldwide Cruises: 300+ destinations from £350. Innovative ships. Compare deals on Compare100.com.
 
@@ -277,7 +277,7 @@
 - [Affordable Mobiles No Contract Phones](https://compare100.com/affordable-mobiles-no-contract-phones/): Affordable Mobiles listed 13 SIM-free phones from £479 on 24 September 2026. The prices, the modified-stock rule, the warranty ladder and who actually
 - [Carphone Warehouse Phones: Compare Handset Deals and Save](https://compare100.com/carphone-warehouse-phones/): Carphone Warehouse phone deals under Currys: contracts from £14.99 a month, free next-day delivery, three networks and what the paperwork actually say
 - [Currys No Contract Phones](https://compare100.com/currys-no-contract-phones/): Currys listed 360 SIM-free phones from £24.00 on 23 October 2026. The prices, free store collection, the 29.9% instalments and the 2G clock.
-- [Mobiles.co.uk No Contract Phones](https://compare100.com/mobiles-co-uk-no-contract-phones/): Mobiles.co.uk No Contract Phones: Latest smartphones from £250. Free delivery, returns, financing, cashback. Own outright. Compare now!
+- [Mobiles.co.uk No Contract Phones](https://compare100.com/mobiles-co-uk-no-contract-phones/): Mobiles.co.uk SIM-free prices run £99 to £1,399, five iPhones match Apple's own price, delivery is free by DPD, and the warranty line says 12 months.
 - [Samsung No Contract Phones](https://compare100.com/samsung-no-contract-phones/): Samsung No Contract Phones: Latest Galaxy S25, Z Fold 7, A55. From £400. Free delivery, trade-in. Own outright. Compare now!
 
 #### New Phone Contract
@@ -291,7 +291,7 @@
 
 #### Phone Insurance
 
-- [Go Compare Phone Insurance](https://compare100.com/go-compare-phone-insurance/): Go Compare: Phone insurance from £4/month. Covers theft, loss, damage. Fast claims, worldwide. Compare today!
+- [Go Compare Phone Insurance](https://compare100.com/go-compare-phone-insurance/): Go.Compare compares gadget and mobile phone cover free of charge. Who builds its quote journey, the price it publishes, and where contents cover stops
 - [Insurance2go Phone Insurance](https://compare100.com/insurance2go-phone-insurance/): Insurance2go covers phones from £1.99 a month with unlimited claims and 94% accepted in 2024. The excess ladder, the insurers and the claim rules, che
 - [Protect Your Bubble Phone Insurance](https://compare100.com/protect-your-bubble-phone-insurance/): £5.99 a month on an iPhone 17 256GB with the new-phone discount, or £16.99 for any three gadgets. Unlimited repairs, worldwide cover, Defaqto 5 stars.
 - [Row.co.uk Phone Insurance](https://compare100.com/row-co-uk-phone-insurance/): Row.co.uk covers phones and gadgets from £1.49 a month, underwritten by Collinson. We check the tiered excess, the 12-month age limit and how claims a
@@ -300,7 +300,7 @@
 #### Recycle Your Phone
 
 - [Envirofone Recycle Your Phone](https://compare100.com/envirofone-recycle-your-phone/): Envirofone quotes up to £1,450 and pays the day your phone lands. We read its terms, its price pages and its Which? rating to see what a trade-in is w
-- [Mazuma Mobile Recycle Your Phone](https://compare100.com/mazuma-mobile-recycle-your-phone/): Mazuma Mobile Recycle Your Phone: Cash for old phones. Up to £500. Free postage, same-day payment, cheque. Price promise. Compare now!
+- [Mazuma Mobile Recycle Your Phone](https://compare100.com/mazuma-mobile-recycle-your-phone/): Mazuma pays 100% of its quote or returns your phone free, and holds the price for 14 days. We read its promises, postage terms and Companies House fil
 - [MusicMagpie Recycle Your Phone](https://compare100.com/musicmagpie-recycle-your-phone/): MusicMagpie Recycle Your Phone: Cash for old phones. Up to £450. Free postage, same-day payment. Price lock. Compare now!
 - [O2 Recycle Your Phone](https://compare100.com/o2-recycle-your-phone/): O2 Recycle Your Phone: Cash for old phones. Up to £350. Free postage, same-day payment, O2 credit. Price promise. Compare now!
 - [Vodafone Recycle Your Phone](https://compare100.com/vodafone-recycle-your-phone/): Vodafone Recycle Your Phone: Cash for old phones. Up to £300. Free postage, same-day payment, price promise. Compare now!
@@ -309,12 +309,12 @@
 
 - [Alfred Household Bills Membership](https://compare100.com/alfred-household-bills/): Alfred bundles energy, mobile, broadband and insurance for £195 a year, no mark-up. Who it suits, who it doesn't, and how it compares to Utility Wareh
 - [Carphone Warehouse SIM Only Deals: Compare Plans and Save](https://compare100.com/carphone-warehouse-sim-only/): The cheapest SIM-only plan here is £6 a month for 20GB. We price what the contract length is worth, which brand roams free, and how the cashback arriv
-- [Lebara SIM Only](https://compare100.com/lebara-sim-only/): Lebara SIM Only: UK international plans. No contracts, from £5/month. Free international minutes, 5G. Data plans to unlimited. Compare now!
+- [Lebara SIM Only](https://compare100.com/lebara-sim-only/): Lebara SIM-only plans start at £5 a month on Vodafone's network, with no annual rise since 2020. We check the caps, the roaming and the exit terms.
 - [Smarty SIM Only](https://compare100.com/smarty-sim-only/): Smarty SIM Only: UK affordable plans 2025. No contracts, from £6/month. Free EU roaming, 5G. Money-back scheme. Compare deals now!
 - [Voxi SIM Only](https://compare100.com/voxi-sim-only/): Voxi SIM Only: UK flexible plans. No contracts, from £10/month. Free social media data, 5G. Endless Social Media. Compare deals now!
 - [breeze eSIM Review: Travel Data Plans You Can Set Up in Minutes](https://compare100.com/breeze-esim-review/): Breeze sells data-only travel eSIMs across 190+ countries from $3.99. Who runs it, which networks you join, what 10GB costs and the clauses to read fi
-- [giffgaff SIM Only](https://compare100.com/giffgaff-sim-only/): giffgaff SIM Only: Flexible UK plans. No contracts, from £5/month. Free EU roaming, 5G, goodybags. Community support. Compare now!
-- [iD Mobile SIM Only](https://compare100.com/id-mobile-sim-only/): iD Mobile SIM Only: UK flexible plans 2025. No contracts, unbeatable prices from £7/month. Data rollover, EU roaming, 5G. Compare deals now!
+- [giffgaff SIM Only](https://compare100.com/giffgaff-sim-only/): giffgaff SIM-only plans start at £6 for 2GB. We price all three commitment levels, the 18-month early exit charge and the 5GB EU roaming cap.
+- [iD Mobile SIM Only](https://compare100.com/id-mobile-sim-only/): iD Mobile SIM only starts at £6 for 6GB, or 10GB over 24 months. Every plan gets a free bill cap, data rollover and roaming in 50 destinations.
 
 ### Utilities
 
@@ -392,9 +392,9 @@
 
 - [Audi New Cars](https://compare100.com/audi-new-cars/): What a new Audi costs in October 2026: range prices from £24,870 to £89,555, the £440 tax supplement, the 60,000-mile warranty cap and the EV charger 
 - [BYD New Cars](https://compare100.com/byd-new-cars/): What a new BYD costs in October 2026: £18,650 for a Dolphin Surf up to £58,990, six years of warranty, and why no BYD qualifies for the £3,750 grant.
-- [Ford New Cars](https://compare100.com/ford-new-cars/): Ford New Cars: UK drivers. Vehicles from £19,000. Mustang Mach-E (EV), Kuga Hybrid. 3-year warranty, advanced connectivity. Compare now!
-- [Honda New Cars](https://compare100.com/honda-new-cars/): Honda New Cars: Reliable, stylish vehicles from £20,000. Civic Hybrid, HR-V, Honda e (EV). 5-year warranty, advanced safety. Compare now!
-- [Mercedes-Benz New Cars](https://compare100.com/mercedes-benz-new-cars/): Mercedes-Benz New Cars: UK luxury vehicles 2025. Electric EQS, sporty C-Class from £30,000. Premium interiors, advanced safety. Compare now!
+- [Ford New Cars](https://compare100.com/ford-new-cars/): What a new Ford costs in November 2026: £27,145 for a Puma, £29,995 for the electric one before a £3,750 grant, and where the £40,000 tax line falls.
+- [Honda New Cars](https://compare100.com/honda-new-cars/): What a new Honda costs in November 2026: £18,995 for the electric Super-N, £28,475 for a Jazz, and why no Honda gets the £3,750 Electric Car Grant.
+- [Mercedes-Benz New Cars](https://compare100.com/mercedes-benz-new-cars/): Mercedes-Benz UK prices every car it sells, from £31,870 to £243,450. What the range costs, the £440 tax 50 of them pay, and the battery terms.
 - [Nissan New Cars](https://compare100.com/nissan-new-cars/): Nissan New Cars: UK drivers 2025. Innovative vehicles from £21,000. Electric Leaf, Qashqai. ProPILOT safety, 3-year warranty. Compare now!
 - [Tesla New Cars](https://compare100.com/tesla-new-cars/): Tesla New Cars: UK drivers 2025. Cutting-edge EVs from £40,000. Model 3, Model Y. Autopilot, over-the-air updates. Drive the future.
 - [Toyota New Cars](https://compare100.com/toyota-new-cars/): Toyota New Cars: Dependable vehicles from £18,000. Hybrid Corolla, electric bZ4X. Fuel efficient, advanced safety, 5-year warranty.
@@ -406,15 +406,15 @@
 - [Auto Trader Sell My Car](https://compare100.com/auto-trader-sell-my-car/): Sell to 5,000+ trade buyers for £0, free collection, same-day payment in 48 hours. What the free route costs you, and the 49% joint venture behind it.
 - [Carwow Sell My Car](https://compare100.com/carwow-sell-my-car/): Selling through Carwow costs you nothing — free listing, free collection, payment on the day. The buying dealer pays from £199. Checked 17 October 202
 - [Cazoo Sell My Car](https://compare100.com/cazoo-sell-my-car/): Cazoo values your car free online and holds the offer for 7 days. What the £99 pickup covers, when you actually get paid, and which cars it turns away
-- [Motorway Sell Your Car](https://compare100.com/motorway-sell-your-car/): Motorway Sell Your Car: Valuations up to £40,000. 5K+ dealers, competitive bidding. Free home collection, fast payment. Compare now!
+- [Motorway Sell Your Car](https://compare100.com/motorway-sell-your-car/): Motorway's service fee runs £29.99 to £119.99 and is only taken once the car sells, with nothing to pay under £1,000. Checked 20 November 2026.
 - [We Buy Any Car, Sell Your Car](https://compare100.com/we-buy-any-car-sell-your-car/): We Buy Any Car Sell Your Car: Quick way to sell, valuations up to £50,000. Instant quotes, free pick-up, 30min sale. Compare now!
 
 #### Servicing
 
 - [ATS Euromaster Servicing](https://compare100.com/ats-euromaster-servicing/): ATS Euromaster stopped servicing cars on 1 May 2026, yet five non-tyre guarantee categories are still paid. The claim route and the evidence needed.
-- [Formula One Autocentres Servicing](https://compare100.com/formula-one-autocentres-servicing/): Formula One Autocentres Servicing: UK vehicle maintenance. MOTs, oil changes, full services from £60. 100+ centres. Online booking.
+- [Formula One Autocentres Servicing](https://compare100.com/formula-one-autocentres-servicing/): Formula One Autocentres charges £135 for a full service on a 1000cc car, rising £10 a band to £175 at 2500cc. The prices, the checks and the small pri
 - [Kwik Fit Servicing](https://compare100.com/kwik-fit-servicing/): Kwik Fit servicing prices are published up front: interim from £186.95, full from £246.95, MOT bundles from £281.95. What each one covers, and what it
-- [Mr Clutch Servicing](https://compare100.com/mr-clutch-servicing/): Mr Clutch Servicing: UK vehicle maintenance. MOTs, clutch repairs, full services from £50. 40+ centres. Online booking, transparent pricing.
+- [Mr Clutch Servicing](https://compare100.com/mr-clutch-servicing/): Mr Clutch prices a full service from £261.95 and an MOT from £41.99, and backs a new clutch for two years or 20,000 miles. Prices checked November 202
 - [National Tyres and Autocare Servicing](https://compare100.com/national-tyres-and-autocare-servicing/): National servicing prices run from £219.99 by engine size, parts are guaranteed two years or 24,000 miles, and the bundled MOT undercuts the legal cap
 
 #### Tyres
@@ -422,7 +422,7 @@
 - [ATS Euromaster Tyres](https://compare100.com/ats-euromaster-tyres/): ATS Euromaster stopped trading on 1 May 2026, but Masterservice tyre guarantees are still being paid. The claim route, the tread bands and where to go
 - [Black Circles Tyres](https://compare100.com/black-circles-tyres/): Blackcircles sells tyres from £50.68 fully fitted, with VAT, fitting, balancing, valve and disposal in the price and 2,200 local garages doing the wor
 - [Kwik Fit Tyres](https://compare100.com/kwik-fit-tyres/): Kwik Fit fits tyres at over 600 centres. What the fully fitted price covers, the £20.50 no discount touches, the guarantee, TyreCare and the tread rul
-- [MyTyres](https://compare100.com/mytyres/): MyTyres: UK drivers 2025. Affordable tyre selection from £30. 100+ brands, free delivery on 2+. Thousands of fitting partners. Compare now!
+- [MyTyres](https://compare100.com/mytyres/): MyTyres lists 133 offers in a 205/55 R16, from £42.82 delivered. What the price already covers, who the UK seller is, and why the small print says 201
 - [Tyres.Net](https://compare100.com/tyres-net/): Tyres.net lists 750 offers for a 205/55 R16, from £35.58. What the price covers, who you actually buy from, and the fitting charge nobody shows.
 
 #### Vehicle Inspections
@@ -430,7 +430,7 @@
 - [AA Vehicle Inspections](https://compare100.com/aa-vehicle-inspections/): AA vehicle inspections cost £110 to £339, with online booking, a video report and a digital battery test on the Advanced. Checked 15 September 2026.
 - [CarExamer](https://compare100.com/carexamer/): CarExamer sends a self-employed mechanic to the car: Basic from £142.99, 100+ checks in 70 minutes, report in five hours. Prices and terms checked.
 - [ClickMechanic](https://compare100.com/clickmechanic/): ClickMechanic inspects a used car from £79 with 86 to 185 checks, a road test and same or next-day booking. Prices, limits and what it misses.
-- [My Car Inspections](https://compare100.com/my-car-inspections/): My Car Inspections: UK drivers 2025. Independent vehicle checks from £80. 100+ points, mechanical/accident history. Nationwide. Compare now!
+- [My Car Inspections](https://compare100.com/my-car-inspections/): My Car Inspections checks write-offs, imports and EVs of any age at the seller's door, with a 300+ point report in 24 hours. Prices are quote-only.
 - [RAC Vehicle Inspections](https://compare100.com/rac-vehicle-inspections/): RAC vehicle inspections run from £132 to £290, up to a 307-point check with a 20-mile road test. Prices, limits and small print, checked 14 September 
 
 #### Vehicle Parts
@@ -453,10 +453,10 @@
 #### Children's Fashion
 
 - [Amazon Children's Fashion](https://compare100.com/amazon-childrens-fashion/): Children's clothes on Amazon start at £1 on Amazon Haul. What you pay, how long you get to send it back, and the two safety rules that apply only to k
-- [Gap Kids Children's Fashion](https://compare100.com/gap-kids-childrens-fashion/): Gap Kids Children’s Fashion: UK parents 2025. Stylish, comfy kids’ wear from £10. Durable basics, fun designs. Babies to tweens. Shop now!
-- [JoJo Maman Bébé Children's Fashion](https://compare100.com/jojo-maman-bebe-childrens-fashion/): JoJo Maman Bébé Children’s Fashion: Charming baby & toddler wear from £10. soft fabrics. Practical, adorable outfits. Shop now!
-- [Marks & Spencer Children's Fashion](https://compare100.com/marks-spencer-childrens-fashion/): Marks & Spencer Children’s Fashion: Quality kids’ clothing from £5. Sustainable fabrics, uniforms, casual, party outfits. Shop now!
-- [Next Children's Fashion](https://compare100.com/next-childrens-fashion/): NEXT Children’s Fashion: Versatile kids’ clothing from £5. Quality Playwear and Occasion Pieces. Babies to older children. Shop now!
+- [Gap Kids Children's Fashion](https://compare100.com/gap-kids-childrens-fashion/): Gap Kids UK: baby and toddler lines from £10, kids' clothes to £35, £4.95 home delivery or free collection at 500+ shops. Checked 14 November 2026.
+- [JoJo Maman Bébé Children's Fashion](https://compare100.com/jojo-maman-bebe-childrens-fashion/): JoJo Maman Bébé baby clothes start at £12, with free next-day delivery over £60 and free collection at 500+ shops. Prices checked 15 November 2026.
+- [Marks & Spencer Children's Fashion](https://compare100.com/marks-spencer-childrens-fashion/): M&S has held school uniform prices since 2021 and guarantees kidswear for 365 days. The prices, the £75 delivery basket and the new branded-item cap.
+- [Next Children's Fashion](https://compare100.com/next-childrens-fashion/): Next delivers to any of its 458 stores free with no minimum spend, and charges £4.95 to any home. What the delivery, returns and nextpay small print c
 - [Vertbaudet Children's Fashion](https://compare100.com/vertbaudet-childrens-fashion/): Vertbaudet Children’s Fashion: UK parents 2025. Chic, affordable kids’ wear from £5. French-inspired, mix-and-match. Shop now!
 
 #### Computers
@@ -465,15 +465,15 @@
 - [Amazon Computers](https://compare100.com/amazon-computers/): Amazon Renewed computers carry a one-year guarantee and a battery floor of 80%. Seller fees, VAT invoices and the safety register, checked 25 Septembe
 - [Dell UK Computers](https://compare100.com/dell-uk-computers/): Dell UK Computers: UK shoppers 2025. Powerful devices from £350. XPS for work, Alienware for gaming. 1-year warranty. Shop now!
 - [Ebuyer Computers](https://compare100.com/ebuyer-computers/): Ebuyer was bought out of administration by Frasers Group in August 2025. Same catalogue, new owner, and a returns policy written for a clothing shop.
-- [HP UK Computers](https://compare100.com/hp-uk-computers/): HP UK Computers: UK shoppers 2025. Reliable laptops & desktops. Perfect for work or gaming. Cutting-edge tech, 1-year warranty. Shop now!
-- [Lenovo UK Computers](https://compare100.com/lenovo-uk-computers/): Lenovo UK Computers: UK shoppers 2025. High-performance devices from £250. ThinkPad for work, Legion for gaming. 1-year warranty.
+- [HP UK Computers](https://compare100.com/hp-uk-computers/): HP sells direct in the UK from £259 with a one-year warranty, free 1–2 day delivery and 0% over 36 months. What the RRPs, Care Packs and small print s
+- [Lenovo UK Computers](https://compare100.com/lenovo-uk-computers/): Lenovo sells direct in the UK on a one-year warranty with the battery capped at 12 months. What the upgrades add, how returns work and what is missing
 
 #### Fitness & Wearables
 
 - [Amazon Fitness & Wearables](https://compare100.com/amazon-fitness-wearables/): Which? put wrist heart-rate error at 1.1% to 2.58% across 58 devices. Amazon's watch fees, Renewed cover and two Fitbit notices, checked 25 September 
 - [Apple Watch Fitness & Wearables](https://compare100.com/apple-watch-fitness-wearables/): Apple Watch runs £219 to £900 in the UK: the one-year guarantee, AppleCare+ at a £49 excess and which sensors a regulator has seen. Checked 29 Sept 20
-- [Fitbit Fitness & Wearables](https://compare100.com/fitbit-fitness-wearables/): Fitbit Fitness & Wearables: UK shoppers. Smart trackers. Step/sleep tracking, GPS. Syncs seamlessly for health insights. Stay fit. Shop now!
-- [Garmin Fitness & Wearables](https://compare100.com/garmin-fitness-wearables/): Garmin Fitness & Wearables: UK shoppers 2025. Rugged trackers from £80. Sports modes, GPS, durable builds. Track every adventure. Shop now!
+- [Fitbit Fitness & Wearables](https://compare100.com/fitbit-fitness-wearables/): Fitbit from £84.99 to £219.99: the two-year UK guarantee, Google Health Premium at £7.99 a month, and every security-update date, checked 13 November 
+- [Garmin Fitness & Wearables](https://compare100.com/garmin-fitness-wearables/): Garmin's own ECG study: AFib found 99.5% of the time, 11.5% of readings inconclusive. The one-year guarantee, Connect+ pricing and the aviation standa
 - [Polar Fitness & Wearables](https://compare100.com/polar-fitness-wearables/): Polar Fitness & Wearables: UK shoppers. Pro-grade trackers. Heart rate monitoring, training insights. Ideal for athletes. Shop now!
 - [Samsung Wearables Fitness & Wearables](https://compare100.com/samsung-wearables-fitness-wearables/): Samsung Wearables Fitness & Wearables: UK shoppers. Sleek tech. Fitness tracking, heart rate monitoring. Android-friendly. Shop now!
 
@@ -487,9 +487,9 @@
 
 - [Amazon Furniture](https://compare100.com/amazon-furniture/): Amazon takes 15% on furniture to £175 and 10% above. What that buys: room-of-choice delivery, a 30-day return window, and a label worth checking.
 - [Dunelm Furniture](https://compare100.com/dunelm-furniture/): Dunelm allows 28 days to change your mind, collects anything over 15kg at home and guarantees sofa frames for 10 years. Prices and small print checked
-- [Habitat Furniture](https://compare100.com/habitat-furniture/): Habitat Furniture: Designer pieces. Chic sofas, lighting. Garden furniture, kitchen appliances, home storage. Elevate your home. Shop now!
-- [IKEA Furniture](https://compare100.com/ikea-furniture/): IKEA Furniture: Affordable Scandinavian style. Kitchen, Bedroom pieces. IKEA Family, in-store events, Design Tools. Furnish smartly.
-- [Made.com Furniture](https://compare100.com/made-com-furniture/): Made.com Furniture: UK shoppers. Modern pieces. Stylish sofas, beds direct from makers. Fast delivery, 10% off 2+ items. Shop now!
+- [Habitat Furniture](https://compare100.com/habitat-furniture/): Habitat sofas from £240, large-item delivery £9.95, 30 days to change your mind. The £30 collection charge and the frame guarantee, checked.
+- [IKEA Furniture](https://compare100.com/ikea-furniture/): IKEA gives you 365 days to change your mind, longer than any rival. Prices, delivery bands, guarantees and the refund-card catch, checked 15 November 
+- [Made.com Furniture](https://compare100.com/made-com-furniture/): MADE sofa beds start at £375. Delivery is £4.95 or £30, and sending a sofa back costs £30 inside 14 days or £60 after it. Figures checked 20 November 
 - [Wayfair Furniture](https://compare100.com/wayfair-furniture/): Wayfair Furniture: UK shoppers 2025. Endless home options. Bedroom to outdoor pieces. Free delivery over £40. Furnish your space. Shop now!
 
 #### Gaming and Accessories
@@ -498,9 +498,9 @@
 - [Amazon Gaming and Accessories](https://compare100.com/amazon-gaming-and-accessories/): Amazon gaming and accessories checked against its own seller and help pages: 15% fees, Luna at £8.99, PEGI ratings that are law, and the opened-softwa
 - [Argos Gaming and Accessories](https://compare100.com/argos-gaming-and-accessories/): Argos sells gaming from 1,133 collection points: £4.95 small-item delivery, free over £100, 30-day returns and Argos Pay at 34.9% APR. Checked 29 Sept
 - [Currys Gaming and Accessories](https://compare100.com/currys-gaming-and-accessories/): Currys gaming: interest-free credit over 12, 24 or 36 months but nothing under £99, breakdown cover priced above TVs, and free collection at 300+ stor
-- [GAME Gaming and Accessories](https://compare100.com/game-gaming-and-accessories/): GAME Gaming and Accessories: UK gamers 2025. Exclusives from £15. Pre-orders, trade-ins for PlayStation, Xbox. Trusted retailer. Shop now!
+- [GAME Gaming and Accessories](https://compare100.com/game-gaming-and-accessories/): GAME's gaming range priced on the day: 783 games, controllers from £10, clearance from £7.00, plus the company change behind game.co.uk and what it me
 - [Game Over Bean Bags – Gaming Seating for Comfort & Support](https://compare100.com/game-over-bean-bags/): Game Over bean bags run £39.99 to £109.99 with free UK delivery and a 24-month guarantee. Prices, sizes, refill costs and returns, checked 18 Septembe
-- [Logitech G Gaming and Accessories](https://compare100.com/logitech-g-gaming-and-accessories/): Logitech G Gaming and Accessories: UK gamers 2025. Reliable gear from £25. Wireless mice, headsets, HERO sensors. Play better. Shop now!
+- [Logitech G Gaming and Accessories](https://compare100.com/logitech-g-gaming-and-accessories/): Logitech G's own UK shop priced end to end: 142 products from £8.99, free delivery over £29, 20 spare parts from £2, and the warranty figure it never 
 - [Razer Gaming and Accessories](https://compare100.com/razer-gaming-and-accessories/): Razer Gaming and Accessories: UK gamers 2025. Precision gear from £30. RGB mice, keyboards, laptops. Enhance play. Shop now!
 
 #### Groceries
@@ -518,7 +518,7 @@
 - [Boots Health and Beauty](https://compare100.com/boots-health-and-beauty/): Boots Health and Beauty: UK shoppers 2025. Trusted beauty. Pharmacy staples, premium brands. Loyalty perks. Explore and glow. Shop now!
 - [Branded Beauty - Luxe Beauty Deals](https://compare100.com/branded-beauty-luxe-beauty-deals/): Branded Beauty sells L'Oréal, Maybelline and MAC as clearance stock from 49p. Prices, delivery, the 14-day returns rule and what to check on the box.
 - [Cult Beauty Health and Beauty](https://compare100.com/cult-beauty-health-and-beauty/): Cult Beauty lists 287 brands, pays £5 of credit for every £100 spent and takes unopened items back for 30 days at £2.99. Checked 23 October 2026.
-- [Lookfantastic Health and Beauty](https://compare100.com/lookfantastic-health-and-beauty/): Lookfantastic Health and Beauty: Luxury beauty from £10. 22K+ products, 660+ brands. Free worldwide shipping, student discounts. Find your indulgence.
+- [Lookfantastic Health and Beauty](https://compare100.com/lookfantastic-health-and-beauty/): Lookfantastic lists 416 brands, delivers free over £25 and sells a year of delivery for £5.95. Returns run 30 days, unopened only. Checked November 20
 - [Superdrug Health and Beauty](https://compare100.com/superdrug-health-and-beauty/): Superdrug Health and Beauty: UK shoppers 2025. Affordable skincare, makeup from £2. Vegan options, beauty services. Value-packed. Shop now!
 - [The Body Shop Health and Beauty](https://compare100.com/the-body-shop-health-and-beauty/): The Body Shop Health and Beauty: UK shoppers 2025. Ethical beauty. Cruelty-free, natural products. Sustainability focus. Shop now!
 
@@ -527,7 +527,7 @@
 - [ASOS Men's Fashion](https://compare100.com/asos-mens-fashion/): Free ASOS returns for account holders, 28 days from delivery, until your return rate hits 70%. Delivery prices, Premier and the £3.95 fair use fee.
 - [Amazon Men's Fashion](https://compare100.com/amazon-mens-fashion/): Amazon pays return postage on men's clothes and shoes: 30 days, no minimum order. Fibre labels, the 80% shoe rule and leather limits, checked 27 Sept 
 - [Burton Men's Fashion](https://compare100.com/burton-mens-fashion/): Burton returns cost £2.49 to £2.99 a parcel out of your refund, and the policy quotes both 21 and 28 days. Delivery, Unlimited, Deliver+ and the fits.
-- [Moss Bros Men's Fashion](https://compare100.com/moss-bros-mens-fashion/): Moss Bros Men’s Fashion: UK shoppers 2025. Premium suits from £50. Expert tailoring, hire/buy, in-store styling. Formal favorite. Shop now!
+- [Moss Bros Men's Fashion](https://compare100.com/moss-bros-mens-fashion/): Moss hire starts at £119.95 for seven days, damage cover is £9.95 and the deposit £450. Bought online, a return is £3.99 by post or free in a store.
 - [River Island Men's Fashion](https://compare100.com/river-island-mens-fashion/): River Island Men’s Fashion: UK shoppers 2025. Sleek, Smart casual to formal. Contemporary edge, durability, flair. Shop now!
 
 #### Smart Things
@@ -535,8 +535,8 @@
 - [AO.com Smart Tech: 7 Categories in the Menu, 6 on the Page, and No Exchanges](https://compare100.com/ao-com-smart-things/): AO warns that some smart tech only works with certain brands, then puts smart tech on the list of things it cannot exchange. What that combination mea
 - [Amazon Smart Things](https://compare100.com/amazon-smart-things/): Amazon guarantees four years of security updates on Echo and Ring, with published end dates running to 2031. Prices, plans and the gaps, checked 27 Se
 - [Currys Smart Tech](https://compare100.com/currys-smart-tech/): Currys lists 274 smart cameras from £18.97 and 43 smart speakers from £44.99. We looked up every maker’s security-update end date so you don’t have to
-- [Google Store Smart Things](https://compare100.com/google-store-smart-things/): Google Store Smart Things: UK shoppers 2025. Innovative devices from £25. Nest thermostats, voice control. Smarten up your home. Shop now!
-- [John Lewis Smart Home](https://compare100.com/john-lewis-smart-home/): John Lewis Smart Home: UK shoppers 2025. Premium smart tech from £30. Google, Ring devices. In-store demos. Automate your home. Shop now!
+- [Google Store Smart Things](https://compare100.com/google-store-smart-things/): Google Store sells Nest cameras from £89.99 and lists a security-update end date for every model. We checked the dates, the £8 plan and the 2-year war
+- [John Lewis Smart Home](https://compare100.com/john-lewis-smart-home/): John Lewis gives every one of its 248 smart home products a free two-year guarantee, with prices from £19.99. We checked the support dates behind them
 - [Philips Hue Smart Things](https://compare100.com/philips-hue-smart-things/): Philips Hue Smart Things: UK shoppers 2025. Smart lighting from £20. App-controlled bulbs, strips. Light up smartly. Shop now!
 
 #### Televisions
@@ -554,6 +554,6 @@
 - [ASOS Women's Fashion](https://compare100.com/asos-womens-fashion/): ASOS vintage runs to 1,012 tops and 537 dresses from boutiques like 28 Vintage, from GBP 21.60. What resale pays, and the jewellery wording the law di
 - [Amazon Women's Fashion](https://compare100.com/amazon-womens-fashion/): Amazon has sold pre-owned designer womenswear since February 2024. What the resale shelf holds, the metal and dye limits it must meet, and the gaps.
 - [Boohoo Women's Fashion](https://compare100.com/boohoo-womens-fashion/): boohoo delivery from GBP 2.99, Premier GBP 9.99 a year, 21 days to return and GBP 1.99 a parcel. Who you actually buy from, and what Preloved covers.
-- [H&M Women's Fashion](https://compare100.com/hm-womens-fashion/): H&M Women’s Fashion: Sustainable style from £10. Eco-conscious designs, recycled fabrics. Chic essentials, Refresh your look. Shop now!
-- [Missguided Women's Fashion](https://compare100.com/missguided-womens-fashion/): Missguided Women’s Fashion: UK shoppers 2025. Daring looks from £5. Bold, trendsetting designs, celebrity collabs. Party-ready, edgy streetwear. Compa
+- [H&M Women's Fashion](https://compare100.com/hm-womens-fashion/): H&M charges £3.99 to deliver, £2.99 to return by post and nothing in store. Dresses from £12.99. What it bans in a garment, and what the law bans.
+- [Missguided Women's Fashion](https://compare100.com/missguided-womens-fashion/): Missguided dresses run from $9.65, with 5,785 in stock and 30 days to return. The .co.uk address now opens a US shop. Figures checked 20 November 2026
 - [Zara Women's Fashion](https://compare100.com/zara-womens-fashion/): Zara Women’s Fashion: UK shoppers 2025. Stylish pieces from £10. Fast fashion, trendy clothing. Casual to elegant. Shop now!
