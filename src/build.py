@@ -214,9 +214,6 @@ if os.path.isfile(_affcsv):
             if _u: AFF[_r['slug']] = _u
     print(f'affil   {len(AFF)} affiliate overrides loaded from affiliate-links.csv')
 
-for _p in posts:
-    if _p['slug'] in AFF:
-        _p['offer_url'] = AFF[_p['slug']]
 
 # ---- rewritten content drop-in -----------------------------------------
 # Any JSON in pkg/rewritten/*.json replaces the original copy for those slugs.
@@ -319,6 +316,16 @@ for _slug, _pg in sorted(REWRITTEN.items()):
     _new += 1
 if _new:
     print(f'new     {_new} page(s) with no WordPress source, built from rewritten content')
+
+# The affiliate overrides are applied HERE, not where AFF is loaded, because the
+# new_page entries above are appended to posts after that point. Applied any
+# earlier, a deeplink pasted into affiliate-links.csv against a page with no
+# WordPress source was read, stored in AFF, and then never reached the page,
+# because the page did not exist yet when the loop ran. The CSV is meant to be
+# the one place a CTA changes, so it has to see every page.
+for _p in posts:
+    if _p['slug'] in AFF:
+        _p['offer_url'] = AFF[_p['slug']]
 
 _restamped = 0
 for _p in posts + pages:
