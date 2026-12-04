@@ -267,7 +267,7 @@
 - [BT Business Mobiles](https://compare100.com/bt-business-mobiles/): BT Business mobile SIMs run £5 to £25 a month ex VAT on 24 months. The eight tiers, the two annual rise schedules, roaming by the day and what leaving
 - [BusinessMobiles.com Deals – Business Mobile Contracts & Upgrades](https://compare100.com/business-mobiles-deals/): An independent West London dealer selling EE, O2, Vodafone and Three business contracts since 1999. Prices, price rises, contract terms and the catche
 - [EE Business Mobiles](https://compare100.com/ee-business-mobiles/): EE business SIMs run £13 to £31 a month ex VAT. Every tier and term, the £2.08 annual step, roaming by the day, and who EE counts as a small business.
-- [O2 Business Mobiles](https://compare100.com/o2-business-mobiles/): O2 Business Mobiles: UK flexible contracts. Latest phones from £12/month. Unlimited data, 5G, O2 Priority. Compare now!
+- [O2 Business Mobiles](https://compare100.com/o2-business-mobiles/): O2's 10GB business SIM is £16 a month ex VAT on 24 months, 25GB £18 and unlimited £24. The three plans, the £1.50 April rise and what two years really
 - [Three Business Mobiles](https://compare100.com/three-business-mobiles/): Three's business SIM page shows no prices at all. Here are the published ex-VAT rates from its own price guide, from £11 a month, and the terms behind
 - [Vodafone Business Mobiles](https://compare100.com/vodafone-business-mobiles/): Vodafone Business Mobiles: UK tailored contracts. Phones from £10/month. Unlimited data, 5G. Bulk discounts. Compare now!
 
@@ -284,7 +284,7 @@
 
 - [Carphone Warehouse New Phone Contract Deals](https://compare100.com/carphone-warehouse-new-phone-contract-deals/): Carphone Warehouse pay monthly deals from £11.99, the April rises that take them to £15.59, trade-in values, and what happens when the 24 months end.
 - [EE New Phone Contract](https://compare100.com/ee-new-phone-contract/): EE prints next year's price on the tile. What the £2.50 and £4 annual steps cost, why Flex Pay runs 48 months against a 24-month plan, and fixed-price
-- [O2 New Phone Contract](https://compare100.com/o2-new-phone-contract/): O2 New Phone Contract: UK deals. iPhone 14, S23, Pixel 7 from £18/month. Unlimited data, 5G, Disney+. O2 Priority perks. Compare now!
+- [O2 New Phone Contract](https://compare100.com/o2-new-phone-contract/): O2 splits the handset loan from the airtime, so the bill drops once the phone is paid off. Device plans at 0.00% APR, SIM only from £19.99 for 100GB.
 - [Tesco Mobile New Phone Contract](https://compare100.com/tesco-mobile-new-phone-contract/): How Tesco Mobile's phone contracts work: the split device and airtime plans, what a Clubcard price is worth in pounds, and how long the frozen price l
 - [Three New Phone Contract](https://compare100.com/three-new-phone-contract/): Three now prints the rise on the tile: £23 becomes £25.30 then £27.60. The plan tiers, the fixed annual increase and the roaming charge that went up 3
 - [Vodafone New Phone Contract](https://compare100.com/vodafone-new-phone-contract/): Vodafone New Phone Contract: UK unbeatable deals. Latest phones from £20/month. Unlimited data, 5G, roaming. VeryMe Rewards. Compare now!
@@ -302,7 +302,7 @@
 - [Envirofone Recycle Your Phone](https://compare100.com/envirofone-recycle-your-phone/): Envirofone quotes up to £1,450 and pays the day your phone lands. We read its terms, its price pages and its Which? rating to see what a trade-in is w
 - [Mazuma Mobile Recycle Your Phone](https://compare100.com/mazuma-mobile-recycle-your-phone/): Mazuma pays 100% of its quote or returns your phone free, and holds the price for 14 days. We read its promises, postage terms and Companies House fil
 - [MusicMagpie Recycle Your Phone](https://compare100.com/musicmagpie-recycle-your-phone/): musicMagpie holds your phone quote for 21 days and returns the handset free if it regrades. We read its terms, its regrade rules and Companies House.
-- [O2 Recycle Your Phone](https://compare100.com/o2-recycle-your-phone/): O2 Recycle Your Phone: Cash for old phones. Up to £350. Free postage, same-day payment, O2 credit. Price promise. Compare now!
+- [O2 Recycle Your Phone](https://compare100.com/o2-recycle-your-phone/): O2 Recycle has paid out £356m since 2009 and promises to beat EE, Vodafone and Three by £1 until 6 January 2027. The prices, payment routes and small 
 - [Vodafone Recycle Your Phone](https://compare100.com/vodafone-recycle-your-phone/): Vodafone Recycle Your Phone: Cash for old phones. Up to £300. Free postage, same-day payment, price promise. Compare now!
 
 #### SIM Only
@@ -331,7 +331,7 @@
 
 - [British Gas Business Dual Fuel](https://compare100.com/british-gas-business-dual-fuel/): British Gas Business publishes a price ceiling, not a quote: 82.46p a unit for electricity, 14.71p for gas, and two standing charges. Checked October 
 - [EDF Energy Business Dual Fuel](https://compare100.com/edf-energy-business-dual-fuel/): EDF prints its business energy prices every month. From 1 October 2026 a firm with no contract pays 46.192p a unit for power and 15.293p for gas.
-- [Octopus Energy Business Dual Fuel](https://compare100.com/octopus-energy-business-dual-fuel/): Octopus Energy Business Dual Fuel: UK innovative solutions. Gas & electricity from £100/month. 100% renewable, smart meters. Compare now!
+- [Octopus Energy Business Dual Fuel](https://compare100.com/octopus-energy-business-dual-fuel/): Octopus sells business energy direct, with no brokers and a 0p standing charge option. What it publishes, what it does not, and what its contract says
 - [Scottish Power Business Dual Fuel](https://compare100.com/scottish-power-business-dual-fuel/): Scottish Power Business Dual Fuel: UK energy. Tariffs from £102/month. Fixed-rate, green. Smart meters, app. Sustainability. Compare now!
 - [TotalEnergies Business Dual Fuel](https://compare100.com/totalenergies-business-dual-fuel/): TotalEnergies Business Dual Fuel: UK innovative solutions. Gas & electricity from £104/month. 100% renewable, smart meters. Compare now!
 
@@ -341,7 +341,7 @@
 - [British Gas Dual Fuel](https://compare100.com/british-gas-dual-fuel/): British Gas lists a dual-fuel discount as Not applicable on all 67 of its own tariffs. What you actually get for taking both fuels, and what it costs.
 - [E.ON Next Dual Fuel](https://compare100.com/e-on-next-dual-fuel/): E.ON Next's Next Pledge takes £25 a fuel off the price cap. What two standing charges really cost by region, and why Direct Debit is worth £139 a year
 - [EDF Energy Dual Fuel](https://compare100.com/edf-energy-dual-fuel/): EDF's trackers cut 13.05p a day per fuel off the standing charge, worth £100 a year. Four EDF tariffs carry no dual-fuel discount at all — here is why
-- [Octopus Energy Dual Fuel](https://compare100.com/octopus-energy-dual-fuel/): Octopus Energy Dual Fuel: UK households 2025. Gas & electricity from £80/month. 100% renewable, flexible tariffs, smart meters. Compare now!
+- [Octopus Energy Dual Fuel](https://compare100.com/octopus-energy-dual-fuel/): Octopus charges no dual-fuel discount, but gave back £19m in rewards in 2025. The rates, the January price rise and what gas actually earns you.
 - [Utility Warehouse Dual Fuel](https://compare100.com/utility-warehouse-dual-fuel/): UW publishes a real dual-fuel discount: £12.38 a year per fuel off the standing charge. But only on its fixed tariffs, and the exit fee is £75 per fue
 
 #### Electricity
@@ -350,7 +350,7 @@
 - [British Gas Electricity](https://compare100.com/british-gas-electricity/): British Gas charges 26.998p/kWh in London and 28.447p in the North West on the same tariff, the same day. Regional rates, Economy 7 and the EV deals.
 - [EDF Energy Electricity](https://compare100.com/edf-energy-electricity/): EDF charges 26.595p a kWh in London plus 42.915p a day. It pays 2p to 18p for electricity you export, and which rate you get is about where you shop.
 - [OVO Energy Electricity](https://compare100.com/ovo-energy-electricity/): OVO Energy Electricity: UK power from £43/month. 100% renewable, smart meters. Flexible tariffs. Compare now!
-- [Octopus Energy Electricity](https://compare100.com/octopus-energy-electricity/): Octopus Energy Electricity: UK households. Power from £40/month. 100% renewable, smart meters. Digital app. Compare now!
+- [Octopus Energy Electricity](https://compare100.com/octopus-energy-electricity/): Octopus charges London 26.5956p a kWh and 41.3869p a day for electricity — £815.95 a year, £42.18 under the cap average. Rates checked 4 December 2026
 - [Scottish Power Electricity](https://compare100.com/scottish-power-electricity/): Scottish Power Electricity: UK power from £41/month. Fixed-rate, green energy. Smart meters, app. Compare now!
 
 #### Gas
@@ -507,7 +507,7 @@
 
 - [Amazon Groceries](https://compare100.com/amazon-groceries/): Amazon grocery delivery is free for Prime members over £20 and £5.99 otherwise. We read the help pages, the food labelling law and the supplier survey
 - [Asda Groceries](https://compare100.com/asda-groceries/): Asda was cheapest of eight supermarkets on a 220-item branded basket in August 2026 at £771.27. Delivery needs £40 or a £4 charge. Checked 30 Septembe
-- [Ocado Groceries](https://compare100.com/ocado-groceries/): Ocado Groceries: UK shoppers 2025. Premium online shopping from £2. Gourmet items, Smart Pass free delivery. Elevate your pantry. Shop now!
+- [Ocado Groceries](https://compare100.com/ocado-groceries/): Ocado delivery costs, Smart Pass prices from £4.17 a month, the £10 Price Promise cap and the freshness guarantee that names no number of days.
 - [Sainsbury's Groceries](https://compare100.com/sainsburys-groceries/): Sainsbury’s Groceries: UK shoppers 2025. Fresh essentials from £1. Organic produce, same-day delivery. Nectar perks. Stock up. Shop now!
 - [Tesco Groceries](https://compare100.com/tesco-groceries/): Tesco Groceries: UK shoppers. Vast range. Clubcard rewards, click-and-collect. Fresh produce, household essentials. Shop now!
 - [Waitrose Groceries](https://compare100.com/waitrose-groceries/): Waitrose Groceries: UK shoppers. Quality goods from £2. Organic, artisanal options, loyalty discounts. Shop well, conveniently. Compare now!
