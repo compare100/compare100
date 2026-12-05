@@ -8,6 +8,24 @@ from datetime import datetime
 # Paths resolve relative to this file, so the repo works anywhere it is cloned.
 HERE = os.path.dirname(os.path.abspath(__file__))
 WXR  = os.environ.get('C100_WXR', os.path.join(HERE, 'wxr', 'compare100.xml'))
+# C100_OUT moves the generated site somewhere other than ./site, and it exists
+# to keep two builders out of each other's way.
+#
+# The publish Action rebuilds site/ and commits it every half hour. While
+# Claude also built into site/ and committed the result, both were writing the
+# same few hundred generated files, and every pull collided: three merges in
+# one week, every conflict in site/ and not one in src/. Resolving them by hand
+# achieves nothing either, because the files are regenerated from source anyway.
+#
+# So Claude builds with C100_OUT pointing at _preview/, which is gitignored,
+# and commits src/ only. The Action stays the only thing that writes the
+# generated pages, and there is nothing left for a merge to disagree about.
+# _preview/wp-content is a symlink to site/wp-content, so a preview build has
+# the real images for checking a page before it is committed.
+#
+# The trade-off: after a src/ change, site/ is stale until the Action next
+# runs, so the repository can hold pages that do not match the source for up
+# to half an hour. Anyone reviewing Claude's work should read src/, not site/.
 OUT  = os.environ.get('C100_OUT', os.path.join(os.path.dirname(HERE), 'site'))
 SITE = 'https://compare100.com'
 NS = {'wp': 'http://wordpress.org/export/1.2/',

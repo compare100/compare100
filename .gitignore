@@ -1,0 +1,26 @@
+# Claude's local preview build.
+#
+# The publish Action rebuilds site/ and commits it every half hour. When Claude
+# also built into site/ and committed it, both sides were writing the same few
+# hundred generated files and every pull collided: three merges in one week, all
+# of them conflicts in site/ and none in src/.
+#
+# Claude now builds into _preview/ instead, by setting C100_OUT, and commits
+# src/ only. The Action remains the only thing that writes the generated pages,
+# so there is nothing left to conflict. See the note beside C100_OUT in
+# src/build.py.
+#
+# The cost is that site/ in a fresh clone lags Claude's last src/ change by up
+# to half an hour, until the Action catches up.
+_preview/
+
+# Scratch files used to move content onto this machine. They are deleted after
+# use; listed here so a forgotten one can never reach a commit.
+_incoming*.json
+_in_*.json
+_rw_*.json
+_fix_*.json
+_apply_*.py
+_set_fields.py
+_short_title.py
+_amazon_links.py
