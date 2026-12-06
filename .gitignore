@@ -24,3 +24,9 @@ _apply_*.py
 _set_fields.py
 _short_title.py
 _amazon_links.py
+
+# Python bytecode. src/__pycache__/build.cpython-310.pyc was committed by
+# accident, so every run of the build showed up as a modified file and got
+# swept into unrelated commits. Untracked 6 December 2026.
+__pycache__/
+*.pyc
