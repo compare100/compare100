@@ -216,6 +216,7 @@ export default {
 "/affordable-mobiles/": "/affordable-mobiles-no-contract-phones/",
 "/aviva-travel-insurance/": "/aviva-travel-insurance-review/",
 "/axa-tradesman-insurance/": "/axa-tradesman-insurance-review/",
+"/backpackers-com-hostels/": "/category/travel/compare-uk-hostels/",
 "/category/insurance/": "/compare-uk-insurance-deals/",
 "/category/insurance/boat-insurance/": "/category/insurance/uk-boat-insurance-deals/",
 "/category/insurance/breakdown-insurance/": "/category/insurance/uk-breakdown-insurance-providers/",

@@ -77,12 +77,27 @@ BLOCKED_SLUGS = {
 }
 BLOCKED_TERMS = ('lloyds bank', 'lloydsbank.com')
 
+# Withdrawn 6 December 2026 on Andy's instruction. This is not a trade mark matter,
+# so it is kept apart from BLOCKED_SLUGS and carries its own message. The page
+# claimed backpackers.com books "over 10,000 hostels across 180 countries"; the
+# site is an outdoor gear review publication that books no accommodation at all.
+# The URL now 301s to /category/travel/compare-uk-hostels/. rewrite-queue.json
+# still carries the slug at done: null, so this is the control that stops a
+# backlog run writing it again. Do not remove without Andy's explicit instruction.
+WITHDRAWN_SLUGS = {
+    'backpackers-com-hostels',
+}
+
 
 def check(page, siblings):
     fails = []
     if page.get('slug') in BLOCKED_SLUGS:
         return 0, 0, 0, ['slug is permanently blocked (trade mark notice, '
                          '27 September 2026) - this page must not be published']
+    if page.get('slug') in WITHDRAWN_SLUGS:
+        return 0, 0, 0, ['slug was withdrawn 6 December 2026 - the merchant does not '
+                         'sell what its category implies, and the URL now redirects '
+                         'to the Hostels hub; this page must not be published']
     _blob = json.dumps(page, ensure_ascii=False).lower()
     _hit = [t for t in BLOCKED_TERMS if t in _blob]
     if _hit:

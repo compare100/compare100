@@ -140,12 +140,35 @@ for it in ch.findall('item'):
 # to the original WordPress copy, which still carries the brand. And do NOT add a
 # 301 to a category hub: the URL has to stop resolving. worker/index.js answers
 # all four with 410 Gone so Google and Bing drop them rather than keep retrying.
-REMOVED = {
+_TRADEMARK_REMOVED = {
     'lloyds-bank-cash-isa',
     'lloyds-bank-club-lloyds-account',
     'lloyds-bank-mortgage-deals',
     'lloyds-bank-personal-loan',
 }
+
+# Withdrawn 6 December 2026 on Andy's instruction, and handled the OPPOSITE way to
+# the four slugs above: this URL 301s to the Hostels hub rather than answering 410.
+#
+# backpackers-com-hostels sat in the Hostels category and described backpackers.com
+# as a booking platform with "over 10,000 hostels across 180 countries" and rooms
+# "starting from just £8 per night". None of that is true of the merchant. Checked in
+# a browser on 6 December 2026, backpackers.com is "Trail-Tested Gear Reviews &
+# Packing Lists": an outdoor gear review site that books no accommodation at all.
+# Its affiliate row also pointed at the www host, which answers Cloudflare error
+# 1014 (CNAME Cross-User Banned) with a 403, so every click landed on an error
+# screen. The page had 0 clicks, 0 impressions and no affiliate network.
+#
+# A 301 and not a 410 because, unlike the Lloyds pages, there is nothing wrong with
+# the subject: someone who wanted a hostel should land on the hostels hub. The rule
+# lives in src/static/_redirects, which this build turns into worker/redirects.js.
+# src/quality-gate.py blocks the slug as well, because the queue still lists it at
+# done: null and that is what would otherwise let a backlog run write it again.
+_WITHDRAWN = {
+    'backpackers-com-hostels',
+}
+
+REMOVED = _TRADEMARK_REMOVED | _WITHDRAWN
 _before = len(posts) + len(pages)
 posts[:] = [_p for _p in posts if _p['slug'] not in REMOVED]
 pages[:] = [_p for _p in pages if _p['slug'] not in REMOVED]
