@@ -6,7 +6,7 @@
 
 - [Insurance](https://compare100.com/compare-uk-insurance-deals/): 62 providers across 12 categories
 - [Money](https://compare100.com/compare-uk-money-deals/): 33 providers across 8 categories
-- [Travel](https://compare100.com/compare-uk-travel-deals/): 61 providers across 11 categories
+- [Travel](https://compare100.com/compare-uk-travel-deals/): 60 providers across 11 categories
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 36 providers across 6 categories
 - [Utilities](https://compare100.com/compare-uk-utility-deals/): 34 providers across 6 categories
 - [Motoring](https://compare100.com/compare-uk-motoring-deals/): 46 providers across 8 categories
@@ -40,7 +40,7 @@
 - [Cheap Flights](https://compare100.com/category/travel/best-uk-cheap-flights/): 5 providers compared — Google Flights Cheap Flights, Kayak Cheap Flights, Momondo Cheap Flights, Secret Flight Club Cheap Flights, Skyscanner Cheap Flights
 - [Ferry Tickets](https://compare100.com/category/travel/compare-uk-ferry-tickets/): 5 providers compared — Brittany Ferries Ferry Tickets – UK to France & Spain, DFDS Ferry Tickets, Direct Ferries Ferry Tickets, P&O Ferries Ferry Tickets: Your Smooth Gateway to Europe & Beyond in 2025, Stena Line Ferry Tickets
 - [Holiday Car Hire](https://compare100.com/category/travel/compare-uk-holiday-car-hire/): 5 providers compared — Avis Holiday Car Hire, Europcar Holiday Car Hire, Holiday Autos Holiday Car Hire, Rentalcars.com Holiday Car Hire, Sixt Holiday Car Hire
-- [Hostels](https://compare100.com/category/travel/compare-uk-hostels/): 5 providers compared — Backpackers.com Hostels, Catered Ski Chalets Hostels, Hostelling International Hostels, Hostelworld Hostels, St Christopher’s Inns Hostels
+- [Hostels](https://compare100.com/category/travel/compare-uk-hostels/): 4 providers compared — Catered Ski Chalets Hostels, Hostelling International Hostels, Hostelworld Hostels, St Christopher’s Inns Hostels
 - [Hotels](https://compare100.com/category/travel/compare-uk-hotel-deals/): 8 providers compared — Agoda Hotels, Booking.com Hotels, Expedia Hotels, HotelPlanner Hotels, Hotels.com Hotels, LateRooms.com – Last-Minute Hotel Deals, Luxury Escapes – Exclusive Hotel Deals, Trip.com – Global Hotel Deals
 - [Train Tickets](https://compare100.com/category/travel/train-tickets/): 5 providers compared — Avanti West Coast Train Tickets, Eurostar Train Tickets, LNER Train Tickets, National Rail Train Tickets, Trainline Train Tickets
 - [UK Boating Holidays](https://compare100.com/category/travel/compare-uk-boating-holidays/): 6 providers compared — Anglo Welsh UK Boating Holidays: Explore Iconic UK Canals with No License Needed in 2025, Black Prince Holidays UK Boating Holidays, Le Boat Boating Holidays: Your Ultimate Guide to Self-Drive UK Canal & River Adventures in 2025, Richardsons Boating Holidays UK Boating Holidays, SamBoat Boat Rental: Hire a Yacht, Catamaran or Motorboat Worldwide, Waterways Holidays UK Boating Holidays: Explore 40+ UK Waterways with No Experience Needed in 2025
