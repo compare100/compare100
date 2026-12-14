@@ -1043,10 +1043,16 @@ OG_DEFAULT = ICONS + '/og-default.jpg'
 #
 # It is async, nothing on the page waits for it, and no markup depends on it, so
 # if Google is slow, blocked by an extension or down, the page is unaffected.
-# That is the test any third-party script has to pass before it goes in this
-# head, and the Clarity tag below passes it too. There are two of them now; this
-# comment used to say GA was the only one and that stopped being true on
-# 14 December 2026.
+# That is the test a third-party script has to pass before it goes in this head,
+# and every script below passes it. Do NOT state how many there are: this comment
+# once said GA was "the ONLY third-party script on the site and it stays that
+# way", and that was wrong inside two months.
+#
+# Each snippet below is stored exactly as the vendor issued it, line breaks and
+# indentation included. Google's guidance on pasting ad code says to check for
+# "changes in the line breaks, as they might cause your ads not to show
+# correctly", so none of them is reformatted, tidied or flattened here, however
+# untidy it looks beside the rest of this file. The head is multi-line anyway.
 #
 # Plain concatenation rather than an f-string on purpose: the snippet is full of
 # braces and shell() interpolates it as {GA}, so it must arrive already formed.
@@ -1061,21 +1067,38 @@ GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=' + GA_ID 
 # different question from GA: GA says how many people came and what they did in
 # aggregate, Clarity shows where an individual reader hesitated or gave up.
 #
-# Same two rules as GA. It loads async and nothing on the page waits for it, and
-# it is a plain concatenation rather than an f-string because the snippet is full
-# of braces and shell() interpolates it as {CLARITY}, so it has to arrive already
-# formed. This is Microsoft's own snippet with the line breaks taken out; the
-# code inside is unchanged, including the type attribute they ship it with.
+# Same rules as GA: async, and nothing on the page waits for it. Stored as a
+# plain triple-quoted literal, NOT an f-string, because the snippet is full of
+# braces and shell() interpolates it as {CLARITY}, so it has to arrive formed.
 #
 # Two things that live in the Clarity dashboard and NOT in this tag, so do not go
 # looking for them here: how much on-page text is masked in recordings, and which
 # pages are excluded. Changing either means signing in to Clarity.
-CLARITY_ID = 's5jiyv5wdk'
-CLARITY = ('<script type="text/javascript">(function(c,l,a,r,i,t,y){'
-           'c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};'
-           't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;'
-           'y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);'
-           '})(window, document, "clarity", "script", "' + CLARITY_ID + '");</script>')
+CLARITY = """<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "s5jiyv5wdk");
+</script>"""
+
+# GOOGLE ADSENSE. Andy's own publisher ID, ca-pub-7709487088508508, added
+# 14 December 2026 at his request. This is the loader that both verifies the site
+# to AdSense and serves Auto ads; it carries no ad slot of its own.
+#
+# WHERE THE CONTROLS ARE, because none of them is in this tag: whether Auto ads
+# run at all, which formats they use, and how many appear per page are all set in
+# the AdSense dashboard. So if ads start showing up somewhere they should not,
+# this file is not where to fix it.
+#
+# WORTH KNOWING BEFORE TURNING AUTO ADS ON. Every page here earns from one thing:
+# a reader clicking through to a provider. Auto ads insert blocks into the page
+# wherever Google judges best, which can push a CTA below the fold and can shift
+# the layout as they load. An ad that earns pennies in place of a click that
+# earns pounds is a bad trade. Prefer specific slots in chosen places over Auto
+# ads across the whole site.
+ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7709487088508508"
+     crossorigin="anonymous"></script>"""
 
 # Two wrong turns before this, both worth recording so nobody repeats them:
 #
@@ -1122,7 +1145,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE}{og_image}">
 <meta name="robots" content="{robots}">
-<style>{CSS}</style>{extra_head}{s}{GA}{CLARITY}</head><body>
+<style>{CSS}</style>{extra_head}{s}{GA}{CLARITY}{ADSENSE}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/"><img src="/wp-content/uploads/2025/08/Logo-450x82-1.webp" alt="Compare100.com" width="225" height="41"></a></div></header>
 {nav_html()}
 <div class="wrap">{body}</div>
