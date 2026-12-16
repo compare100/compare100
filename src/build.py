@@ -1160,7 +1160,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <a href="/privacy-policy-2/">Privacy</a><a href="/terms-and-conditions/">Terms</a>
 <div class="legal">
 <p><strong>Compare100.com is not a financial adviser and is not authorised or regulated by the Financial Conduct Authority.</strong> Everything on this site is general information, not personal advice. We do not know your circumstances and cannot tell you which product to buy. For regulated advice speak to an FCA-authorised adviser; for free impartial guidance, <a href="https://www.moneyhelper.org.uk/" rel="nofollow noopener" target="_blank">MoneyHelper</a> is government-backed.</p>
-<p>We are paid commission by providers when a reader takes out a product through our links. It costs you nothing extra and it does not affect the order providers are listed in. We do not cover the whole of the market. Rates, cover levels and terms change without notice &mdash; each page shows the date its figures were last checked, and you should confirm them with the provider before applying.</p>
+<p>We are paid commission by providers when a reader takes out a product through our links. It costs you nothing extra and it does not affect the order providers are listed in. We do not cover the whole of the market. Rates, cover levels and terms change without notice. Each page shows the date its figures were last checked, and you should confirm them with the provider before applying.</p>
 <p>Site run by Andrew King. &copy; {datetime.now().year} Compare100.com</p>
 </div>
 </div></footer></body></html>"""
@@ -1313,7 +1313,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
         # interest - a referral link that pays nothing, a provider with no
         # affiliate programme. Those pages state their interest once, in the
         # disclosure, and the button says only where it goes.
-        _note = ('We may earn a commission &mdash; it costs you nothing extra.'
+        _note = ('We may earn a commission. It costs you nothing extra.'
                  if not p.get('disclosure') else 'It costs you nothing extra.')
         return (f'<div class="cta"><div><strong>{esc(label)}</strong>'
                 f'<span>Opens {esc(name)} in a new tab. {_note}</span></div>'
@@ -1337,7 +1337,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                 + facts + secs + pc_html
                 + faq_html + verdict + cta_block('Ready to compare?')
                 + f'<p class="checked">Figures were taken from each provider\'s own published '
-                  f'terms on {checked}. Variable rates can change at any time &mdash; confirm the '
+                  f'terms on {checked}. Variable rates can change at any time. Confirm the '
                   f'current rate with the provider before applying.</p>')
     return body, faqs
 
@@ -1908,8 +1908,8 @@ def guide_html(g):
                          for f in g['faqs']))
     return (f'<div class="guide">{secs}{faq}'
             f'<p class="checked">Figures were taken from each provider&rsquo;s own published documents '
-            f'on the dates shown, most recently {esc(g["checked"])}. Prices and excesses change &mdash; '
-            f'confirm the current figures with the provider before you buy.</p></div>')
+            f'on the dates shown, most recently {esc(g["checked"])}. Prices and excesses change. '
+            f'Confirm the current figures with the provider before you buy.</p></div>')
 
 def hub_extra(url):
     """Approved hub expansion HTML and its FAQPage node, or empty.
@@ -2070,7 +2070,7 @@ for parent in TOP:
                    for nc in name_clause(brand_names(catname[c], lst))])
         _desc = fit_desc(_heads, SEC_TAIL.get(parent, SEC_TAIL['shopping']), DESC_EXTRA)
         _title = (_g.get('meta_title') if _g and _g.get('meta_title')
-                  else f'Compare {catname[c]} — {len(lst)} UK Providers | Compare100')
+                  else f'Compare {catname[c]} - {len(lst)} UK Providers | Compare100')
         if _g and _g.get('meta_description'):
             _desc = _g['meta_description']
         _over = HUB_META.get(cat_url(c))
@@ -3065,6 +3065,88 @@ open(os.path.join(OUT, 'images-needed.txt'), 'w', encoding='utf-8').write(
 print(f'images  {len(_need)} referenced by the built pages')
 
 resolve_dead_links()
+
+def _next_visible(text, i):
+    """First character a reader sees after i, skipping spaces and tags."""
+    n = len(text)
+    while i < n:
+        if text[i] in ' \t\n\r':
+            i += 1
+            continue
+        if text[i] == '<':
+            end = text.find('>', i)
+            if end < 0:
+                return ''
+            i = end + 1
+            continue
+        return text[i]
+    return ''
+
+def soften_emdashes(text):
+    """Turn em dashes into a comma, a full stop or a hyphen.
+
+    The character and the &mdash; entity both go. A dash that is the whole of a
+    table cell becomes a hyphen (the hubs call that cell a dash). A dash before
+    a capital letter becomes a full stop. Anything else becomes a comma.
+    """
+    text = (text.replace('&mdash;', '\u2014')
+                 .replace('&#8212;', '\u2014')
+                 .replace('&#x2014;', '\u2014')
+                 .replace('\\u2014', '\u2014'))
+    if '\u2014' not in text:
+        return text
+    em = '\u2014'
+    out = []
+    i = 0
+    n = len(text)
+    while True:
+        j = text.find(em, i)
+        if j < 0:
+            out.append(text[i:])
+            break
+        out.append(text[i:j])
+        prev = text[j - 1] if j else ''
+        k = j + 1
+        while k < n and text[k] in ' \t':
+            k += 1
+        if prev == '>' and (k >= n or text[k] == '<'):
+            out.append('-')
+            i = k
+            continue
+        vis = _next_visible(text, j + 1)
+        look = out[-1].rstrip(' \t') if out else ''
+        if look.endswith(('.', '!', '?', ',', ';', ':')):
+            punct = ' '
+        elif vis.isupper():
+            punct = '. '
+        else:
+            punct = ', '
+        if out and out[-1].endswith(' '):
+            out[-1] = out[-1][:-1]
+        out.append(punct)
+        i = k
+    return ''.join(out)
+
+_dash_files = 0
+_dash_n = 0
+for _dir, _, _fs in os.walk(OUT):
+    if os.path.basename(_dir) == 'wp-content' or '/wp-content/' in _dir.replace(os.sep, '/') + '/':
+        continue
+    for _f in _fs:
+        _p = os.path.join(_dir, _f)
+        try:
+            _raw = open(_p, encoding='utf-8').read()
+        except (UnicodeDecodeError, IsADirectoryError):
+            continue
+        if '\u2014' not in _raw and '&mdash;' not in _raw and '&#8212;' not in _raw and '&#x2014;' not in _raw and '\\u2014' not in _raw:
+            continue
+        _new = soften_emdashes(_raw)
+        if _new != _raw:
+            open(_p, 'w', encoding='utf-8').write(_new)
+            _dash_files += 1
+            _dash_n += _raw.count('\u2014') + _raw.count('&mdash;') + _raw.count('&#8212;') + _raw.count('\\u2014')
+print(f'dashes  {_dash_n} em dashes rewritten in {_dash_files} files')
+
 print(f'\nbuilt   {len(urls)} pages')
 print(f'sizes   avg {sum(sizes)/len(sizes)/1024:.1f} KB   max {max(sizes)/1024:.1f} KB   (old site: 157 KB median)')
 print(f'output  {OUT}')

@@ -1,4 +1,4 @@
-# Images are named by WordPress and never change once uploaded — cache them hard.
+# Images are named by WordPress and never change once uploaded, cache them hard.
 /wp-content/uploads/*
   Cache-Control: public, max-age=31536000, immutable
 
