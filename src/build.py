@@ -1725,7 +1725,10 @@ for p in posts:
     n = write(f'/{p["slug"]}/', shell(p['seo_title'] or f'{p["title"]} | Compare100',
                                       p['seo_desc'] or f'Compare {p["title"]} with Compare100.',
                                       f'/{p["slug"]}/', main, schema,
-                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow'))
+                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow',
+                                      # Direct Line's specified title is 79 characters. fit_title
+                                      # would keep only the words before the colon.
+                                      trim_title=p['slug'] != 'direct-line-car-insurance-review'))
     if _pub: urls.append((f'/{p["slug"]}/', p['modified']))
     sizes.append(n)
 
@@ -1904,6 +1907,31 @@ def guide_html(g):
             f'on the dates shown, most recently {esc(g["checked"])}. Prices and excesses change &mdash; '
             f'confirm the current figures with the provider before you buy.</p></div>')
 
+# Titles and descriptions the SEO batch specified exactly. A hub title set here
+# wins over the generated one. None keeps the description the build already made.
+# Life insurance only replaces the em dash in the generated title.
+HUB_META = {
+    '/category/insurance/uk-car-insurance-providers/': (
+        'Compare UK Car Insurance: 6 Providers Side by Side',
+        'Compare car insurance from Admiral, Aviva, Direct Line and 3 more UK providers. '
+        'Cover, exclusions, excess and price side by side, before you get quotes.',
+    ),
+    '/category/insurance/uk-motorbike-insurance-providers/': (
+        'Compare UK Motorbike Insurance: 5 Providers Side by Side',
+        'Compare motorbike insurance from Admiral, Performance Direct, Quotezone and 2 more '
+        'UK providers. Cover and price side by side, before you buy.',
+    ),
+    '/category/insurance/uk-life-insurance-deals/': (
+        'Compare Life Insurance: 5 UK Providers | Compare100',
+        None,
+    ),
+    '/compare-uk-utility-deals/': (
+        'Compare UK Energy and Broadband Deals: 34 Providers',
+        'Compare UK energy tariffs, dual fuel, gas, electricity and broadband from 34 '
+        'providers side by side. Find the right deal before you switch.',
+    ),
+}
+
 # ---- child category hubs
 for parent in TOP:
     for c in children[parent]:
@@ -2006,6 +2034,12 @@ for parent in TOP:
                   else f'Compare {catname[c]} — {len(lst)} UK Providers | Compare100')
         if _g and _g.get('meta_description'):
             _desc = _g['meta_description']
+        _over = HUB_META.get(cat_url(c))
+        if _over:
+            if _over[0]:
+                _title = _over[0]
+            if _over[1]:
+                _desc = _over[1]
         n = write(cat_url(c), shell(_title, _desc, cat_url(c), body, items))
         _lm = max((x['modified'] for x in lst), default=datetime.now().strftime('%Y-%m-%d'))
         urls.append((cat_url(c), _lm)); sizes.append(n)
@@ -2044,8 +2078,14 @@ for parent in TOP:
                      [f' All {_tot} providers across {len(_kids)} categories, reviewed by Compare100.',
                       f' {_tot} UK providers, reviewed and compared in one place.',
                       f' {_tot} UK providers compared.', ''])
-    n = write(_su, shell(f'Compare UK {NAVNAME[parent]} Deals | Compare100',
-                         _desc, _su, body, crumb_schema(cr)))
+    _title = f'Compare UK {NAVNAME[parent]} Deals | Compare100'
+    _over = HUB_META.get(_su)
+    if _over:
+        if _over[0]:
+            _title = _over[0]
+        if _over[1]:
+            _desc = _over[1]
+    n = write(_su, shell(_title, _desc, _su, body, crumb_schema(cr)))
     _lm = max((x['modified'] for c in children[parent] for x in bycat.get(c, [])),
               default=datetime.now().strftime('%Y-%m-%d'))
     urls.append((_su, _lm)); sizes.append(n)
