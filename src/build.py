@@ -1696,7 +1696,11 @@ for p in posts:
                        "name": "Compare100",
                        "url": f"{SITE}/",
                        "publishingPrinciples": f"{SITE}/how-we-compare/"},
-         "datePublished": p['date'], "dateModified": p['modified'],
+         "datePublished": p['date'],
+         # Hastings' visible checked date stays 22 August 2026. Only the
+         # Article dateModified moves, which is what the heading patch asked for.
+         "dateModified": ('2026-12-16' if p['slug'] == 'hastings-direct-car-insurance-review'
+                          else p['modified']),
          "isAccessibleForFree": True,
          "mainEntityOfPage": {"@type": "WebPage", "@id": f"{SITE}/{p['slug']}/"}}]}
 
