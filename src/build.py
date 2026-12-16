@@ -1907,6 +1907,32 @@ def guide_html(g):
             f'on the dates shown, most recently {esc(g["checked"])}. Prices and excesses change &mdash; '
             f'confirm the current figures with the provider before you buy.</p></div>')
 
+def hub_extra(url):
+    """Approved hub expansion HTML and its FAQPage node, or empty.
+
+    The HTML is inserted inside <main>. The FAQ node is appended to the page's
+    JSON-LD @graph. Motorbike is handled with the same files once they exist.
+    """
+    key = {
+        '/category/insurance/uk-car-insurance-providers/': 'car-insurance',
+        '/category/insurance/uk-life-insurance-deals/': 'life-insurance',
+        '/category/insurance/uk-motorbike-insurance-providers/': 'motorbike',
+        '/compare-uk-utility-deals/': 'utility',
+        '/compare-uk-shopping-deals/': 'shopping',
+    }.get(url)
+    if not key:
+        return '', None
+    folder = os.path.join(HERE, 'hub-extra')
+    hp = os.path.join(folder, key + '.html')
+    jp = os.path.join(folder, key + '.json')
+    html_bit = open(hp, encoding='utf-8').read() if os.path.isfile(hp) else ''
+    faq = None
+    if os.path.isfile(jp):
+        faq = json.load(open(jp, encoding='utf-8'))
+        if isinstance(faq, dict):
+            faq.pop('@context', None)
+    return html_bit, faq
+
 # Titles and descriptions the SEO batch specified exactly. A hub title set here
 # wins over the generated one. None keeps the description the build already made.
 # Life insurance only replaces the em dash in the generated title.
@@ -1953,6 +1979,9 @@ for parent in TOP:
                 {"@type": "Question", "name": plain(f["q"]),
                  "acceptedAnswer": {"@type": "Answer",
                                     "text": plain(f["a"])}} for f in _gq]})
+        _hx, _hf = hub_extra(cat_url(c))
+        if _hf:
+            _nodes.append(_hf)
         items = {"@context": "https://schema.org", "@graph": _nodes}
         intro = catintro.get(c) or (f'Compare {len(lst)} {catname[c].lower()} providers side by side. '
                                     'We list cover, features and current offers so you can see the differences at a glance.')
@@ -2019,11 +2048,17 @@ for parent in TOP:
         _g = GUIDES.get(c)
         _head = (f'<div class="hub-intro">{_g["lead"]}</div>' if _g
                  else f'<div class="hub-intro">{esc(intro)}</div>')
+        # Motorbike's expansion sits after the provider table and before the
+        # related-categories block. The other hubs sit after that block.
+        _before_related = cat_url(c) == '/category/insurance/uk-motorbike-insurance-providers/'
         body = (crumbs(cr) + f'<div class="layout cat-{c}"><main>'
                 f'<div class="hubhead">{cat_icon(c, 64, eager=True)}<h1>Compare {esc(catname[c])}</h1></div>'
                 + _head + DISCLOSURE + table
                 + (guide_html(_g) if _g else '')
-                + sib_links + '</main>' + sidebar(c) + '</div>')
+                + (_hx if _before_related else '')
+                + sib_links
+                + ('' if _before_related else _hx)
+                + '</main>' + sidebar(c) + '</div>')
         # "from 1 UK providers side by side" is what a template writes and a person
         # never would; the one-provider category gets its own sentence.
         _heads = ([f'Compare {catname[c]} in the UK, reviewed by Compare100.'] if len(lst) < 2 else
@@ -2057,11 +2092,12 @@ for parent in TOP:
         blocks += (f'<h2 class="cathead">{cat_icon(c, 34)}<a href="{cat_url(c)}">{esc(catname[c])}</a> '
                    f'<span style="font-size:14px;font-weight:400;color:#5b6875">({len(lst)} providers)</span></h2>'
                    f'<div class="grid">{chips}</div>')
+    _su = section_url(parent)
+    _hx, _hf = hub_extra(_su)
     body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>'
             f'<div class="hubhead">{cat_icon(parent, 64, eager=True)}<h1>Compare UK {NAVNAME[parent]} Deals</h1></div>'
             f'<div class="hub-intro">Browse every {NAVNAME[parent].lower()} category on Compare100 and compare UK providers side by side.</div>'
-            + blocks + '</main>' + sidebar(parent) + '</div>')
-    _su = section_url(parent)
+            + blocks + _hx + '</main>' + sidebar(parent) + '</div>')
     # The section hub lists its own child categories, so name them: it is the one
     # thing that makes these seven descriptions different from each other.
     # Biggest categories first: only four or five names fit, and they should be
@@ -2085,7 +2121,13 @@ for parent in TOP:
             _title = _over[0]
         if _over[1]:
             _desc = _over[1]
-    n = write(_su, shell(_title, _desc, _su, body, crumb_schema(cr)))
+    _schema = crumb_schema(cr)
+    if _hf:
+        _schema = {"@context": "https://schema.org", "@graph": [
+            {k: v for k, v in _schema.items() if k != '@context'},
+            _hf,
+        ]}
+    n = write(_su, shell(_title, _desc, _su, body, _schema))
     _lm = max((x['modified'] for c in children[parent] for x in bycat.get(c, [])),
               default=datetime.now().strftime('%Y-%m-%d'))
     urls.append((_su, _lm)); sizes.append(n)

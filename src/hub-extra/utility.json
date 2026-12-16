@@ -1,0 +1,45 @@
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I switch energy supplier at any time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you pay a supplier directly for your home gas or electricity, yes, according to Ofgem. The exceptions are heat network customers, who can't switch, and customers who've been in debt to their supplier for more than 28 days, who need to repay the debt first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does taking gas and electricity from the same supplier save money?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. Our dual fuel comparison shows that some suppliers pay a dual-fuel discount and others pay none, so work out the total yearly cost of both fuels before you decide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I switch broadband provider?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Contact the provider you want to join and they'll manage the switch through One Touch Switch. Check whether you're still in contract first, because leaving early might mean paying early termination charges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I choose my water supplier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not if you're a household customer. Ofwat says the water or sewerage company that supplies your home depends on where you live."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I do if I can't get decent broadband?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Satellite internet is one option for homes that can't get a usable fixed line. Check our satellite internet page first, because some of the services listed there are no longer sold to new UK home customers."
+      }
+    }
+  ]
+}

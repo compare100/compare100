@@ -1,0 +1,45 @@
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long do I have to return an online order in the UK if I change my mind?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the Consumer Contracts Regulations 2013, you have 14 calendar days from the day after delivery to tell a UK online retailer you want to cancel, and a further 14 days to send the item back. Many retailers offer longer voluntary return windows, though return postage or bulky-item collection fees can still apply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are my rights if a TV, laptop or appliance arrives faulty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the Consumer Rights Act 2015, goods must be of satisfactory quality, fit for purpose and as described. You have a 30-day short-term right to reject faulty items for a full refund. After 30 days, the retailer gets one opportunity to repair or replace the item before you can claim a refund or price reduction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When does Section 75 credit card protection apply to UK shopping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under Section 75 of the Consumer Credit Act 1974, if you buy a single item costing more than £100 and up to £30,000 and pay even part of it on a UK credit card, your card provider is jointly liable with the retailer if the company goes bust or breaches the contract."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should I compare delivery, installation and return fees before buying large items?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The shelf price rarely tells the full story on appliances, TVs and furniture. For example, on our checked UK appliance pages, fitting a washing machine costs £30 freestanding or £130 integrated at AO.com, while Currys charges from £20 for delivery, £30 for fitting and £25 to remove an old appliance. Checking those add-ons up front avoids paying more overall."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Compare100 sell products directly or charge extra for using its links?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Compare100 is an independent UK comparison site run by Andrew King. When you click through to a retailer, you buy directly from them at the same price as going direct. We may earn affiliate commission from the retailer, which never adds to your price."
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What's the difference between term life and whole of life insurance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Term life insurance covers a fixed period, such as 5, 10 or 25 years, and pays out if you die within that term. Whole of life insurance pays out whenever you die, as long as premiums are kept up, and it's typically more expensive than term cover."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is decreasing life cover cheaper than level cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generally yes, because the amount of cover falls over the term. Decreasing cover is designed to track a repayment mortgage. Level cover keeps the same amount throughout, which suits cover for an income or a fixed cost rather than a shrinking debt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why would I write a life insurance policy in trust?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A payout from a policy in trust isn't considered part of your estate, so it can be paid outside probate and inheritance tax. Without a trust or a named beneficiary, a single life payout goes into your estate, which can delay payment and may mean inheritance tax applies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel a life insurance policy within 30 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You have 30 days from buying a life insurance policy to change your mind and get a full refund. The FCA's rules start that period when you're told the contract is concluded, or when you receive the policy terms, if that's later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Compare100 sell life insurance or give advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Compare100 compares the five life insurance providers we've reviewed and links to each one. We don't sell policies or give personal advice. Prices depend on your own details, so confirm quotes and policy terms with the provider."
+      }
+    }
+  ]
+}

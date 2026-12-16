@@ -1,0 +1,45 @@
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between buying from an insurer, a broker, and a comparison site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An insurer such as Aviva or Direct Line underwrites your policy directly. A broker such as Hastings Direct (FRN 311492) arranges cover underwritten by an insurer (Advantage Insurance Company Limited). A comparison service such as Quotezone.co.uk (Seopa Limited, FRN 313860) introduces you to a panel of over 130 FCA-regulated UK providers rather than underwriting cover itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does compulsory excess matter when comparing UK car insurance quotes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your total excess on a claim is your voluntary excess plus the insurer's compulsory excess. Two policies with the same headline premium can cost very different amounts if you claim. For example, Hastings Direct had a £45 compulsory excess on fire, theft and accidental damage (Which?, January 2026), whereas many UK insurers charge £160 or more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Essential or basic comprehensive cover worth buying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Basic comprehensive tiers strip out features drivers often assume are standard. For example, Admiral's Essential tier excludes windscreen cover, European cover and Defaqto 5-star rating, all of which appear on higher tiers. Check windscreen, courtesy car, personal belongings and European cover before choosing the cheapest comprehensive tier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel a UK car insurance policy within 14 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. UK car insurance policies include a 14-day cooling-off period from the start date or from receiving your documents, whichever is later. If cover has already started, insurers still charge for the days on cover and may charge an admin fee, such as Aviva's £38 charge plus insurance premium tax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Compare100 cover the whole UK car insurance market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Compare100 compares the six providers we have researched in detail rather than every insurer in the UK, and we are not an FCA-regulated financial adviser or broker. Always confirm live premiums, excesses and policy wording directly with the provider before buying."
+      }
+    }
+  ]
+}
