@@ -1,0 +1,37 @@
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between third party, third party fire and theft, and comprehensive motorbike insurance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Third party only is the legal minimum and pays for injury and damage you cause to other people. Third party, fire and theft adds cover if your bike is stolen or damaged by fire. Comprehensive also covers damage to your own bike. All five providers on this page offer these three levels, and Europa Bike, which runs The AA's motorbike policies, also sells laid-up cover for a bike that is off the road."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my helmet and riding gear covered by motorbike insurance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not automatically. A comprehensive policy covers the motorcycle, and riding gear is normally a separate add-on. On Admiral, helmet and leathers cover is usually an optional add-on, and some policies cap gear cover at £500, which will not replace a helmet and a jacket together. Europa Bike offers helmet and leathers cover of up to £1,000 as an optional extra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I insure more than one motorbike on the same policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with some providers. Admiral's multi-bike arrangement puts several machines on one policy with a combined discount and a single renewal date, and the bikes generally need to be kept at the same address. Performance Direct quotes up to five bikes online in one sitting, with more by phone, and applies one shared no claims discount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Am I covered to ride my motorbike in Europe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the policy, so check the allowance before you travel. Performance Direct includes foreign use of up to 90 days per period of insurance. Europa Bike, which provides The AA's motorbike policies, allows riding abroad for 30 days per trip and 90 days per year. Admiral offers European cover, but you should confirm the day allowance on your policy. Many policies drop to third party only once the allowance runs out."
+      }
+    }
+  ]
+}

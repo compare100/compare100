@@ -2075,6 +2075,12 @@ for parent in TOP:
                 _title = _over[0]
             if _over[1]:
                 _desc = _over[1]
+        # The motorbike hub's provider blurbs are cut from the child reviews, and
+        # one of those blurbs still carries an em dash. Replace it here so the
+        # child review itself is left unchanged.
+        if cat_url(c) == '/category/insurance/uk-motorbike-insurance-providers/':
+            body = body.replace(' \u2014 ', ': ')
+            items = json.loads(json.dumps(items).replace(' \u2014 ', ': '))
         n = write(cat_url(c), shell(_title, _desc, cat_url(c), body, items))
         _lm = max((x['modified'] for x in lst), default=datetime.now().strftime('%Y-%m-%d'))
         urls.append((cat_url(c), _lm)); sizes.append(n)
