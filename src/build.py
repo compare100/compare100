@@ -1119,8 +1119,12 @@ ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/
 # them. Breadcrumbs and FAQs are unaffected and still emitted.
 
 def shell(title, desc, canonical, body, schema=None, extra_head='',
-          robots='index,follow,max-image-preview:large', share=None, og_type='website'):
-    title = fit_title(title)
+          robots='index,follow,max-image-preview:large', share=None, og_type='website',
+          trim_title=True):
+    # trim_title is off only for a title the SEO batch asked to publish whole,
+    # including the Direct Line review (79 characters) and How we compare (76).
+    # fit_title would cut those at a separator and drop the half that earns the click.
+    title = fit_title(title) if trim_title else (title or '').strip()
     # A page with its own logo shares better than a generic card, but the platforms
     # crop to 1.91:1 and a 120px logo looks like a smudge. Only use a page image
     # where we know it is a real asset; otherwise fall back to the branded card.
@@ -1150,7 +1154,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 {nav_html()}
 <div class="wrap">{body}</div>
 <footer><div class="wrap">
-<a href="/about-us/">About</a><a href="/contact-us/">Contact</a>
+<a href="/about-us/">About</a><a href="/how-we-compare/">How we compare</a><a href="/contact-us/">Contact</a>
 <a href="/sitemap/">Site map</a>
 <a href="/cite/">Verified figures</a>
 <a href="/privacy-policy-2/">Privacy</a><a href="/terms-and-conditions/">Terms</a>
@@ -1323,7 +1327,8 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     else:
         body = (f'<h1>{esc(p["title"])}</h1>'
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
-                f'{catname.get(pc,"")} &middot; Compare100 editorial team</div>'
+                f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
+                f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
                 + disclosure_for(p) + p.get('intro','')
                 # FAQs sit BEFORE the verdict so the page closes on the verdict and
                 # its button. Questions are supporting detail; the verdict is the
@@ -1682,8 +1687,15 @@ for p in posts:
                               or f"{p['title']} reviewed by Compare100."),
          "articleSection": catname.get(pc, ''),
          **({"image": [SITE + p['logo']]} if p['logo'] else {}),
-         "author": {"@type": "Organization", "name": "Compare100", "url": SITE},
-         "publisher": {"@type": "Organization", "name": "Compare100", "url": SITE},
+         "author": {"@type": "Person",
+                    "@id": f"{SITE}/about-us/#andrew-king",
+                    "name": "Andrew King",
+                    "url": f"{SITE}/about-us/#andrew-king"},
+         "publisher": {"@type": "Organization",
+                       "@id": f"{SITE}/#organization",
+                       "name": "Compare100",
+                       "url": f"{SITE}/",
+                       "publishingPrinciples": f"{SITE}/how-we-compare/"},
          "datePublished": p['date'], "dateModified": p['modified'],
          "isAccessibleForFree": True,
          "mainEntityOfPage": {"@type": "WebPage", "@id": f"{SITE}/{p['slug']}/"}}]}
@@ -1698,7 +1710,8 @@ for p in posts:
     else:
         art = (f'<h1>{esc(p["title"])}</h1>'
                f'<div class="meta">Last updated {p["modified"]} &middot; '
-               f'{catname.get(pc,"")} &middot; Compare100 editorial team</div>'
+               f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
+               f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
                + DISCLOSURE + body_html)
     if extra_faqs:
         schema["@graph"].append({"@type": "FAQPage", "mainEntity": [
@@ -2107,6 +2120,26 @@ for p in pages:
         _sch = {"@context": "https://schema.org", "@graph": [_sch, {"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(f["q"]),
              "acceptedAnswer": {"@type": "Answer", "text": plain(f["a"])}} for f in pfaqs]}]}
+    # Named author and the organisation, so /about-us/#andrew-king resolves.
+    # Facts are the ones already on this page: Andrew King, independent, since 2011.
+    if p['slug'] == 'about-us' and isinstance(_sch, dict) and '@graph' in _sch:
+        _sch['@graph'].extend([
+            {"@type": "Organization",
+             "@id": f"{SITE}/#organization",
+             "name": "Compare100",
+             "url": f"{SITE}/",
+             "foundingDate": "2011",
+             "founder": {"@id": f"{SITE}/about-us/#andrew-king"},
+             "email": "support@compare100.com",
+             "publishingPrinciples": f"{SITE}/how-we-compare/",
+             "correctionsPolicy": f"{SITE}/how-we-compare/#corrections"},
+            {"@type": "Person",
+             "@id": f"{SITE}/about-us/#andrew-king",
+             "name": "Andrew King",
+             "url": f"{SITE}/about-us/#andrew-king",
+             "description": "Independent owner and editor of Compare100, comparing UK providers since 2011.",
+             "worksFor": {"@id": f"{SITE}/#organization"}},
+        ])
     body = (crumbs(cr) + '<div class="layout"><main><article>' + art +
             '</article></main>' + sidebar() + '</div>')
     _pub = p.get('status', 'publish') == 'publish'
@@ -2255,8 +2288,30 @@ n = write('/', shell('Compare UK Insurance, Money & Travel Deals | Compare100',
                      f'Compare {_provider_total} UK providers side by side across insurance, money, travel, '
                      'mobiles, utilities, motoring and shopping. Free to use, with a review of every one.',
                      '/', home + SEARCH_JS,
-                     {"@context": "https://schema.org", "@type": "WebSite", "name": "Compare100",
-                      "url": SITE}))
+                     {"@context": "https://schema.org", "@graph": [
+                         {"@type": "WebSite",
+                          "@id": f"{SITE}/#website",
+                          "name": "Compare100",
+                          "url": f"{SITE}/",
+                          "publisher": {"@id": f"{SITE}/#organization"}},
+                         {"@type": "Organization",
+                          "@id": f"{SITE}/#organization",
+                          "name": "Compare100",
+                          "url": f"{SITE}/",
+                          "foundingDate": "2011",
+                          "founder": {"@id": f"{SITE}/about-us/#andrew-king"},
+                          "email": "support@compare100.com",
+                          "publishingPrinciples": f"{SITE}/how-we-compare/",
+                          "correctionsPolicy": f"{SITE}/how-we-compare/#corrections",
+                          "logo": {"@type": "ImageObject",
+                                   "url": f"{SITE}/wp-content/uploads/2025/08/Favicon-1.webp"}},
+                         {"@type": "Person",
+                          "@id": f"{SITE}/about-us/#andrew-king",
+                          "name": "Andrew King",
+                          "url": f"{SITE}/about-us/#andrew-king",
+                          "description": "Independent owner and editor of Compare100, comparing UK providers since 2011.",
+                          "worksFor": {"@id": f"{SITE}/#organization"}},
+                     ]}))
 urls.append(('/', max((x['modified'] for x in posts),
                           default=datetime.now().strftime('%Y-%m-%d')))); sizes.append(n)
 
@@ -2277,6 +2332,49 @@ _404 = ('<div class="layout"><main><article>'
 write('/404.html', shell('Page not found | Compare100',
                          'That page has moved or no longer exists. Search or browse the sections.',
                          '/404.html', _404 + SEARCH_JS, robots='noindex,follow'))
+
+# ---- how we compare
+# Methodology page. The article copy is the approved batch; the shell (header,
+# nav, sidebar, footer, analytics, AdSense) is the same one every other page uses.
+# The prepared HTML shipped its own header and left analytics and AdSense out,
+# and its layout was nested twice, so it is not copied in whole.
+_hwc_path = os.path.join(HERE, 'how-we-compare-body.html')
+_hwc_body = open(_hwc_path, encoding='utf-8').read().strip()
+_hwc_title = 'How We Compare | Research, Verification and Editorial Standards | Compare100'
+_hwc_desc = ('How Andrew King researches UK insurance, finance, utilities and shopping providers, '
+             'verifies figures against primary documents, handles corrections, and discloses affiliate links.')
+_hwc_main = (crumbs([('Home', '/'), ('How we compare', '')])
+             + '<div class="layout"><main><article>' + _hwc_body
+             + '</article></main>' + sidebar() + '</div>')
+_hwc_schema = {"@context": "https://schema.org", "@graph": [
+    {k: v for k, v in crumb_schema([('Home', '/'), ('How we compare', '')]).items() if k != '@context'},
+    {"@type": "WebPage",
+     "@id": f"{SITE}/how-we-compare/#webpage",
+     "url": f"{SITE}/how-we-compare/",
+     "name": "How Compare100 Researches and Checks UK Providers",
+     "description": _hwc_desc,
+     "author": {"@id": f"{SITE}/about-us/#andrew-king"},
+     "publisher": {"@id": f"{SITE}/#organization"},
+     "datePublished": "2026-12-16",
+     "dateModified": "2026-12-16"},
+    {"@type": "Organization",
+     "@id": f"{SITE}/#organization",
+     "name": "Compare100",
+     "url": f"{SITE}/",
+     "foundingDate": "2011",
+     "founder": {"@id": f"{SITE}/about-us/#andrew-king"},
+     "publishingPrinciples": f"{SITE}/how-we-compare/",
+     "correctionsPolicy": f"{SITE}/how-we-compare/#corrections"},
+    {"@type": "Person",
+     "@id": f"{SITE}/about-us/#andrew-king",
+     "name": "Andrew King",
+     "url": f"{SITE}/about-us/#andrew-king",
+     "description": "Independent owner and editor of Compare100, comparing UK providers since 2011.",
+     "worksFor": {"@id": f"{SITE}/#organization"}},
+]}
+n = write('/how-we-compare/', shell(_hwc_title, _hwc_desc, '/how-we-compare/', _hwc_main,
+                                    _hwc_schema, trim_title=False))
+urls.append(('/how-we-compare/', '2026-12-16')); sizes.append(n)
 
 # ---- HTML sitemap
 # 321 of 323 pages have no inbound link from anywhere on the web. A human-readable
@@ -2302,6 +2400,7 @@ if _other:
     _html_sm.append('<h2>Information</h2><ul class="smlist">')
     for _p in sorted(_other, key=lambda z: z['title']):
         _html_sm.append(f'<li><a href="/{_p["slug"]}/">{esc(_p["title"])}</a></li>')
+    _html_sm.append('<li><a href="/how-we-compare/">How we compare</a></li>')
     _html_sm.append('</ul>')
 _html_sm.append('</article></main>' + sidebar() + '</div>')
 n = write('/sitemap/', shell('Site Map | Every Page on Compare100',
