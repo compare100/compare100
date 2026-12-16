@@ -2803,13 +2803,22 @@ for _s in TOP:
 open(os.path.join(OUT, 'llms-full.txt'), 'w', encoding='utf-8').write('\n'.join(_lf))
 print(f'seo     robots.txt, site.webmanifest, llms.txt, llms-full.txt written')
 
-# Hand-maintained files that are NOT generated: the 293 redirects rescuing old URLs,
-# and the cache headers. They live in src/static/ so a rebuild cannot lose them.
+# Hand-maintained files that are NOT generated. Everything in src/static/ is
+# copied to the site root verbatim: the redirects rescuing old WordPress URLs,
+# the cache headers, and ads.txt for AdSense. They live there so a rebuild
+# cannot lose them, and so a new one is picked up by dropping it in the folder.
+#
+# Do NOT list or count them in this comment or in the line printed below. The
+# comment used to say "the 293 redirects" while the build was reporting 297, and
+# the print used to say "(_redirects, _headers)" whatever the folder held, which
+# is exactly what it said on the run that added a third file. Both now read the
+# folder, so neither can drift again.
 _static = os.path.join(HERE, 'static')
 if os.path.isdir(_static):
-    for _f in os.listdir(_static):
+    _copied = sorted(os.listdir(_static))
+    for _f in _copied:
         shutil.copy2(os.path.join(_static, _f), os.path.join(OUT, _f))
-    print(f'static  {len(os.listdir(_static))} files copied (_redirects, _headers)')
+    print(f'static  {len(_copied)} files copied ({", ".join(_copied)})')
 
 # Compile the redirect list into the Worker's lookup table. Cloudflare's own
 # _redirects handling did not fire on the deployed site, so the Worker is what
