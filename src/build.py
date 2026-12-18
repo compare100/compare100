@@ -1121,9 +1121,8 @@ ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/
 def shell(title, desc, canonical, body, schema=None, extra_head='',
           robots='index,follow,max-image-preview:large', share=None, og_type='website',
           trim_title=True):
-    # trim_title is off only for a title the SEO batch asked to publish whole,
-    # including the Direct Line review (79 characters) and How we compare (76).
-    # fit_title would cut those at a separator and drop the half that earns the click.
+    # trim_title is off only for How we compare (76 characters). fit_title would
+    # cut that title at a separator and drop the half that earns the click.
     title = fit_title(title) if trim_title else (title or '').strip()
     # A page with its own logo shares better than a generic card, but the platforms
     # crop to 1.91:1 and a 120px logo looks like a smudge. Only use a page image
@@ -1729,10 +1728,7 @@ for p in posts:
     n = write(f'/{p["slug"]}/', shell(p['seo_title'] or f'{p["title"]} | Compare100',
                                       p['seo_desc'] or f'Compare {p["title"]} with Compare100.',
                                       f'/{p["slug"]}/', main, schema,
-                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow',
-                                      # Direct Line's specified title is 79 characters. fit_title
-                                      # would keep only the words before the colon.
-                                      trim_title=p['slug'] != 'direct-line-car-insurance-review'))
+                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow'))
     if _pub: urls.append((f'/{p["slug"]}/', p['modified']))
     sizes.append(n)
 
