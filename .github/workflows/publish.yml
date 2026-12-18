@@ -30,9 +30,11 @@ jobs:
         run: python3 .github/apply-rewrites.py
 
       - name: Commit and push if anything changed
+        id: commit
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "no changes"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name  "compare100 publisher"
@@ -44,3 +46,13 @@ jobs:
           Written by a scheduled Claude session, collected from Cloudflare D1,
           re-checked against the quality gate and rebuilt by build.py."
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # IndexNow is best-effort: a timeout or 5xx must not fail a publish that
+      # already landed. Sleep first so Cloudflare Pages can deploy the commit.
+      - name: Ping IndexNow for changed pages
+        if: steps.commit.outputs.pushed == 'true'
+        continue-on-error: true
+        run: |
+          sleep 45
+          python3 .github/ping-indexnow.py
