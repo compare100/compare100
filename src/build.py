@@ -1278,12 +1278,287 @@ def note_html(slug):
             'Compare100 does not sell phones &mdash; check the current price with the '
             'retailer before you buy.</p></aside>')
 
+# Calculator for /uk-broadband-mobile-price-rises-2027/ only. Every pound,
+# percentage and date below is taken from that page's rewritten copy, checked
+# 18 December 2026. Sky 2027 rises, Tesco Mobile amounts and CPI/RPI outcomes
+# are left uncalculated because the page does not publish those pound figures.
+PRICE_RISES_2027_CALC = r'''<section class="pr27" id="pr27-calc" aria-labelledby="pr27-title">
+<style>
+.pr27{border:1px solid #e4e8ed;border-left:4px solid #1d4ed8;border-radius:10px;background:#f6f8fa;padding:18px 18px 16px;margin:8px 0 26px}
+.pr27 h2{font-size:20px;margin:0 0 8px;line-height:1.3}
+.pr27 p{margin:0 0 12px}
+.pr27-lead,.pr27-src{font-size:14.5px;color:#5b6875}
+.pr27-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0 0 14px}
+.pr27-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.pr27-field span,.pr27-check span{font-size:13.5px;font-weight:650;color:#16202c}
+.pr27 select{width:100%;padding:10px 12px;border:1px solid #e4e8ed;border-radius:8px;background:#fff;color:#16202c;font-size:15px;line-height:1.4;font-family:inherit;min-height:44px}
+.pr27-checks{display:grid;gap:8px;margin:0 0 14px}
+.pr27-check{display:flex;align-items:flex-start;gap:8px;font-size:14.5px;line-height:1.45}
+.pr27-check input{margin-top:3px;flex:0 0 auto}
+.pr27-out{background:#fff;border:1px solid #e4e8ed;border-radius:8px;padding:14px 16px;min-height:148px}
+.pr27-out dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0 0 10px}
+.pr27-out dt{font-size:14.5px;color:#5b6875}
+.pr27-out dd{margin:0;font-size:18px;font-weight:700;text-align:right}
+.pr27-note,.pr27-extra{margin:0;font-size:14.5px;line-height:1.5;min-height:3em}
+.pr27-extra{margin-top:8px;color:#5b6875;min-height:1.5em}
+@media(max-width:640px){.pr27{padding:16px 14px}.pr27-grid{grid-template-columns:1fr}.pr27-out dd{font-size:17px}}
+</style>
+<h2 id="pr27-title">April 2027 UK Broadband and Mobile Bill Rise Calculator</h2>
+<p class="pr27-lead">Choose your providers to see the confirmed spring 2027 rise in pounds and pence. The totals use only the figures published on this page.</p>
+<div class="pr27-grid">
+<label class="pr27-field"><span>Broadband provider</span>
+<select id="pr27-bb" autocomplete="off">
+<option value="none">None / No broadband</option>
+<option value="bt">BT</option>
+<option value="ee">EE</option>
+<option value="plusnet">Plusnet</option>
+<option value="virgin">Virgin Media</option>
+<option value="sky">Sky</option>
+<option value="vodafone">Vodafone</option>
+<option value="talktalk">TalkTalk</option>
+<option value="three">Three Home Broadband</option>
+</select></label>
+<label class="pr27-field" id="pr27-bb-band-wrap"><span>Broadband contract date</span>
+<select id="pr27-bb-band" autocomplete="off" disabled>
+<option value="">Select a broadband provider first</option>
+</select></label>
+<label class="pr27-field"><span>Mobile provider</span>
+<select id="pr27-mob" autocomplete="off">
+<option value="none">None / No mobile</option>
+<option value="ee">EE</option>
+<option value="o2">O2</option>
+<option value="vodafone">Vodafone</option>
+<option value="three">Three</option>
+<option value="tesco">Tesco Mobile</option>
+<option value="sky">Sky Mobile</option>
+</select></label>
+<label class="pr27-field"><span>Mobile plan</span>
+<select id="pr27-plan" autocomplete="off" disabled>
+<option value="">Select a mobile provider first</option>
+</select></label>
+<label class="pr27-field"><span>Number of SIMs</span>
+<select id="pr27-sims" autocomplete="off">
+<option value="1">1</option>
+<option value="2" selected>2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+</select></label>
+<label class="pr27-field" id="pr27-mob-band-wrap"><span>Mobile contract date</span>
+<select id="pr27-mob-band" autocomplete="off" disabled>
+<option value="">Select a mobile provider first</option>
+</select></label>
+</div>
+<div class="pr27-checks">
+<label class="pr27-check"><input type="checkbox" id="pr27-pre2025"> <span>Signed contract before 17 January 2025?</span></label>
+<label class="pr27-check"><input type="checkbox" id="pr27-oot"> <span>I am out of my minimum term</span></label>
+</div>
+<div class="pr27-out">
+<dl>
+<dt>Monthly bill increase</dt><dd id="pr27-month">£0</dd>
+<dt>Annual extra cost</dt><dd id="pr27-year">£0</dd>
+</dl>
+<p class="pr27-note" id="pr27-note">Choose a broadband or mobile provider to see the April 2027 rise. Ofcom lets you leave without an exit fee if you are out of your minimum term, or if the rise was not set out in your contract.</p>
+<p class="pr27-extra" id="pr27-extra"></p>
+</div>
+<p class="pr27-src">Figures match the tables on this page, checked 18 December 2026. Confirm the rise on your contract summary before you switch or renew.</p>
+<script>
+(function(){
+var BB={
+ none:{bands:[{id:'none',label:'No broadband',amount:0}]},
+ bt:{bands:[
+  {id:'new',label:'From 31 July 2025: £4 a month',amount:4},
+  {id:'mid',label:'10 April 2024 to 30 July 2025: £3 a month',amount:3,pre:true},
+  {id:'old',label:'Before 10 April 2024: check your contract',amount:null,pre:true,unknown:true,why:'This page does not give a 2027 pound rise for BT broadband signed before 10 April 2024.'}
+ ]},
+ ee:{bands:[
+  {id:'new',label:'From 6 August 2025: £4 a month',amount:4},
+  {id:'mid',label:'From 10 April 2024: £3 a month',amount:3,pre:true}
+ ]},
+ plusnet:{bands:[
+  {id:'new',label:'On or after 5 August 2025: £4 a month',amount:4},
+  {id:'mid',label:'11 July 2024 to 4 August 2025: £3 a month',amount:3,pre:true},
+  {id:'old',label:'Before 11 July 2024, not recontracted: CPI plus 3.9%',amount:null,pre:true,pct:true,why:'Plusnet applies CPI plus 3.9% to customers who signed before 11 July 2024 and have not recontracted. This page does not publish a 2027 CPI figure, so a pound total cannot be calculated.'}
+ ]},
+ virgin:{bands:[
+  {id:'new',label:'Joined or renewed after 2 October 2025: £4 a month',amount:4},
+  {id:'mid',label:'9 January 2025 to 2 October 2025: £3.50 a month',amount:3.5},
+  {id:'old',label:'Began before 9 January 2025: RPI plus 3.9%',amount:null,pre:true,pct:true,why:'Virgin Media applies RPI plus 3.9% to contracts that began before 9 January 2025. This page does not publish a 2027 RPI figure, so a pound total cannot be calculated.'}
+ ]},
+ talktalk:{bands:[
+  {id:'new',label:'After 16 November 2025: £4 a month',amount:4},
+  {id:'mid',label:'12 August 2024 to 15 November 2025: £3 a month',amount:3,pre:true},
+  {id:'old',label:'Before 12 August 2024, still in contract: CPI plus 3.7%',amount:null,pre:true,pct:true,why:'TalkTalk applies CPI plus 3.7% to contracts from before 12 August 2024 that are still in contract. This page does not publish a 2027 CPI figure, so a pound total cannot be calculated.'},
+  {id:'oot',label:'Before 12 August 2024, out of contract: £4 a month',amount:4,pre:true,oot:true}
+ ]},
+ vodafone:{bands:[
+  {id:'new',label:'Home broadband: £3.50 a month on 1 April 2027',amount:3.5}
+ ]},
+ three:{bands:[
+  {id:'new',label:'Joined or upgraded on or after 9 November 2025: £3.50 a month',amount:3.5},
+  {id:'mid',label:'8 September 2024 to 8 November 2025: £2 a month',amount:2,pre:true}
+ ]},
+ sky:{bands:[
+  {id:'new',label:'2027 rise not announced',amount:null,unfixed:true,why:'Sky has not announced a 2027 broadband rise. In 2026 most broadband customers saw £3 a month more.'}
+ ],unfixed:true}
+};
+var MOB={
+ none:{plans:[{id:'none',label:'No mobile',amount:0}],bands:[{id:'none',label:'No mobile'}]},
+ ee:{plans:[
+  {id:'sim',label:'SIM-only or airtime: £2.50 a month',amount:2.5},
+  {id:'handset',label:'Handset plan: £4 a month',amount:4},
+  {id:'device',label:'Connected device: £1.50 a month',amount:1.5}
+ ],bands:[
+  {id:'new',label:'SIM-only from 31 July 2025, or handset from 10 September 2024'}
+ ]},
+ o2:{plans:[
+  {id:'voice',label:'Voice airtime plan: £2.50 a month',amount:2.5},
+  {id:'data',label:'Data-only or smartwatch: 75p a month',amount:0.75}
+ ],bands:[
+  {id:'new',label:'April 2027 airtime rise'}
+ ]},
+ vodafone:{plans:[
+  {id:'airtime',label:'Airtime or data plan: £2.50 a month',amount:2.5},
+  {id:'basics',label:'Basics plan: £1.50 a month',amount:1.5}
+ ],bands:[
+  {id:'new',label:'1 April 2027 rise'}
+ ]},
+ three:{plans:[
+  {id:'low',label:'Up to 4GB',amountNew:1.8,amountOld:1},
+  {id:'mid',label:'5GB to 99GB',amountNew:1.9,amountOld:1.25},
+  {id:'high',label:'100GB or more',amountNew:2.3,amountOld:1.5}
+ ],bands:[
+  {id:'new',label:'Joined or upgraded on or after 9 November 2025'},
+  {id:'old',label:'8 September 2024 to 8 November 2025',pre:true}
+ ]},
+ tesco:{plans:[
+  {id:'any',label:'Amount set at the point of sale',amount:null,unknown:true,why:'Tesco Mobile sets the April 2027 rise in pounds and pence at the point of sale. Clubcard Price deals are frozen for the minimum contract period.'}
+ ],bands:[
+  {id:'new',label:'Check the rise written on your contract'}
+ ]},
+ sky:{plans:[
+  {id:'any',label:'2027 rise not announced',amount:null,unfixed:true,why:'Sky Mobile has not announced a 2027 rise. Most customers saw £1.50 a month more from 14 February 2026.'}
+ ],bands:[
+  {id:'new',label:'Usually February: 2027 figure not announced'}
+ ],unfixed:true}
+};
+function el(id){return document.getElementById(id)}
+function gbp(n){
+ var x=Math.round(n*100)/100;
+ return '\u00a3'+(Math.abs(x-Math.round(x))<0.001?String(Math.round(x)):x.toFixed(2));
+}
+function fill(sel,items,keep){
+ var html='',i,cur=keep&&sel.value;
+ for(i=0;i<items.length;i++){
+  html+='<option value="'+items[i].id+'">'+items[i].label+'<'+'/option>';
+ }
+ sel.innerHTML=html;
+ sel.disabled=!items.length||(items.length===1&&items[0].id==='none');
+ if(cur){
+  for(i=0;i<items.length;i++){if(items[i].id===cur){sel.value=cur;break}}
+ }
+}
+function find(items,id){
+ var i;for(i=0;i<items.length;i++){if(items[i].id===id)return items[i]}
+ return items[0];
+}
+function pickPre(items){
+ var i;for(i=0;i<items.length;i++){if(items[i].pre)return items[i].id}
+ return items[0].id;
+}
+function syncBands(fromToggle){
+ var bb=el('pr27-bb').value,mob=el('pr27-mob').value,pre=el('pr27-pre2025').checked;
+ var bbBands=BB[bb].bands,mobBands=MOB[mob].bands;
+ fill(el('pr27-bb-band'),bbBands,!fromToggle);
+ fill(el('pr27-mob-band'),mobBands,!fromToggle);
+ el('pr27-bb-band').disabled=(bb==='none');
+ el('pr27-mob-band').disabled=(mob==='none');
+ if(fromToggle&&pre){
+  el('pr27-bb-band').value=pickPre(bbBands);
+  el('pr27-mob-band').value=pickPre(mobBands);
+ }
+ if(bb==='talktalk'&&el('pr27-oot').checked&&(pre||el('pr27-bb-band').value==='old')){
+  el('pr27-bb-band').value='oot';
+ }
+ if(bb==='talktalk'&&!el('pr27-oot').checked&&el('pr27-bb-band').value==='oot'){
+  el('pr27-bb-band').value=pre?'old':'mid';
+ }
+ var plans=MOB[mob].plans,planSel=el('pr27-plan'),labels=[],i,band=find(mobBands,el('pr27-mob-band').value);
+ for(i=0;i<plans.length;i++){
+  var amt=plans[i].amount;
+  if(mob==='three'){amt=(band&&band.id==='old')?plans[i].amountOld:plans[i].amountNew}
+  labels.push({id:plans[i].id,label:plans[i].label+(amt!=null&&mob==='three'?': '+gbp(amt)+' a month':'')});
+ }
+ fill(planSel,labels,true);
+ planSel.disabled=(mob==='none');
+}
+function calc(){
+ var bb=el('pr27-bb').value,mob=el('pr27-mob').value;
+ var bbBand=find(BB[bb].bands,el('pr27-bb-band').value);
+ var mobBand=find(MOB[mob].bands,el('pr27-mob-band').value);
+ var plan=find(MOB[mob].plans,el('pr27-plan').value);
+ var sims=parseInt(el('pr27-sims').value,10)||1;
+ var oot=el('pr27-oot').checked,pre=el('pr27-pre2025').checked;
+ var month=0,known=true,notes=[],unfixed=false,pct=false;
+ if(bb!=='none'){
+  if(bbBand.amount==null){known=false;if(bbBand.why)notes.push(bbBand.why)}
+  else month+=bbBand.amount;
+  if(bbBand.unfixed||BB[bb].unfixed)unfixed=true;
+  if(bbBand.pct)pct=true;
+ }
+ if(mob!=='none'){
+  var each=plan.amount;
+  if(mob==='three')each=(mobBand&&mobBand.id==='old')?plan.amountOld:plan.amountNew;
+  if(each==null){known=false;if(plan.why)notes.push(plan.why)}
+  else month+=each*sims;
+  if(plan.unfixed||MOB[mob].unfixed)unfixed=true;
+ }
+ if(bb==='none'&&mob==='none'){
+  el('pr27-month').textContent='\u00a30';
+  el('pr27-year').textContent='\u00a30';
+  el('pr27-note').textContent='Choose a broadband or mobile provider to see the April 2027 rise. Ofcom lets you leave without an exit fee if you are out of your minimum term, or if the rise was not set out in your contract.';
+  el('pr27-extra').textContent='';
+  return;
+ }
+ el('pr27-month').textContent=known?gbp(month)+' a month':(month?gbp(month)+' a month known':'Cannot total yet');
+ el('pr27-year').textContent=known?gbp(month*12)+' a year':(month?gbp(month*12)+' a year known':'Cannot total yet');
+ var note;
+ if(oot){
+  note='You are out of your minimum term, so you can switch without paying an exit fee.';
+ }else if(unfixed){
+  note='This rise is not fixed in the contract as a 2027 pounds and pence amount, so Ofcom gives you 30 days to leave without exit fees after you are told of the rise.';
+ }else if(pct){
+  note='This older contract may still carry an inflation-linked rise. If the contract does not set out how much the price can rise, Ofcom gives you 30 days to leave without exit fees.';
+ }else{
+  note='A rise that was set out in your contract does not usually let you leave early without a fee. Once the minimum term ends you can switch without an exit fee.';
+ }
+ if(pre&&!pct){
+  notes.push('Contracts signed before 17 January 2025 may still carry inflation-linked rises. Check the date and the rise on your contract summary.');
+ }
+ el('pr27-note').textContent=note;
+ el('pr27-extra').textContent=notes.join(' ');
+}
+function onProv(){syncBands(false);calc()}
+function onToggle(){syncBands(true);calc()}
+el('pr27-bb').addEventListener('change',onProv);
+el('pr27-mob').addEventListener('change',onProv);
+el('pr27-bb-band').addEventListener('change',calc);
+el('pr27-mob-band').addEventListener('change',function(){syncBands(false);calc()});
+el('pr27-plan').addEventListener('change',calc);
+el('pr27-sims').addEventListener('change',calc);
+el('pr27-pre2025').addEventListener('change',onToggle);
+el('pr27-oot').addEventListener('change',function(){syncBands(false);calc()});
+syncBands(false);calc();
+})();
+</script>
+</section>'''
+
 def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     """Render a page that has rewritten structured content."""
     IS_EDITORIAL = not p.get('pros') and not p.get('cons') and not p.get('verdict', '').strip()
     facts = ''.join(f'<tr><th>{esc(html.unescape(f["label"]))}</th><td>{f["value"]}</td></tr>'
                     for f in p.get('key_facts', []))
     facts = f'<table class="facts"><tbody>{facts}</tbody></table>' if facts else ''
+    calc = PRICE_RISES_2027_CALC if p.get('slug') == 'uk-broadband-mobile-price-rises-2027' else ''
     secs = ''.join(f'<h2>{esc(s["heading"])}</h2>{s["html"]}' for s in p.get('sections', []))
     pros = ''.join(f'<li>{esc(x)}</li>' for x in p.get('pros', []))
     cons = ''.join(f'<li>{esc(x)}</li>' for x in p.get('cons', []))
@@ -1322,7 +1597,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     if IS_EDITORIAL:
         body = (f'<h1>{esc(p["title"])}</h1>'
                 f'<div class="meta">Last updated {checked}</div>'
-                + p.get('intro','') + facts + secs + faq_html)
+                + p.get('intro','') + facts + calc + secs + faq_html)
     else:
         body = (f'<h1>{esc(p["title"])}</h1>'
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
@@ -1333,7 +1608,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                 # its button. Questions are supporting detail; the verdict is the
                 # closing argument, and it should be the last thing read.
                 + cta_block('Check what you would pay') + note_html(p['slug'])
-                + facts + secs + pc_html
+                + facts + calc + secs + pc_html
                 + faq_html + verdict + cta_block('Ready to compare?')
                 + f'<p class="checked">Figures were taken from each provider\'s own published '
                   f'terms on {checked}. Variable rates can change at any time. Confirm the '
