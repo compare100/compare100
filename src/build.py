@@ -1282,6 +1282,175 @@ def note_html(slug):
 # percentage and date below is taken from that page's rewritten copy, checked
 # 18 December 2026. Sky 2027 rises, Tesco Mobile amounts and CPI/RPI outcomes
 # are left uncalculated because the page does not publish those pound figures.
+# Calculator for /uk-cash-isa-vs-savings-tax-calculator/ only. Uses 2026/27
+# HMRC Personal Savings Allowance rules (gov.uk) and verified UK Cash ISA rates
+# checked 18-19 December 2026. No external calls, no third-party scripts.
+CASH_ISA_TAX_CALC = r"""<section class="isac" id="isac-calc" aria-labelledby="isac-title">
+<style>
+.isac{border:1px solid #e4e8ed;border-left:4px solid #1d4ed8;border-radius:10px;background:#f6f8fa;padding:18px 18px 16px;margin:8px 0 26px}
+.isac h2{font-size:20px;margin:0 0 8px;line-height:1.3}
+.isac p{margin:0 0 12px}
+.isac-lead,.isac-src{font-size:14.5px;color:#5b6875}
+.isac-presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.isac-presets button{border:1px solid #cbd5e1;background:#fff;color:#16202c;border-radius:6px;padding:6px 12px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:inherit}
+.isac-presets button:hover,.isac-presets button:focus{border-color:#1d4ed8;color:#1d4ed8}
+.isac-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0 0 14px}
+.isac-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.isac-field.full{grid-column:1 / -1}
+.isac-field span,.isac-check span{font-size:13.5px;font-weight:650;color:#16202c}
+.isac input[type=number],.isac select{width:100%;padding:10px 12px;border:1px solid #e4e8ed;border-radius:8px;background:#fff;color:#16202c;font-size:15px;line-height:1.4;font-family:inherit;min-height:44px;box-sizing:border-box}
+.isac-check{display:flex;align-items:flex-start;gap:8px;font-size:14.5px;line-height:1.45;margin:0 0 14px}
+.isac-check input{margin-top:3px;flex:0 0 auto}
+.isac-out{background:#fff;border:1px solid #e4e8ed;border-radius:8px;padding:14px 16px}
+.isac-out dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0 0 12px}
+.isac-out dt{font-size:14.5px;color:#5b6875}
+.isac-out dd{margin:0;font-size:17px;font-weight:700;text-align:right;color:#16202c}
+.isac-verdict{margin:0 0 8px;font-size:15px;font-weight:650;color:#16202c;line-height:1.45}
+.isac-note{margin:0 0 6px;font-size:14px;color:#5b6875;line-height:1.5}
+.isac-note:last-child{margin-bottom:0}
+@media(max-width:640px){.isac{padding:16px 14px}.isac-grid{grid-template-columns:1fr}.isac-out dd{font-size:16px}}
+</style>
+<h2 id="isac-title">UK Cash ISA vs Savings Tax Calculator (2026/27)</h2>
+<p class="isac-lead">Enter your savings balance, Income Tax band and interest rates to see what HMRC takes from a taxed savings account and whether a Cash ISA still wins in Year 2 once introductory bonuses expire.</p>
+<div class="isac-presets" aria-label="Quick balance presets">
+<button type="button" data-bal="10000">£10,000</button>
+<button type="button" data-bal="20000">£20,000 (1 ISA year)</button>
+<button type="button" data-bal="30000">£30,000</button>
+<button type="button" data-bal="50000">£50,000</button>
+</div>
+<div class="isac-grid">
+<label class="isac-field"><span>Savings balance (£)</span>
+<input id="isac-bal" type="number" min="0" max="1000000" step="500" value="20000" autocomplete="off">
+</label>
+<label class="isac-field"><span>UK Income Tax band</span>
+<select id="isac-band" autocomplete="off">
+<option value="basic">Basic rate (20% tax, £1,000 PSA)</option>
+<option value="higher" selected>Higher rate (40% tax, £500 PSA)</option>
+<option value="additional">Additional rate (45% tax, £0 PSA)</option>
+</select>
+</label>
+<label class="isac-field full"><span>Preset verified UK Cash ISA (Dec 2026)</span>
+<select id="isac-preset" autocomplete="off">
+<option value="custom">Custom Cash ISA rates</option>
+<option value="moneybox-open">Moneybox Open Access Cash ISA (4.50% Yr 1, drops to 3.50% Yr 2)</option>
+<option value="moneybox-std">Moneybox Standard Cash ISA (4.00% Yr 1, drops to 3.70% Yr 2)</option>
+<option value="nationwide-1y" selected>Nationwide 1-Year Fixed Cash ISA (4.75% fixed)</option>
+<option value="nationwide-2y">Nationwide 2-Year Fixed Cash ISA (4.85% fixed)</option>
+<option value="nationwide-5y">Nationwide 5-Year Fixed Cash ISA (5.00% fixed)</option>
+<option value="leeds-1y">Leeds BS 1-Year Fixed Cash ISA Issue 244 (4.70% fixed)</option>
+<option value="leeds-2y">Leeds BS 2-Year Fixed Cash ISA Issue 232 (4.86% fixed)</option>
+<option value="t212">Trading 212 Cash ISA (3.85% variable tracker, BoE minus 0.15%)</option>
+</select>
+</label>
+<label class="isac-field"><span>Taxed savings rate (% AER)</span>
+<input id="isac-sav" type="number" min="0" max="15" step="0.05" value="4.75" autocomplete="off">
+</label>
+<label class="isac-field"><span>Cash ISA Year-1 rate (% AER)</span>
+<input id="isac-isa1" type="number" min="0" max="15" step="0.05" value="4.75" autocomplete="off">
+</label>
+<label class="isac-field"><span>Cash ISA Year-2 rate (% AER after bonus)</span>
+<input id="isac-isa2" type="number" min="0" max="15" step="0.05" value="4.75" autocomplete="off">
+</label>
+</div>
+<label class="isac-check"><input type="checkbox" id="isac-psa-used"><span>I have already used my Personal Savings Allowance on other accounts</span></label>
+<div class="isac-out" aria-live="polite">
+<dl>
+<dt>Taxed savings gross interest (Year 1)</dt><dd id="isac-sav-gross">£950.00</dd>
+<dt>HMRC tax due on savings interest</dt><dd id="isac-tax">£180.00</dd>
+<dt>Taxed savings net interest (after tax)</dt><dd id="isac-sav-net">£770.00 (3.85% net)</dd>
+<dt>Cash ISA tax-free interest (Year 1)</dt><dd id="isac-isa1-out">£950.00</dd>
+<dt>Cash ISA tax-free interest (Year 2)</dt><dd id="isac-isa2-out">£950.00</dd>
+</dl>
+<p class="isac-verdict" id="isac-verdict"></p>
+<p class="isac-note" id="isac-y2-note"></p>
+<p class="isac-note" id="isac-limit-note"></p>
+</div>
+<p class="isac-src">Based on 2026/27 HMRC Personal Savings Allowance rules (gov.uk) and provider Cash ISA rates checked 18-19 December 2026. Assumes savings interest does not push you into a higher Income Tax band.</p>
+<script>
+(function(){
+var PRESETS={
+  'moneybox-open':[4.50,3.50],
+  'moneybox-std':[4.00,3.70],
+  'nationwide-1y':[4.75,4.75],
+  'nationwide-2y':[4.85,4.85],
+  'nationwide-5y':[5.00,5.00],
+  'leeds-1y':[4.70,4.70],
+  'leeds-2y':[4.86,4.86],
+  't212':[3.85,3.85]
+};
+var BANDS={
+  basic:{rate:0.20,psa:1000,label:'Basic rate (20%)'},
+  higher:{rate:0.40,psa:500,label:'Higher rate (40%)'},
+  additional:{rate:0.45,psa:0,label:'Additional rate (45%)'}
+};
+var elBal=document.getElementById('isac-bal');
+var elBand=document.getElementById('isac-band');
+var elPreset=document.getElementById('isac-preset');
+var elSav=document.getElementById('isac-sav');
+var elIsa1=document.getElementById('isac-isa1');
+var elIsa2=document.getElementById('isac-isa2');
+var elPsaUsed=document.getElementById('isac-psa-used');
+function gbp(n){return '£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calc(){
+  var bal=Math.max(0,parseFloat(elBal.value)||0);
+  var savR=Math.max(0,parseFloat(elSav.value)||0);
+  var isa1R=Math.max(0,parseFloat(elIsa1.value)||0);
+  var isa2R=Math.max(0,parseFloat(elIsa2.value)||0);
+  var b=BANDS[elBand.value]||BANDS.higher;
+  var psa=elPsaUsed.checked?0:b.psa;
+  var savGross=bal*(savR/100);
+  var taxable=Math.max(0,savGross-psa);
+  var tax=taxable*b.rate;
+  var savNet=savGross-tax;
+  var effRate=bal>0?(savNet/bal)*100:0;
+  var isa1Int=bal*(isa1R/100);
+  var isa2Int=bal*(isa2R/100);
+  var diff1=isa1Int-savNet;
+  var diff2=isa2Int-savNet;
+  document.getElementById('isac-sav-gross').textContent=gbp(savGross);
+  document.getElementById('isac-tax').textContent=gbp(tax);
+  document.getElementById('isac-sav-net').textContent=gbp(savNet)+' ('+effRate.toFixed(2)+'% net)';
+  document.getElementById('isac-isa1-out').textContent=gbp(isa1Int);
+  document.getElementById('isac-isa2-out').textContent=gbp(isa2Int);
+  var v='';
+  if(Math.abs(diff1)<0.01){v='Year 1 is a tie: both accounts leave you with '+gbp(isa1Int)+' after tax.';}
+  else if(diff1>0){v='Year 1 winner: the Cash ISA leaves you '+gbp(diff1)+' better off (and keeps '+gbp(tax)+' away from HMRC).';}
+  else{v='Year 1 winner: the taxed savings account leaves you '+gbp(-diff1)+' better off after tax.';}
+  document.getElementById('isac-verdict').textContent=v;
+  var y2='';
+  if(Math.abs(isa2R-isa1R)>0.001){
+    var drop=isa1Int-isa2Int;
+    if(diff2>=0){y2='Year 2 bonus check: when the ISA drops to '+isa2R.toFixed(2)+'%, your annual interest falls by '+gbp(drop)+', though the Cash ISA still beats taxed savings by '+gbp(diff2)+'.';}
+    else{y2='Year 2 bonus trap: when the ISA drops to '+isa2R.toFixed(2)+'%, your annual interest falls by '+gbp(drop)+' and the taxed savings account overtakes it by '+gbp(-diff2)+' unless you transfer.';}
+  } else {
+    y2='Year 2 check: with no bonus drop, the '+ (diff2>=0 ? 'Cash ISA stays ahead by '+gbp(diff2)+' a year.' : 'taxed savings account stays ahead by '+gbp(-diff2)+' a year.');
+  }
+  document.getElementById('isac-y2-note').textContent=y2;
+  var lim=document.getElementById('isac-limit-note');
+  if(bal>20000){lim.textContent='Note: the 2026/27 UK ISA subscription limit is £20,000 per tax year. A '+gbp(bal)+' Cash ISA balance assumes money built up across previous tax years or moved via an official ISA transfer.';}
+  else{lim.textContent='Within the £20,000 annual UK ISA allowance for the 2026/27 tax year (6 April 2026 to 5 April 2027).';}
+}
+elPreset.addEventListener('change',function(){
+  var p=PRESETS[elPreset.value];
+  if(p){elIsa1.value=p[0].toFixed(2);elIsa2.value=p[1].toFixed(2);}
+  calc();
+});
+[elIsa1,elIsa2].forEach(function(el){
+  el.addEventListener('input',function(){elPreset.value='custom';calc();});
+});
+[elBal,elBand,elSav,elPsaUsed].forEach(function(el){
+  el.addEventListener('input',calc);
+  el.addEventListener('change',calc);
+});
+document.querySelectorAll('.isac-presets button').forEach(function(btn){
+  btn.addEventListener('click',function(){elBal.value=btn.getAttribute('data-bal');calc();});
+});
+calc();
+})();
+</script>
+</section>"""
+
+
 PRICE_RISES_2027_CALC = r'''<section class="pr27" id="pr27-calc" aria-labelledby="pr27-title">
 <style>
 .pr27{border:1px solid #e4e8ed;border-left:4px solid #1d4ed8;border-radius:10px;background:#f6f8fa;padding:18px 18px 16px;margin:8px 0 26px}
@@ -1558,7 +1727,8 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     facts = ''.join(f'<tr><th>{esc(html.unescape(f["label"]))}</th><td>{f["value"]}</td></tr>'
                     for f in p.get('key_facts', []))
     facts = f'<table class="facts"><tbody>{facts}</tbody></table>' if facts else ''
-    calc = PRICE_RISES_2027_CALC if p.get('slug') == 'uk-broadband-mobile-price-rises-2027' else ''
+    calc = (PRICE_RISES_2027_CALC if p.get('slug') == 'uk-broadband-mobile-price-rises-2027'
+            else CASH_ISA_TAX_CALC if p.get('slug') == 'uk-cash-isa-vs-savings-tax-calculator' else '')
     secs = ''.join(f'<h2>{esc(s["heading"])}</h2>{s["html"]}' for s in p.get('sections', []))
     pros = ''.join(f'<li>{esc(x)}</li>' for x in p.get('pros', []))
     cons = ''.join(f'<li>{esc(x)}</li>' for x in p.get('cons', []))
