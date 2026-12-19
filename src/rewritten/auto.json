@@ -41625,6 +41625,107 @@
   ]
  },
  {
+  "slug": "uk-cash-isa-vs-savings-tax-calculator",
+  "new_page": true,
+  "short_title": "Cash ISA vs Savings Tax",
+  "title": "UK Cash ISA vs Savings Tax Calculator 2026/27: How Much Does HMRC Take?",
+  "meta_title": "UK Cash ISA vs Savings Tax Calculator 2026/27 | HMRC",
+  "meta_description": "Compare a tax-free UK Cash ISA against a taxed savings account using 2026/27 HMRC Personal Savings Allowance rules, plus Year 1 vs Year 2 bonus drops.",
+  "checked": "19 December 2026",
+  "date": "2026-12-19",
+  "logo": "",
+  "offer_url": "",
+  "btn": "",
+  "cats": [
+   [
+    "compare-uk-isa-accounts",
+    "ISA Accounts"
+   ],
+   [
+    "compare-uk-savings-accounts",
+    "Savings Accounts"
+   ]
+  ],
+  "headline": {
+   "label": "Higher-rate HMRC tax on £20,000 at 4.75%",
+   "value": "£180 a year saved in a Cash ISA"
+  },
+  "intro": "<p>A higher-rate UK taxpayer with <strong>£20,000</strong> earning <strong>4.75% AER</strong> in an ordinary savings account earns £950 in interest a year, crosses their £500 Personal Savings Allowance by £450, and hands <strong>£180</strong> to HMRC at 40%. That turns a 4.75% headline rate into <strong>3.85% net</strong>. Put the same £20,000 into a 4.75% Cash ISA and you keep all £950. For an additional-rate taxpayer (45% tax, £0 allowance), the same balance loses <strong>£427.50</strong> to HMRC.</p><p>Use the calculator below to test your own balance, tax band and rates, including what happens in Year 2 when a 12-month Cash ISA bonus drops off. All tax rules come from GOV.UK for the 2026/27 tax year, and all Cash ISA rates were verified from providers' UK pages on 18 to 19 December 2026.</p>",
+  "key_facts": [
+   {
+    "label": "2026/27 UK ISA allowance",
+    "value": "<strong>£20,000</strong> per tax year (6 April 2026 to 5 April 2027), age 18+"
+   },
+   {
+    "label": "Basic-rate Personal Savings Allowance",
+    "value": "<strong>£1,000</strong> tax-free interest, then <strong>20%</strong> tax above it"
+   },
+   {
+    "label": "Higher-rate Personal Savings Allowance",
+    "value": "<strong>£500</strong> tax-free interest, then <strong>40%</strong> tax above it"
+   },
+   {
+    "label": "Additional-rate Personal Savings Allowance",
+    "value": "<strong>£0</strong> allowance; all taxable savings interest taxed at <strong>45%</strong>"
+   },
+   {
+    "label": "Bank of England base rate",
+    "value": "<strong>4.00%</strong> (verified 18 December 2026)"
+   },
+   {
+    "label": "FSCS deposit protection",
+    "value": "Up to <strong>£120,000</strong> per person, per authorised banking group"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "How the 2026/27 Personal Savings Allowance works",
+    "html": "<p>Under HMRC rules for the 2026/27 tax year, most UK savers can earn a slice of interest outside an ISA without paying tax. That slice is your Personal Savings Allowance (PSA), and its size depends on your highest Income Tax band:</p><table><thead><tr><th>UK Income Tax band</th><th>Tax rate on excess interest</th><th>Personal Savings Allowance</th><th>Balance that hits the limit at 4.75% AER</th></tr></thead><tbody><tr><td>Basic rate</td><td>20%</td><td>£1,000</td><td>£21,053</td></tr><tr><td>Higher rate</td><td>40%</td><td>£500</td><td>£10,527</td></tr><tr><td>Additional rate</td><td>45%</td><td>£0</td><td>£1 (taxed from the first pound)</td></tr></tbody></table><p>Two HMRC rules catch savers out every year. First, HMRC adds all your savings interest across every non-ISA bank and building society account together after 5 April, and adds that total to your other income to decide your tax band. If your salary sits just below the higher-rate threshold, your savings interest can tip you into the 40% band and halve your allowance from £1,000 to £500. Second, joint accounts split the interest 50/50 between both holders for tax purposes.</p><p>If your other taxable income (wages or pension, excluding savings and dividends) is below £17,570, you may also qualify for the starting rate for savings of up to £5,000. Every £1 of other income above your £12,570 Personal Allowance cuts that £5,000 starting rate by £1.</p>"
+   },
+   {
+    "heading": "What rate a taxed savings account needs to beat a Cash ISA",
+    "html": "<p>Once you have used up your Personal Savings Allowance, a taxed savings account needs a much higher headline AER just to match a tax-free Cash ISA. The table below shows the exact gross savings rate required to match three common Cash ISA rates in December 2026:</p><table><thead><tr><th>Cash ISA rate (tax-free)</th><th>Basic-rate saver (20%) needs</th><th>Higher-rate saver (40%) needs</th><th>Additional-rate saver (45%) needs</th></tr></thead><tbody><tr><td>3.85% AER</td><td>4.81% AER</td><td>6.42% AER</td><td>7.00% AER</td></tr><tr><td>4.50% AER</td><td>5.63% AER</td><td>7.50% AER</td><td>8.18% AER</td></tr><tr><td>4.75% AER</td><td>5.94% AER</td><td>7.92% AER</td><td>8.64% AER</td></tr><tr><td>5.00% AER</td><td>6.25% AER</td><td>8.33% AER</td><td>9.09% AER</td></tr></tbody></table><p>The break-even numbers explain why higher-rate and additional-rate savers almost always come out ahead inside a Cash ISA once their balance passes £10,500. No mainstream UK easy-access savings account pays 7.50% to 8.64% AER, so a 4.50% to 5.00% Cash ISA comfortably outperforms taxable accounts even when the taxable headline rate looks slightly higher.</p>"
+   },
+   {
+    "heading": "Verified UK Cash ISA rates and the Year-2 bonus trap (December 2026)",
+    "html": "<p>Not all Cash ISAs keep their headline rate after 12 months. Several top easy-access Cash ISAs include a temporary 12-month bonus that drops away in Year 2, cutting your annual return unless you transfer to a better ISA. Here is how four verified UK Cash ISAs compare as of 18 December 2026:</p><table><thead><tr><th>Provider and account</th><th>Year-1 rate</th><th>Year-2 underlying rate</th><th>Key rule to watch</th></tr></thead><tbody><tr><td><a href=\"/nationwide-cash-isa/\">Nationwide 5-Year Fixed Cash ISA</a></td><td>5.00% AER fixed</td><td>5.00% AER fixed</td><td>Fixed for 5 years; 1-year fixed is 4.75% and 2-year fixed is 4.85%</td></tr><tr><td><a href=\"/leeds-building-society-cash-isa/\">Leeds Building Society 2-Year Fixed Cash ISA (Issue 232)</a></td><td>4.86% AER fixed</td><td>4.86% AER fixed</td><td>£100 minimum; 1-year fixed Issue 244 pays 4.70% AER</td></tr><tr><td><a href=\"/moneybox-cash-isa/\">Moneybox Open Access Cash ISA</a></td><td>4.50% AER variable</td><td>3.50% AER variable</td><td>Includes a 1.00% 12-month bonus; unlimited withdrawals, £1 minimum</td></tr><tr><td><a href=\"/moneybox-cash-isa/\">Moneybox Standard Cash ISA</a></td><td>4.00% AER variable</td><td>3.70% AER variable</td><td>0.30% 12-month bonus; rate drops to 0.75% on a 4th withdrawal in 12 months</td></tr><tr><td><a href=\"/trading-212-cash-isa/\">Trading 212 Cash ISA</a></td><td>3.85% AER variable</td><td>3.85% AER variable</td><td>Tracks Bank of England base rate minus 0.15 points; no withdrawal limit</td></tr></tbody></table><p>Look at the Year-2 gap on a £20,000 balance in the <a href=\"/moneybox-cash-isa/\">Moneybox Open Access Cash ISA</a>: Year 1 pays £900.00 tax-free at 4.50%, while Year 2 drops to £700.00 at 3.50% if the underlying rate stays unchanged. That £200 annual drop is why it pays to set a calendar reminder for month 11 and use an official ISA transfer rather than withdrawing cash into your current account, which would lose its tax-free wrapper permanently.</p>"
+   },
+   {
+    "heading": "When a taxed savings account still wins",
+    "html": "<p>A Cash ISA is not automatically better for everyone. A standard taxed savings account still comes out ahead in three common situations:</p><ul><li><strong>You are a basic-rate taxpayer earning under £1,000 in total interest:</strong> with £15,000 at 4.75% AER, you earn £712.50 a year and owe HMRC £0. You can simply pick the highest AER you can find, whether that is a fixed bond from <a href=\"/aldermore-savings-account/\">Aldermore</a> or <a href=\"/cynergy-bank-savings-account/\">Cynergy Bank</a>, or an easy-access account from <a href=\"/santander-savings-account/\">Santander</a> or <a href=\"/nationwide-savings-account/\">Nationwide</a>.</li><li><strong>You are a higher-rate taxpayer with under £10,000 in total savings:</strong> at 4.75% AER, £10,000 pays £475 a year, which fits inside your £500 allowance with £0 tax due.</li><li><strong>Your savings are held for a short-term goal and you have already used your £20,000 ISA allowance:</strong> once you hit the £20,000 subscription cap for 2026/27, any extra cash has to sit outside an ISA until 6 April 2027.</li></ul><p>If you are close to your allowance limit or expect a pay rise that could push you into the 40% band, sheltering cash inside a Cash ISA before 5 April protects both this year's interest and every future year's compounding interest on that money.</p>"
+   },
+   {
+    "heading": "How HMRC actually collects tax on savings interest",
+    "html": "<p>Banks and building societies pay savings interest gross, without deducting tax automatically. After 5 April each year, they report your total interest to HMRC. If you earn £10,000 or less in savings interest and are employed or receive a pension, HMRC usually adjusts your PAYE tax code to collect what you owe from the previous year and includes an estimate for the current year. Those tax calculation letters normally arrive between June and November.</p><p>If your savings interest exceeds £10,000 in a single tax year, HMRC requires you to report it through a Self Assessment tax return. If you think HMRC's tax code estimate is too high because you moved money into a Cash ISA or spent your savings, you can check and update the figure in your Personal Tax Account on GOV.UK.</p>"
+   }
+  ],
+  "pros": [],
+  "cons": [],
+  "verdict": "",
+  "faqs": [
+   {
+    "q": "Does Cash ISA interest count towards my Personal Savings Allowance?",
+    "a": "No. Interest earned inside a Cash ISA is completely tax-free and does not use up any of your £1,000 (basic rate) or £500 (higher rate) Personal Savings Allowance. You can hold £20,000 in a Cash ISA and still earn up to your full allowance in ordinary savings accounts."
+   },
+   {
+    "q": "How much can I put into a Cash ISA in the 2026/27 tax year?",
+    "a": "The UK ISA allowance for the 2026/27 tax year (6 April 2026 to 5 April 2027) is £20,000 across all adult ISA types combined, including Cash ISAs, Stocks and Shares ISAs, Innovative Finance ISAs and Lifetime ISAs (which have their own £4,000 sub-limit). You must be 18 or over and a UK resident to open a Cash ISA."
+   },
+   {
+    "q": "What happens if I withdraw money from a Cash ISA to move it to a better rate?",
+    "a": "Never withdraw the money to your bank account yourself if you want to keep its tax-free status. Instead, open the new Cash ISA and ask the new provider to carry out an official ISA transfer. That keeps the balance tax-free without using up your current year's £20,000 allowance."
+   },
+   {
+    "q": "Does savings interest affect which UK Income Tax band I am in?",
+    "a": "Yes. HMRC adds your total non-ISA savings interest to your other taxable income to work out your tax band. If your wages are near the £50,270 higher-rate threshold, enough taxable savings interest can push part of your income into the 40% band and reduce your Personal Savings Allowance from £1,000 to £500."
+   },
+   {
+    "q": "Are UK Cash ISAs protected by the FSCS?",
+    "a": "Yes. Cash ISAs held with UK-authorised banks and building societies are covered by the Financial Services Compensation Scheme (FSCS) up to £120,000 per person, per authorised banking group."
+   }
+  ]
+ },
+ {
   "slug": "utility-warehouse-dual-fuel",
   "title": "Utility Warehouse Dual Fuel",
   "meta_title": "Utility Warehouse Dual Fuel: a £12.38 Discount, Per Fuel",
@@ -42229,107 +42330,6 @@
    {
     "q": "How do I complain, and how long does it take?",
     "a": "<p>Complaints go to the Potters Bar office on 01707 708262, by email or in writing. You should get an acknowledgement within five business days and a response within eight weeks; the firm aims to settle straightforward cases within three business days. If you are still unhappy, you have six months from the final response to refer it to the Financial Ombudsman Service on 0800 023 4567.</p>"
-   }
-  ]
- },
- {
-  "slug": "uk-cash-isa-vs-savings-tax-calculator",
-  "new_page": true,
-  "short_title": "Cash ISA vs Savings Tax",
-  "title": "UK Cash ISA vs Savings Tax Calculator 2026/27: How Much Does HMRC Take?",
-  "meta_title": "UK Cash ISA vs Savings Tax Calculator 2026/27 | HMRC",
-  "meta_description": "Compare a tax-free UK Cash ISA against a taxed savings account using 2026/27 HMRC Personal Savings Allowance rules, plus Year 1 vs Year 2 bonus drops.",
-  "checked": "19 December 2026",
-  "date": "2026-12-19",
-  "logo": "",
-  "offer_url": "",
-  "btn": "",
-  "cats": [
-   [
-    "compare-uk-isa-accounts",
-    "ISA Accounts"
-   ],
-   [
-    "compare-uk-savings-accounts",
-    "Savings Accounts"
-   ]
-  ],
-  "headline": {
-   "label": "Higher-rate HMRC tax on £20,000 at 4.75%",
-   "value": "£180 a year saved in a Cash ISA"
-  },
-  "intro": "<p>A higher-rate UK taxpayer with <strong>£20,000</strong> earning <strong>4.75% AER</strong> in an ordinary savings account earns £950 in interest a year, crosses their £500 Personal Savings Allowance by £450, and hands <strong>£180</strong> to HMRC at 40%. That turns a 4.75% headline rate into <strong>3.85% net</strong>. Put the same £20,000 into a 4.75% Cash ISA and you keep all £950. For an additional-rate taxpayer (45% tax, £0 allowance), the same balance loses <strong>£427.50</strong> to HMRC.</p><p>Use the calculator below to test your own balance, tax band and rates, including what happens in Year 2 when a 12-month Cash ISA bonus drops off. All tax rules come from GOV.UK for the 2026/27 tax year, and all Cash ISA rates were verified from providers' UK pages on 18 to 19 December 2026.</p>",
-  "key_facts": [
-   {
-    "label": "2026/27 UK ISA allowance",
-    "value": "<strong>£20,000</strong> per tax year (6 April 2026 to 5 April 2027), age 18+"
-   },
-   {
-    "label": "Basic-rate Personal Savings Allowance",
-    "value": "<strong>£1,000</strong> tax-free interest, then <strong>20%</strong> tax above it"
-   },
-   {
-    "label": "Higher-rate Personal Savings Allowance",
-    "value": "<strong>£500</strong> tax-free interest, then <strong>40%</strong> tax above it"
-   },
-   {
-    "label": "Additional-rate Personal Savings Allowance",
-    "value": "<strong>£0</strong> allowance; all taxable savings interest taxed at <strong>45%</strong>"
-   },
-   {
-    "label": "Bank of England base rate",
-    "value": "<strong>4.00%</strong> (verified 18 December 2026)"
-   },
-   {
-    "label": "FSCS deposit protection",
-    "value": "Up to <strong>£120,000</strong> per person, per authorised banking group"
-   }
-  ],
-  "sections": [
-   {
-    "heading": "How the 2026/27 Personal Savings Allowance works",
-    "html": "<p>Under HMRC rules for the 2026/27 tax year, most UK savers can earn a slice of interest outside an ISA without paying tax. That slice is your Personal Savings Allowance (PSA), and its size depends on your highest Income Tax band:</p><table><thead><tr><th>UK Income Tax band</th><th>Tax rate on excess interest</th><th>Personal Savings Allowance</th><th>Balance that hits the limit at 4.75% AER</th></tr></thead><tbody><tr><td>Basic rate</td><td>20%</td><td>£1,000</td><td>£21,053</td></tr><tr><td>Higher rate</td><td>40%</td><td>£500</td><td>£10,527</td></tr><tr><td>Additional rate</td><td>45%</td><td>£0</td><td>£1 (taxed from the first pound)</td></tr></tbody></table><p>Two HMRC rules catch savers out every year. First, HMRC adds all your savings interest across every non-ISA bank and building society account together after 5 April, and adds that total to your other income to decide your tax band. If your salary sits just below the higher-rate threshold, your savings interest can tip you into the 40% band and halve your allowance from £1,000 to £500. Second, joint accounts split the interest 50/50 between both holders for tax purposes.</p><p>If your other taxable income (wages or pension, excluding savings and dividends) is below £17,570, you may also qualify for the starting rate for savings of up to £5,000. Every £1 of other income above your £12,570 Personal Allowance cuts that £5,000 starting rate by £1.</p>"
-   },
-   {
-    "heading": "What rate a taxed savings account needs to beat a Cash ISA",
-    "html": "<p>Once you have used up your Personal Savings Allowance, a taxed savings account needs a much higher headline AER just to match a tax-free Cash ISA. The table below shows the exact gross savings rate required to match three common Cash ISA rates in December 2026:</p><table><thead><tr><th>Cash ISA rate (tax-free)</th><th>Basic-rate saver (20%) needs</th><th>Higher-rate saver (40%) needs</th><th>Additional-rate saver (45%) needs</th></tr></thead><tbody><tr><td>3.85% AER</td><td>4.81% AER</td><td>6.42% AER</td><td>7.00% AER</td></tr><tr><td>4.50% AER</td><td>5.63% AER</td><td>7.50% AER</td><td>8.18% AER</td></tr><tr><td>4.75% AER</td><td>5.94% AER</td><td>7.92% AER</td><td>8.64% AER</td></tr><tr><td>5.00% AER</td><td>6.25% AER</td><td>8.33% AER</td><td>9.09% AER</td></tr></tbody></table><p>The break-even numbers explain why higher-rate and additional-rate savers almost always come out ahead inside a Cash ISA once their balance passes £10,500. No mainstream UK easy-access savings account pays 7.50% to 8.64% AER, so a 4.50% to 5.00% Cash ISA comfortably outperforms taxable accounts even when the taxable headline rate looks slightly higher.</p>"
-   },
-   {
-    "heading": "Verified UK Cash ISA rates and the Year-2 bonus trap (December 2026)",
-    "html": "<p>Not all Cash ISAs keep their headline rate after 12 months. Several top easy-access Cash ISAs include a temporary 12-month bonus that drops away in Year 2, cutting your annual return unless you transfer to a better ISA. Here is how four verified UK Cash ISAs compare as of 18 December 2026:</p><table><thead><tr><th>Provider and account</th><th>Year-1 rate</th><th>Year-2 underlying rate</th><th>Key rule to watch</th></tr></thead><tbody><tr><td><a href=\"/nationwide-cash-isa/\">Nationwide 5-Year Fixed Cash ISA</a></td><td>5.00% AER fixed</td><td>5.00% AER fixed</td><td>Fixed for 5 years; 1-year fixed is 4.75% and 2-year fixed is 4.85%</td></tr><tr><td><a href=\"/leeds-building-society-cash-isa/\">Leeds Building Society 2-Year Fixed Cash ISA (Issue 232)</a></td><td>4.86% AER fixed</td><td>4.86% AER fixed</td><td>£100 minimum; 1-year fixed Issue 244 pays 4.70% AER</td></tr><tr><td><a href=\"/moneybox-cash-isa/\">Moneybox Open Access Cash ISA</a></td><td>4.50% AER variable</td><td>3.50% AER variable</td><td>Includes a 1.00% 12-month bonus; unlimited withdrawals, £1 minimum</td></tr><tr><td><a href=\"/moneybox-cash-isa/\">Moneybox Standard Cash ISA</a></td><td>4.00% AER variable</td><td>3.70% AER variable</td><td>0.30% 12-month bonus; rate drops to 0.75% on a 4th withdrawal in 12 months</td></tr><tr><td><a href=\"/trading-212-cash-isa/\">Trading 212 Cash ISA</a></td><td>3.85% AER variable</td><td>3.85% AER variable</td><td>Tracks Bank of England base rate minus 0.15 points; no withdrawal limit</td></tr></tbody></table><p>Look at the Year-2 gap on a £20,000 balance in the <a href=\"/moneybox-cash-isa/\">Moneybox Open Access Cash ISA</a>: Year 1 pays £900.00 tax-free at 4.50%, while Year 2 drops to £700.00 at 3.50% if the underlying rate stays unchanged. That £200 annual drop is why it pays to set a calendar reminder for month 11 and use an official ISA transfer rather than withdrawing cash into your current account, which would lose its tax-free wrapper permanently.</p>"
-   },
-   {
-    "heading": "When a taxed savings account still wins",
-    "html": "<p>A Cash ISA is not automatically better for everyone. A standard taxed savings account still comes out ahead in three common situations:</p><ul><li><strong>You are a basic-rate taxpayer earning under £1,000 in total interest:</strong> with £15,000 at 4.75% AER, you earn £712.50 a year and owe HMRC £0. You can simply pick the highest AER you can find, whether that is a fixed bond from <a href=\"/aldermore-savings-account/\">Aldermore</a> or <a href=\"/cynergy-bank-savings-account/\">Cynergy Bank</a>, or an easy-access account from <a href=\"/santander-savings-account/\">Santander</a> or <a href=\"/nationwide-savings-account/\">Nationwide</a>.</li><li><strong>You are a higher-rate taxpayer with under £10,000 in total savings:</strong> at 4.75% AER, £10,000 pays £475 a year, which fits inside your £500 allowance with £0 tax due.</li><li><strong>Your savings are held for a short-term goal and you have already used your £20,000 ISA allowance:</strong> once you hit the £20,000 subscription cap for 2026/27, any extra cash has to sit outside an ISA until 6 April 2027.</li></ul><p>If you are close to your allowance limit or expect a pay rise that could push you into the 40% band, sheltering cash inside a Cash ISA before 5 April protects both this year's interest and every future year's compounding interest on that money.</p>"
-   },
-   {
-    "heading": "How HMRC actually collects tax on savings interest",
-    "html": "<p>Banks and building societies pay savings interest gross, without deducting tax automatically. After 5 April each year, they report your total interest to HMRC. If you earn £10,000 or less in savings interest and are employed or receive a pension, HMRC usually adjusts your PAYE tax code to collect what you owe from the previous year and includes an estimate for the current year. Those tax calculation letters normally arrive between June and November.</p><p>If your savings interest exceeds £10,000 in a single tax year, HMRC requires you to report it through a Self Assessment tax return. If you think HMRC's tax code estimate is too high because you moved money into a Cash ISA or spent your savings, you can check and update the figure in your Personal Tax Account on GOV.UK.</p>"
-   }
-  ],
-  "pros": [],
-  "cons": [],
-  "verdict": "",
-  "faqs": [
-   {
-    "q": "Does Cash ISA interest count towards my Personal Savings Allowance?",
-    "a": "No. Interest earned inside a Cash ISA is completely tax-free and does not use up any of your £1,000 (basic rate) or £500 (higher rate) Personal Savings Allowance. You can hold £20,000 in a Cash ISA and still earn up to your full allowance in ordinary savings accounts."
-   },
-   {
-    "q": "How much can I put into a Cash ISA in the 2026/27 tax year?",
-    "a": "The UK ISA allowance for the 2026/27 tax year (6 April 2026 to 5 April 2027) is £20,000 across all adult ISA types combined, including Cash ISAs, Stocks and Shares ISAs, Innovative Finance ISAs and Lifetime ISAs (which have their own £4,000 sub-limit). You must be 18 or over and a UK resident to open a Cash ISA."
-   },
-   {
-    "q": "What happens if I withdraw money from a Cash ISA to move it to a better rate?",
-    "a": "Never withdraw the money to your bank account yourself if you want to keep its tax-free status. Instead, open the new Cash ISA and ask the new provider to carry out an official ISA transfer. That keeps the balance tax-free without using up your current year's £20,000 allowance."
-   },
-   {
-    "q": "Does savings interest affect which UK Income Tax band I am in?",
-    "a": "Yes. HMRC adds your total non-ISA savings interest to your other taxable income to work out your tax band. If your wages are near the £50,270 higher-rate threshold, enough taxable savings interest can push part of your income into the 40% band and reduce your Personal Savings Allowance from £1,000 to £500."
-   },
-   {
-    "q": "Are UK Cash ISAs protected by the FSCS?",
-    "a": "Yes. Cash ISAs held with UK-authorised banks and building societies are covered by the Financial Services Compensation Scheme (FSCS) up to £120,000 per person, per authorised banking group."
    }
   ]
  }

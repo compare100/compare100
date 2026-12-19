@@ -5,7 +5,7 @@
 ## Sections
 
 - [Insurance](https://compare100.com/compare-uk-insurance-deals/): 62 providers across 12 categories
-- [Money](https://compare100.com/compare-uk-money-deals/): 33 providers across 8 categories
+- [Money](https://compare100.com/compare-uk-money-deals/): 35 providers across 8 categories
 - [Travel](https://compare100.com/compare-uk-travel-deals/): 60 providers across 11 categories
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 37 providers across 6 categories
 - [Utilities](https://compare100.com/compare-uk-utility-deals/): 35 providers across 6 categories
@@ -29,11 +29,11 @@
 - [Car Finance](https://compare100.com/category/money/car-finance/): 1 providers compared. Carmoola Car Finance Review
 - [Credit Cards](https://compare100.com/category/money/uk-credit-cards/): 5 providers compared. American Express Credit Cards, Barclaycard Credit Cards, HSBC Credit Cards, NatWest Credit Cards, Santander Credit Cards
 - [Current Accounts](https://compare100.com/category/money/uk-current-accounts/): 4 providers compared. First Direct 1st Account, Monzo Current Account, Nationwide FlexDirect Account, Santander Edge Account
-- [ISA's](https://compare100.com/category/money/compare-uk-isa-accounts/): 4 providers compared. Leeds Building Society Cash ISA, Moneybox Cash ISA, Nationwide Cash ISA, Trading 212 Cash ISA
+- [ISA's](https://compare100.com/category/money/compare-uk-isa-accounts/): 5 providers compared. Cash ISA vs Savings Tax, Leeds Building Society Cash ISA, Moneybox Cash ISA, Nationwide Cash ISA, Trading 212 Cash ISA
 - [Loans](https://compare100.com/category/money/compare-uk-loans/): 4 providers compared. Barclays Personal Loan, NatWest Personal Loan, Santander Personal Loan, Tesco Bank Personal Loan
 - [Mortgage Deals](https://compare100.com/category/money/compare-uk-mortgage-deals/): 5 providers compared. Barclays Mortgage Deals, Coventry Building Society Mortgage Deals, Nationwide Mortgage Deals, Quick Mortgages Review: Compare UK Mortgage Deals and Get Advice, Santander Mortgage Deals
 - [Pensions](https://compare100.com/category/money/compare-uk-pensions/): 5 providers compared. Aviva Pension, Legal & General Pension, PensionBee Pension, Scottish Widows Pension, Standard Life Pension
-- [Savings Accounts](https://compare100.com/category/money/compare-uk-savings-accounts/): 5 providers compared. Aldermore Savings Account, Close Brothers Savings Account, Cynergy Bank Savings Account, Nationwide Savings Account, Santander Savings Account
+- [Savings Accounts](https://compare100.com/category/money/compare-uk-savings-accounts/): 6 providers compared. Aldermore Savings Account, Cash ISA vs Savings Tax, Close Brothers Savings Account, Cynergy Bank Savings Account, Nationwide Savings Account, Santander Savings Account
 - [Airport Lounge](https://compare100.com/category/travel/best-uk-airport-lounge-deals/): 5 providers compared. Airport Lounges Airport Lounge, DragonPass Airport Lounge, LoungeKey Airport Lounge, Loungepass.com Airport Lounge, Priority Pass Airport Lounge
 - [Airport Parking](https://compare100.com/category/travel/best-uk-airport-parking-deals/): 7 providers compared. A2Z Airport Parking – Compare & Book, APH Airport Parking, Airport Parking Shop Airport Parking, Holiday Extras Airport Parking, Looking4Parking Airport Parking, Park and Go Airport Parking, Purple Parking Airport Parking – Compare Park & Ride vs Meet and Greet
 - [Campsites and Resorts](https://compare100.com/category/travel/campsites-and-resorts/): 5 providers compared. Campsites.co.uk Campsites and Resorts, Eurocamp Campsites and Resorts, Gusto Camp Campsites and Resorts, Hipcamp Campsites and Resorts, Pitchup Campsites and Resorts
