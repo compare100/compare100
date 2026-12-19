@@ -1,0 +1,17 @@
+name: Daily UK Money Rate Watcher (Zero Credits)
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+jobs:
+  check-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run UK Money rate watcher
+        run: python3 scripts/rate-watcher/check_money_rates.py
