@@ -1,0 +1,142 @@
+{
+  "lane": "money",
+  "updated": "2026-12-19",
+  "sources": [
+    {
+      "id": "boe-bank-rate",
+      "slugs": [
+        "trading-212-cash-isa",
+        "moneybox-cash-isa",
+        "nationwide-cash-isa",
+        "leeds-building-society-cash-isa"
+      ],
+      "provider": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+      "expected_patterns": [
+        "4%"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "moneybox-standard-cash-isa",
+      "slugs": [
+        "moneybox-cash-isa"
+      ],
+      "provider": "Moneybox Standard Cash ISA",
+      "url": "https://www.moneyboxapp.com/cash-isa",
+      "expected_patterns": [
+        "4.00%"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found",
+        "no longer available"
+      ]
+    },
+    {
+      "id": "moneybox-open-access-cash-isa",
+      "slugs": [
+        "moneybox-cash-isa"
+      ],
+      "provider": "Moneybox Open Access Cash ISA",
+      "url": "https://www.moneyboxapp.com/open-access-cash-isa",
+      "expected_patterns": [
+        "4.50%"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found",
+        "no longer available"
+      ]
+    },
+    {
+      "id": "nationwide-fixed-cash-isa",
+      "slugs": [
+        "nationwide-cash-isa"
+      ],
+      "provider": "Nationwide Fixed Rate Cash ISA",
+      "url": "https://www.nationwide.co.uk/savings/fixed-rate-cash-isa",
+      "expected_patterns": [
+        "4.75%",
+        "4.85%",
+        "4.90%",
+        "5.00%"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found"
+      ]
+    },
+    {
+      "id": "nationwide-triple-access-isa",
+      "slugs": [
+        "nationwide-cash-isa"
+      ],
+      "provider": "Nationwide 1 Year Triple Access ISA",
+      "url": "https://www.nationwide.co.uk/savings/triple-access-isa",
+      "expected_patterns": [
+        "3.55%",
+        "1.15%"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found"
+      ]
+    },
+    {
+      "id": "leeds-1yr-fixed-cash-isa",
+      "slugs": [
+        "leeds-building-society-cash-isa"
+      ],
+      "provider": "Leeds Building Society 1 Year Fixed Cash ISA",
+      "url": "https://www.leedsbuildingsociety.co.uk/savings/cash-isas/1-year-fixed-rate-cash-isa/",
+      "expected_patterns": [
+        "4.70%",
+        "Issue 244"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found"
+      ]
+    },
+    {
+      "id": "leeds-2yr-fixed-cash-isa",
+      "slugs": [
+        "leeds-building-society-cash-isa"
+      ],
+      "provider": "Leeds Building Society 2 Year Fixed Cash ISA",
+      "url": "https://www.leedsbuildingsociety.co.uk/savings/cash-isas/2-year-fixed-rate-cash-isa/",
+      "expected_patterns": [
+        "4.86%",
+        "Issue 232"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found"
+      ]
+    },
+    {
+      "id": "trading-212-cash-isa-tracker",
+      "slugs": [
+        "trading-212-cash-isa"
+      ],
+      "provider": "Trading 212 Cash ISA Tracker",
+      "url": "https://helpcentre.trading212.com/hc/en-us/articles/28354646612253-Cash-ISA-Interest-Rate-Tracker",
+      "expected_patterns": [
+        "0.15% below"
+      ],
+      "forbidden_patterns": [
+        "Product Not Found"
+      ]
+    },
+    {
+      "id": "fscs-deposit-limit",
+      "slugs": [
+        "moneybox-cash-isa",
+        "nationwide-cash-isa",
+        "leeds-building-society-cash-isa",
+        "trading-212-cash-isa"
+      ],
+      "provider": "FSCS Deposit Limit",
+      "url": "https://www.fscs.org.uk/what-we-cover/banks-building-societies-credit-unions/deposit-limit/",
+      "expected_patterns": [
+        "120,000"
+      ],
+      "forbidden_patterns": []
+    }
+  ]
+}
