@@ -13,8 +13,15 @@
 // page views cost nothing. Only redirects and genuine misses reach here.
 import REDIRECTS from "./redirects.js";
 
+function clickNoContent() {
+  return new Response(null, {
+    status: 204,
+    headers: { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store" },
+  });
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
     // One canonical hostname. Every canonical tag on the site says
@@ -25,6 +32,49 @@ export default {
       const to = new URL(url.toString());
       to.hostname = url.hostname.slice(4);
       return Response.redirect(to.toString(), 301);
+    }
+
+    // First-party outbound affiliate click log. Always 204, even when the
+    // payload is ignored: a failed beacon must never affect the reader, and
+    // this endpoint stores no PII, IP, cookies or User-Agent.
+    if (url.pathname === "/_c") {
+      try {
+        const ua = request.headers.get("user-agent") || "";
+        const secPurpose = (request.headers.get("sec-purpose") || "").toLowerCase();
+        const purpose = (request.headers.get("purpose") || "").toLowerCase();
+        const prefetch = secPurpose.includes("prefetch") || secPurpose.includes("prerender")
+          || purpose.includes("prefetch") || purpose.includes("prerender");
+        if (
+          request.method === "POST" &&
+          request.headers.get("origin") === "https://compare100.com" &&
+          !prefetch &&
+          request.cf?.botManagement?.verifiedBot !== true &&
+          ua &&
+          !/bot|crawl|spider|headless|lighthouse|pingdom|uptime|slurp|mediapartners/i.test(ua)
+        ) {
+          const buf = await request.arrayBuffer();
+          if (buf.byteLength <= 512) {
+            const data = JSON.parse(new TextDecoder().decode(buf));
+            if (
+              data && typeof data === "object" && !Array.isArray(data) &&
+              typeof data.src === "string" && data.src.startsWith("/") &&
+              typeof data.dst === "string" && /^[a-z0-9.-]{1,120}$/i.test(data.dst)
+            ) {
+              await env.DB.prepare(
+                "INSERT INTO outbound_clicks (ts_utc, src_path, dst_domain, partner_tag, link_pos, country) VALUES (?, ?, ?, ?, ?, ?)"
+              ).bind(
+                new Date().toISOString(),
+                data.src.slice(0, 200),
+                data.dst.toLowerCase().slice(0, 120),
+                typeof data.partner === "string" ? data.partner.slice(0, 80) : "",
+                typeof data.pos === "string" ? data.pos.slice(0, 40) : "",
+                typeof request.cf?.country === "string" ? request.cf.country.slice(0, 8) : ""
+              ).run();
+            }
+          }
+        }
+      } catch (_) {}
+      return clickNoContent();
     }
 
     // Pending rewrites, for the GitHub Action to collect.
