@@ -2109,7 +2109,11 @@ for p in posts:
         # Deferring the image you are being measured on is the classic own goal:
         # the browser will not even start fetching it until layout has settled.
         img = f'<img src="{p["logo"]}" alt="{esc(p["title"])} logo" width="180" height="180" fetchpriority="high" decoding="async">' if p['logo'] else ''
-        btn = f'<a class="btn" href="{p["offer_url"]}" rel="sponsored nofollow noopener" target="_blank" data-partner="{esc(p["slug"])}">{esc(p["btn"])}</a>' if p['offer_url'] else ''
+        # Review-page CTA labels can be set on the rewritten page without changing
+        # the WordPress button text used on category hubs.
+        _rw_btn = ((REWRITTEN.get(p['slug']) or {}).get('btn') or '').strip()
+        _btn_label = _rw_btn or p['btn']
+        btn = f'<a class="btn" href="{p["offer_url"]}" rel="sponsored nofollow noopener" target="_blank" data-partner="{esc(p["slug"])}">{esc(_btn_label)}</a>' if p['offer_url'] else ''
         offer = f'<div class="offer">{img}{btn}</div>'
 
     sibs = [x for x in bycat.get(pc, []) if x['slug'] != p['slug']][:8]
@@ -2173,8 +2177,9 @@ for p in posts:
     rw = REWRITTEN.get(p['slug'])
     extra_faqs = []
     if rw:
+        _cta_btn = (rw.get('btn') or '').strip() or p['btn']
         art, extra_faqs = render_rewritten(rw, pc, parent, cr, sibs,
-                                           cta=(p['offer_url'], p['btn'], p['title']))
+                                           cta=(p['offer_url'], _cta_btn, p['title']))
         p['seo_title'] = rw.get('meta_title') or p['seo_title']
         p['seo_desc']  = rw.get('meta_description') or p['seo_desc']
     else:
