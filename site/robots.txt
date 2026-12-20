@@ -10,6 +10,7 @@ Disallow: /wp-login.php
 Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
+Disallow: /_c
 
 # Named explicitly so the intent is on the record. Consecutive User-agent lines
 # form ONE group, so these share the rules below - which is the whole point.
@@ -39,6 +40,7 @@ Disallow: /wp-login.php
 Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
+Disallow: /_c
 
 Sitemap: https://compare100.com/sitemap.xml
 

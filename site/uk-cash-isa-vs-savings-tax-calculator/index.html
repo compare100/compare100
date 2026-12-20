@@ -384,4 +384,20 @@ calc();
 <p>We are paid commission by providers when a reader takes out a product through our links. It costs you nothing extra and it does not affect the order providers are listed in. We do not cover the whole of the market. Rates, cover levels and terms change without notice. Each page shows the date its figures were last checked, and you should confirm them with the provider before applying.</p>
 <p>Site run by Andrew King. &copy; 2026 Compare100.com</p>
 </div>
-</div></footer></body></html>
+</div></footer><script>
+document.addEventListener('click',function(e){
+if(!e.isTrusted)return;
+var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;if(!a||!a.href)return;
+try{
+var src=location.pathname;
+var dst=new URL(a.href).hostname;
+var partner=a.getAttribute('data-partner')||'';
+var list=document.querySelectorAll('a[rel~="sponsored"]'),n=1;
+for(var i=0;i<list.length;i++){if(list[i]===a){n=i+1;break;}}
+var pos=(a.classList.contains('tbtn')?'tbtn:':a.classList.contains('btn')?'btn:':'link:')+n;
+var payload=JSON.stringify({src:src,dst:dst,partner:partner,pos:pos});
+if(navigator.sendBeacon){navigator.sendBeacon('/_c',new Blob([payload],{type:'application/json'}));}
+else{fetch('/_c',{method:'POST',keepalive:true,headers:{'content-type':'application/json'},body:payload});}
+}catch(_){}
+});
+</script></body></html>
