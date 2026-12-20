@@ -2430,6 +2430,49 @@ HUB_META = {
     ),
 }
 
+# Written hub intros that can carry an internal link. The WordPress category
+# description is plain text and is escaped on render, so a contextual body link
+# has to live here rather than in the export. Only hubs named in the 20 December
+# 2026 indexing pass are overridden; every other hub keeps the escaped intro.
+HUB_INTRO_HTML = {
+    'health-and-beauty': (
+        '<p>Health and beauty shopping in the UK is mostly a question of returns, '
+        'delivery and whether a product can go back once it has been opened. The '
+        'table below compares seven retailers on those points, using figures taken '
+        'from each shop\'s own published terms.</p>'
+        '<p>Amazon is one of the seven. Sealed beauty orders there can go back '
+        'within 30 days, against the 14 days the law requires, but an opened item '
+        'is excluded for hygiene reasons. Our '
+        '<a href="/amazon-health-and-beauty/">Amazon Health and Beauty review</a> '
+        'sets out the fees, the seal rule and who is answerable for what is in '
+        'the bottle.</p>'
+    ),
+    'new-phone-contract': (
+        '<p>A new phone contract in the UK is either bought direct from a network '
+        'or through a retailer that sells more than one network on the same shelf. '
+        'The table below compares six providers on handset deals, data and '
+        'contract length.</p>'
+        '<p>Carphone Warehouse is the retailer in that list. It sells bundled '
+        '24-month deals on iD Mobile and Vodafone, prints the price at the end of '
+        'the contract next to the starting price, and offers free next-day '
+        'delivery on mainland UK orders. Our '
+        '<a href="/carphone-warehouse-new-phone-contract-deals/">Carphone Warehouse '
+        'new phone contract deals review</a> works through the real 24-month cost.</p>'
+    ),
+    'televisions': (
+        '<p>Buying a television in the UK is not only a question of panel type and '
+        'screen size. Guarantee length, delivery, installation and the smart '
+        'platform on the set all change the real cost, and the table below '
+        'compares seven retailers on those points.</p>'
+        '<p>If the set itself is not the smart part of the room, Amazon also sells '
+        'Fire TV sticks, Echo devices and Ring cameras, each with a published '
+        'security-update end date. Our '
+        '<a href="/amazon-smart-things/">Amazon smart home review</a> covers those '
+        'update periods, Ring plans and what a connectable product has to publish '
+        'under UK law.</p>'
+    ),
+}
+
 # ---- child category hubs
 for parent in TOP:
     for c in children[parent]:
@@ -2518,7 +2561,9 @@ for parent in TOP:
         # underneath the table. The table stays ABOVE it: the table is the part an
         # answer engine lifts and a reader scans, the prose is what earns the rank.
         _g = GUIDES.get(c)
+        _hi = HUB_INTRO_HTML.get(c)
         _head = (f'<div class="hub-intro">{_g["lead"]}</div>' if _g
+                 else f'<div class="hub-intro">{_hi}</div>' if _hi
                  else f'<div class="hub-intro">{esc(intro)}</div>')
         # Motorbike's expansion sits after the provider table and before the
         # related-categories block. The other hubs sit after that block.
