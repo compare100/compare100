@@ -558,7 +558,8 @@ def fix_links(h, self_slug=''):
             if not key.endswith('/'): key += '/'
             if key in LINKMAP: r = LINKMAP[key]
             return f'href="{r}"'
-        return f'href="{url}" rel="sponsored nofollow noopener" target="_blank"'
+        return (f'href="{url}" rel="sponsored nofollow noopener" target="_blank"'
+                f' data-partner="{esc(self_slug)}"')
     return re.sub(r'href="([^"]+)"', sub, h)
 
 # ---------------------------------------------------------------- taxonomy
@@ -1100,6 +1101,27 @@ CLARITY = """<script type="text/javascript">
 ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7709487088508508"
      crossorigin="anonymous"></script>"""
 
+# First-party outbound affiliate click beacon. Kept out of <head> and stored as
+# a plain literal because shell() is an f-string. The listener never calls
+# preventDefault, never rewrites href, and never blocks the outbound navigation.
+CLICK = """<script>
+document.addEventListener('click',function(e){
+if(!e.isTrusted)return;
+var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;if(!a||!a.href)return;
+try{
+var src=location.pathname;
+var dst=new URL(a.href).hostname;
+var partner=a.getAttribute('data-partner')||'';
+var list=document.querySelectorAll('a[rel~="sponsored"]'),n=1;
+for(var i=0;i<list.length;i++){if(list[i]===a){n=i+1;break;}}
+var pos=(a.classList.contains('tbtn')?'tbtn:':a.classList.contains('btn')?'btn:':'link:')+n;
+var payload=JSON.stringify({src:src,dst:dst,partner:partner,pos:pos});
+if(navigator.sendBeacon){navigator.sendBeacon('/_c',new Blob([payload],{type:'application/json'}));}
+else{fetch('/_c',{method:'POST',keepalive:true,headers:{'content-type':'application/json'},body:payload});}
+}catch(_){}
+});
+</script>"""
+
 # Two wrong turns before this, both worth recording so nobody repeats them:
 #
 #   Product      -> rejected. Google requires offers, review or aggregateRating.
@@ -1162,7 +1184,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <p>We are paid commission by providers when a reader takes out a product through our links. It costs you nothing extra and it does not affect the order providers are listed in. We do not cover the whole of the market. Rates, cover levels and terms change without notice. Each page shows the date its figures were last checked, and you should confirm them with the provider before applying.</p>
 <p>Site run by Andrew King. &copy; {datetime.now().year} Compare100.com</p>
 </div>
-</div></footer></body></html>"""
+</div></footer>{CLICK}</body></html>"""
 
 DISCLOSURE = '<p class="disc"><strong>Affiliate disclosure:</strong> we may earn a commission if you take out a product through links on this page. It costs you nothing extra and does not influence how providers are listed.</p>'
 
@@ -1762,7 +1784,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
         return (f'<div class="cta"><div><strong>{esc(label)}</strong>'
                 f'<span>Opens {esc(name)} in a new tab. {_note}</span></div>'
                 f'<a class="btn" href="{url}" rel="sponsored nofollow noopener" '
-                f'target="_blank">{esc(btn)}</a></div>')
+                f'target="_blank" data-partner="{esc(p.get("slug",""))}">{esc(btn)}</a></div>')
 
     if IS_EDITORIAL:
         body = (f'<h1>{esc(p["title"])}</h1>'
@@ -2079,7 +2101,7 @@ for p in posts:
     if pc: cr.append((catname.get(pc, pc), cat_url(pc)))
     cr.append((p['title'], ''))
 
-    body_html = fix_links(''.join(paragraphs(p['content'])))
+    body_html = fix_links(''.join(paragraphs(p['content'])), p['slug'])
     offer = ''
     if p['offer_url'] or p['logo']:
         # NOT lazy, and high priority. This is the largest thing above the fold on a
@@ -2087,7 +2109,7 @@ for p in posts:
         # Deferring the image you are being measured on is the classic own goal:
         # the browser will not even start fetching it until layout has settled.
         img = f'<img src="{p["logo"]}" alt="{esc(p["title"])} logo" width="180" height="180" fetchpriority="high" decoding="async">' if p['logo'] else ''
-        btn = f'<a class="btn" href="{p["offer_url"]}" rel="sponsored nofollow noopener" target="_blank">{esc(p["btn"])}</a>' if p['offer_url'] else ''
+        btn = f'<a class="btn" href="{p["offer_url"]}" rel="sponsored nofollow noopener" target="_blank" data-partner="{esc(p["slug"])}">{esc(p["btn"])}</a>' if p['offer_url'] else ''
         offer = f'<div class="offer">{img}{btn}</div>'
 
     sibs = [x for x in bycat.get(pc, []) if x['slug'] != p['slug']][:8]
@@ -2461,7 +2483,7 @@ for parent in TOP:
             sn = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', src))).strip()
             desc = esc(sn[:185].rsplit(' ', 1)[0]) + '&hellip;' if len(sn) > 185 else esc(sn)
             go = (f'<a class="tbtn" href="{x["offer_url"]}" rel="sponsored nofollow noopener" '
-                  f'target="_blank">{esc(x["btn"])}</a>') if x['offer_url'] else ''
+                  f'target="_blank" data-partner="{esc(x["slug"])}">{esc(x["btn"])}</a>') if x['offer_url'] else ''
             logo = (f'<img src="{x["logo"]}" alt="{esc(x["title"])} logo" width="72" height="72" loading="lazy">'
                     if x['logo'] else '')
             trows += (f'<tr><td class="tl">{logo}</td>'
@@ -2646,7 +2668,7 @@ for p in pages:
         art = PAGE_HTML[p['slug']]
         pfaqs = []
     else:
-        art = f'<h1>{esc(p["title"])}</h1>' + fix_links(''.join(paragraphs(p['content'])))
+        art = f'<h1>{esc(p["title"])}</h1>' + fix_links(''.join(paragraphs(p['content'])), p['slug'])
         pfaqs = []
     _sch = crumb_schema(cr)
     if pfaqs:
@@ -3319,6 +3341,7 @@ Disallow: /wp-login.php
 Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
+Disallow: /_c
 
 # Named explicitly so the intent is on the record. Consecutive User-agent lines
 # form ONE group, so these share the rules below - which is the whole point.
@@ -3348,6 +3371,7 @@ Disallow: /wp-login.php
 Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
+Disallow: /_c
 
 Sitemap: {SITE}/sitemap.xml
 
