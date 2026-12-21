@@ -7,8 +7,8 @@
 - [Insurance](https://compare100.com/compare-uk-insurance-deals/): 62 providers across 12 categories
 - [Money](https://compare100.com/compare-uk-money-deals/): 35 providers across 8 categories
 - [Travel](https://compare100.com/compare-uk-travel-deals/): 60 providers across 11 categories
-- [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 37 providers across 6 categories
-- [Utilities](https://compare100.com/compare-uk-utility-deals/): 35 providers across 6 categories
+- [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 38 providers across 6 categories
+- [Utilities](https://compare100.com/compare-uk-utility-deals/): 36 providers across 6 categories
 - [Motoring](https://compare100.com/compare-uk-motoring-deals/): 46 providers across 8 categories
 - [Shopping](https://compare100.com/compare-uk-shopping-deals/): 75 providers across 13 categories
 
@@ -50,8 +50,8 @@
 - [New Phone Contract](https://compare100.com/category/mobile-phones/new-phone-contract/): 6 providers compared. Carphone Warehouse New Phone Contract Deals, EE New Phone Contract, O2 New Phone Contract, Tesco Mobile New Phone Contract, Three New Phone Contract, Vodafone New Phone Contract
 - [Phone Insurance](https://compare100.com/category/mobile-phones/phone-insurance/): 5 providers compared. Go Compare Phone Insurance, Insurance2go Phone Insurance, Protect Your Bubble Phone Insurance, Row.co.uk Phone Insurance, Switched On Insurance Phone Insurance
 - [Recycle Your Phone](https://compare100.com/category/mobile-phones/recycle-your-phone/): 5 providers compared. Envirofone Recycle Your Phone, Mazuma Mobile Recycle Your Phone, MusicMagpie Recycle Your Phone, O2 Recycle Your Phone, Vodafone Recycle Your Phone
-- [SIM Only](https://compare100.com/category/mobile-phones/sim-only/): 9 providers compared, 2027 Price Rises, Alfred Household Bills Membership, Carphone Warehouse SIM Only Deals: Compare Plans and Save, Lebara SIM Only, Smarty SIM Only, Voxi SIM Only, breeze eSIM Review: Travel Data Plans You Can Set Up in Minutes, giffgaff SIM Only, iD Mobile SIM Only
-- [Broadband](https://compare100.com/category/utilities/broadband/): 7 providers compared, 2027 Price Rises, Alfred Household Bills Membership, BT Broadband, Hey Broadband, Sky Broadband, TalkTalk Broadband, Virgin Media Broadband
+- [SIM Only](https://compare100.com/category/mobile-phones/sim-only/): 10 providers compared, 2027 Price Rises, Alfred Household Bills Membership, Carphone Warehouse SIM Only Deals: Compare Plans and Save, Lebara SIM Only, Price-Rise Calculator, Smarty SIM Only, Voxi SIM Only, breeze eSIM Review: Travel Data Plans You Can Set Up in Minutes, giffgaff SIM Only, iD Mobile SIM Only
+- [Broadband](https://compare100.com/category/utilities/broadband/): 8 providers compared, 2027 Price Rises, Alfred Household Bills Membership, BT Broadband, Hey Broadband, Price-Rise Calculator, Sky Broadband, TalkTalk Broadband, Virgin Media Broadband
 - [Business Dual Fuel](https://compare100.com/category/utilities/business-dual-fuel/): 5 providers compared. British Gas Business Dual Fuel, EDF Energy Business Dual Fuel, Octopus Energy Business Dual Fuel, Scottish Power Business Dual Fuel, TotalEnergies Business Dual Fuel
 - [Dual Fuel](https://compare100.com/category/utilities/dual-fuel/): 6 providers compared. Alfred Household Bills Membership, British Gas Dual Fuel, E.ON Next Dual Fuel, EDF Energy Dual Fuel, Octopus Energy Dual Fuel, Utility Warehouse Dual Fuel
 - [Electricity](https://compare100.com/category/utilities/electricity/): 6 providers compared. Alfred Household Bills Membership, British Gas Electricity, EDF Energy Electricity, OVO Energy Electricity, Octopus Energy Electricity, Scottish Power Electricity
