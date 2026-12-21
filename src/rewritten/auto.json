@@ -42454,5 +42454,91 @@
     "a": "<p>Complaints go to the Potters Bar office on 01707 708262, by email or in writing. You should get an acknowledgement within five business days and a response within eight weeks; the firm aims to settle straightforward cases within three business days. If you are still unhappy, you have six months from the final response to refer it to the Financial Ombudsman Service on 0800 023 4567.</p>"
    }
   ]
+ },
+ {
+  "slug": "uk-broadband-mobile-price-rise-calculator",
+  "new_page": true,
+  "short_title": "Price-Rise Calculator",
+  "title": "UK Broadband and Mobile Mid-Contract Price-Rise Calculator (2027)",
+  "meta_title": "UK Broadband & Mobile Price-Rise Calculator (2027)",
+  "meta_description": "Calculate your exact spring 2027 UK broadband or mobile mid-contract price rise under Ofcom pounds-and-pence or legacy CPI + 3.9% rules, plus switch savings.",
+  "checked": "20 December 2026",
+  "date": "2026-12-20",
+  "logo": "",
+  "offer_url": "",
+  "btn": "",
+  "cats": [
+   [
+    "broadband",
+    "Broadband"
+   ],
+   [
+    "sim-only",
+    "SIM Only"
+   ]
+  ],
+  "headline": {
+   "label": "Typical spring 2027 rise",
+   "value": "£4/mo broadband or £2.50/mo SIM-only"
+  },
+  "intro": "<p>Enter your service, contract rule and monthly bill below to calculate your exact spring 2027 UK broadband or mobile price rise and see what switching out of contract saves over 12 months.</p>",
+  "key_facts": [
+   {
+    "label": "Ofcom rule start date",
+    "value": "17 January 2025 (pounds-and-pence only on new contracts)"
+   },
+   {
+    "label": "Main broadband rises (2027)",
+    "value": "£4.00/mo at BT, EE, Plusnet, Virgin Media and TalkTalk; £3.50/mo at Vodafone and Three"
+   },
+   {
+    "label": "Main mobile rises (2027)",
+    "value": "£2.50/mo SIM-only/airtime at EE, O2 and Vodafone; £1.80 to £2.30/mo at Three"
+   },
+   {
+    "label": "Typical combined household hit",
+    "value": "£108 a year (1 broadband plan + 2 major-network SIMs)"
+   },
+   {
+    "label": "Penalty-free switch trigger",
+    "value": "0 months left in minimum term, or 30 days after an unscheduled rise notice (such as Sky)"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "How Ofcom's 17 January 2025 price-rise rule changes your bill",
+    "html": "<p>From 17 January 2025, Ofcom banned UK telecoms providers from writing inflation-linked or percentage mid-contract price rises into new broadband, mobile and pay-TV contracts. Any customer who signed up or renewed on or after that date must be told the exact pounds-and-pence increase in their contract summary before agreeing to the deal.</p><p>In practice, the major UK networks replaced CPI plus 3.9% with flat annual jumps. Across current contracts, BT, EE, Plusnet, Virgin Media and TalkTalk charge £4.00 extra a month (£48 a year) each spring, while Vodafone and Three 5G Home Broadband add £3.50 a month (£42 a year). On pay-monthly mobile airtime, EE, O2 and Vodafone add £2.50 a month (£30 a year), EE handset plans add £4.00 a month (£48 a year), and Three adds £1.80, £1.90 or £2.30 a month depending on your data tier.</p><p>For cheaper SIM-only plans, a flat £2.50 monthly jump can actually cost more in percentage terms than the old inflation formula. On a £12 SIM-only deal, £2.50 a month is a 20.8% rise in a single year. That is why checking your remaining contract months and comparing a 30-day rolling SIM once you are free to leave matters more in 2027 than ever before.</p>"
+   },
+   {
+    "heading": "January 2027: the final wave of legacy CPI + 3.9% contracts",
+    "html": "<p>Because standard UK broadband and mobile minimum terms run for 24 months, January 2027 marks the exact two-year cliff when the final contracts signed before 17 January 2025 reach the end of their minimum term. Millions of UK households who were locked into CPI plus 3.9% or RPI plus 3.9% clauses during 2024 and early January 2025 are now rolling out of contract.</p><p>If your contract started before 17 January 2025 and you have not re-contracted since, select the legacy option in the calculator above and enter your provider's published inflation percentage plus 3.9%. Even better, if your months remaining field is now 0, you do not have to accept the spring 2027 rise at all. You can switch immediately without paying early termination charges.</p><p>Customers on UK social tariffs, including BT Home Essentials, Virgin Media Essential Broadband, Vodafone Essentials and O2 social tariffs, remain exempt from spring 2027 mid-contract rises. Sky Broadband and Sky Mobile do not write a fixed spring pound figure into contracts, which means Sky must notify customers of any rise and give them a 30-day penalty-free window to leave.</p>"
+   },
+   {
+    "heading": "How to switch penalty-free before 31 March 2027",
+    "html": "<p>First, check your contract end date. On mobile, text INFO to 85075 for free to get an instant reply showing whether you owe an early termination fee. If you are out of contract and want to keep your mobile number, text PAC to 65075 and hand that code to your new provider. Switching via a PAC code takes one working day and cancels your old plan automatically.</p><p>On home broadband, Ofcom's One Touch Switch system means you only need to contact your new broadband provider. You do not need to ring your old provider's retention desk unless you want to haggle. Give the new provider your postcode and current supplier name, and they handle the switch and cancellation date directly.</p><p>If you are still inside your minimum term, compare the remaining exit fee against the annual saving shown in the calculator. For many households paying £35 to £45 a month for legacy broadband or £20+ for a major-network SIM, setting a calendar reminder 30 days before your contract expires lets you move to a £8 to £12 rolling SIM or a £22 to £28 full-fibre deal on the first penalty-free day.</p>"
+   },
+   {
+    "heading": "How we check these figures",
+    "html": "<p id=\"methodology\">Every provider rise in this calculator is checked against published UK provider pricing pages and Ofcom's consumer pricing guidance. The spring 2027 figures on this page were last verified on 20 December 2026 against BT, EE, Plusnet, Virgin Media, TalkTalk, Vodafone, Three, O2, Tesco Mobile and Sky terms, and are reviewed monthly. Exact rises can vary by the exact date you joined or upgraded, so always check your own contract summary or annual rise email before cancelling.</p><p>You can also read our full provider-by-provider breakdown on our <a href=\"/uk-broadband-mobile-price-rises-2027/\">spring 2027 UK broadband and mobile price rises guide</a>, or compare individual networks in our <a href=\"/category/mobile/sim-only/\">UK SIM-only comparison hub</a> and <a href=\"/category/utilities/broadband/\">UK broadband hub</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I leave my UK broadband or mobile contract for free because of a spring 2027 price rise?",
+    "a": "Only if the price rise was not written into your contract when you signed up (for example, Sky Broadband or Sky Mobile, which give a 30-day exit window after notifying you), or if you have already reached the end of your minimum contract term. If your contract explicitly listed the pounds-and-pence rise or CPI + 3.9% clause, you cannot cancel penalty-free during the minimum term."
+   },
+   {
+    "q": "When do the spring 2027 UK broadband and mobile price rises start?",
+    "a": "BT, EE and Plusnet apply their annual rises on 31 March 2027 (or 1 March for out-of-contract EE customers). Vodafone and Three apply rises on 1 April 2027, while Virgin Media, TalkTalk, O2 and Tesco Mobile apply theirs in April 2027."
+   },
+   {
+    "q": "Do mid-contract price rises apply to mobile phone handset payments?",
+    "a": "On split contracts (such as O2 Refresh, Vodafone EVO and Sky Mobile), annual price rises apply only to your airtime plan, not your Device Plan. On bundled EE handset contracts taken under pounds-and-pence terms, the published £4.00/month rise applies to the plan."
+   },
+   {
+    "q": "Are UK broadband and mobile social tariffs affected by spring 2027 rises?",
+    "a": "No. Social tariffs such as BT Home Essentials, Virgin Media Essential Broadband and Vodafone Essentials are excluded from annual spring price increases."
+   }
+  ]
  }
 ]
