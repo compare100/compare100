@@ -853,7 +853,7 @@ a.sidecat{display:flex!important;align-items:center;gap:9px}
 
 def nav_html():
     li = ''.join(f'<li><a href="{section_url(s)}">{NAVNAME[s]}</a></li>' for s in TOP)
-    return f'<nav class="main"><ul><li><a href="/">Home</a></li>{li}</ul></nav>'
+    return f'<nav class="main"><ul><li><a href="/">Home</a></li>{li}<li><a href="/calculators/">Calculators</a></li></ul></nav>'
 
 def sidebar(active=''):
     out = ['<aside><h4>Browse categories</h4><ul>']
@@ -1183,6 +1183,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <div class="wrap">{body}</div>
 <footer><div class="wrap">
 <a href="/about-us/">About</a><a href="/how-we-compare/">How we compare</a><a href="/contact-us/">Contact</a>
+<a href="/calculators/">Calculators</a>
 <a href="/sitemap/">Site map</a>
 <a href="/cite/">Verified figures</a>
 <a href="/privacy-policy-2/">Privacy</a><a href="/terms-and-conditions/">Terms</a>
@@ -2824,6 +2825,23 @@ if _feat:
                           f'<span>Checked {esc(REWRITTEN[x["slug"]].get("checked", ""))}</span></a>'
                           for x in _feat) + '</div>')
 
+_calc_posts = sorted([x for x in posts if 'calculator' in x['slug']], key=lambda z: z['title'])
+_home_calcs = ''
+if _calc_posts:
+    _calc_cards = ''.join(
+        f'<a href="/{x["slug"]}/"><strong>{esc(x["title"])}</strong>'
+        f'<span style="display:block;color:#5b6875;font-weight:400;font-size:.86rem;margin-top:4px">'
+        f'{esc(REWRITTEN[x["slug"]].get("meta_desc", "")[:115] if x["slug"] in REWRITTEN else "")}'
+        f'</span></a>'
+        for x in _calc_posts
+    )
+    _home_calcs = (
+        '<h2>Free UK calculators</h2>'
+        '<p class="lede">Work out the exact numbers for your own bills, tax and savings before you switch. '
+        '<a href="/calculators/">See all calculators</a>.</p>'
+        f'<div class="grid">{_calc_cards}</div>'
+    )
+
 _homehtml = (
     '<h1>Compare UK deals side by side</h1>'
     f'<p class="lede">Compare100 compares <strong>{_provider_total} UK providers</strong> across '
@@ -2836,6 +2854,7 @@ _homehtml = (
     '<div id="qr" class="qres" hidden></div></div>'
     '<h2>Browse by section</h2>'
     f'<div class="hcards">{hero_cards}</div>'
+    + _home_calcs
     + featured +
     '<h2>How this site works, and how it is paid for</h2>'
     '<ul class="howto">'
@@ -2988,6 +3007,40 @@ n = write('/how-we-compare/', shell(_hwc_title, _hwc_desc, '/how-we-compare/', _
                                     _hwc_schema, trim_title=False))
 urls.append(('/how-we-compare/', '2026-12-16')); sizes.append(n)
 
+# ---- Calculators hub (/calculators/)
+_calc_hub = [
+    '<div class="layout"><main><article>',
+    '<h1>Free UK Money &amp; Bills Calculators</h1>',
+    '<p class="lede">Interactive UK calculators built on current official HMRC, Bank of England and '
+    'Ofcom rules. Every tool runs in your browser with no sign-up and no personal data collected.</p>',
+]
+if _calc_posts:
+    _calc_hub.append('<div class="grid">')
+    for _cx in _calc_posts:
+        _cdesc = REWRITTEN[_cx['slug']].get('meta_desc', '') if _cx['slug'] in REWRITTEN else ''
+        _cchecked = REWRITTEN[_cx['slug']].get('checked', '') if _cx['slug'] in REWRITTEN else ''
+        _cmeta = f'Checked {esc(_cchecked)}' if _cchecked else ''
+        _calc_hub.append(
+            f'<a href="/{_cx["slug"]}/"><strong>{esc(_cx["title"])}</strong>'
+            + (f'<span style="display:block;color:#5b6875;font-weight:400;font-size:.88rem;margin-top:6px">{esc(_cdesc)}</span>' if _cdesc else '')
+            + (f'<span style="display:block;color:#5b6875;font-weight:400;font-size:.8rem;margin-top:6px">{_cmeta}</span>' if _cmeta else '')
+            + '</a>'
+        )
+    _calc_hub.append('</div>')
+_calc_hub.append(
+    '<p style="margin-top:20px">Looking for provider reviews? Browse <a href="/compare-uk-money-deals/">UK Money Deals</a>, '
+    '<a href="/compare-uk-insurance-deals/">Insurance</a>, or <a href="/sitemap/">every page on Compare100</a>.</p>'
+)
+_calc_hub.append('</article></main>' + sidebar() + '</div>')
+_calc_lastmod = max((x['modified'] for x in _calc_posts), default=datetime.now().strftime('%Y-%m-%d'))
+n = write('/calculators/', shell(
+    'Free UK Calculators | Compare100',
+    'Free interactive UK calculators for Cash ISA vs savings tax, broadband and mobile bill rises, and everyday money decisions.',
+    '/calculators/', ''.join(_calc_hub),
+    crumb_schema([('Home', '/'), ('Calculators', '')]),
+    trim_title=False))
+urls.append(('/calculators/', _calc_lastmod)); sizes.append(n)
+
 # ---- HTML sitemap
 # 321 of 323 pages have no inbound link from anywhere on the web. A human-readable
 # directory gives a crawler a second route into every page, and a reader a way to
@@ -3012,6 +3065,7 @@ if _other:
     _html_sm.append('<h2>Information</h2><ul class="smlist">')
     for _p in sorted(_other, key=lambda z: z['title']):
         _html_sm.append(f'<li><a href="/{_p["slug"]}/">{esc(_p["title"])}</a></li>')
+    _html_sm.append('<li><a href="/calculators/">Free UK Calculators</a></li>')
     _html_sm.append('<li><a href="/how-we-compare/">How we compare</a></li>')
     _html_sm.append('</ul>')
 _html_sm.append('</article></main>' + sidebar() + '</div>')
