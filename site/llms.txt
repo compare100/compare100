@@ -5,7 +5,7 @@
 ## Sections
 
 - [Insurance](https://compare100.com/compare-uk-insurance-deals/): 62 providers across 12 categories
-- [Money](https://compare100.com/compare-uk-money-deals/): 35 providers across 8 categories
+- [Money](https://compare100.com/compare-uk-money-deals/): 36 providers across 8 categories
 - [Travel](https://compare100.com/compare-uk-travel-deals/): 60 providers across 11 categories
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 38 providers across 6 categories
 - [Utilities](https://compare100.com/compare-uk-utility-deals/): 36 providers across 6 categories
@@ -27,7 +27,7 @@
 - [Travel Insurance](https://compare100.com/category/insurance/uk-travel-insurance-providers/): 7 providers compared. Aviva Travel Insurance, Compare Your Travel Insurance Review: Compare Quotes Fast in the UK, Coverwise Travel Insurance – Cheap Cover with 24/7 Medical Assistance, Insuremore.co.uk Travel Insurance, Quotezone.co.uk Travel Insurance, Saga Travel Insurance, Voyager Travel Insurance
 - [Van Insurance](https://compare100.com/category/insurance/uk-van-insurance-providers/): 3 providers compared. Admiral Insurance Van Insurance, Quotezone.co.uk Van Insurance, The AA Van Insurance
 - [Car Finance](https://compare100.com/category/money/car-finance/): 1 providers compared. Carmoola Car Finance Review
-- [Credit Cards](https://compare100.com/category/money/uk-credit-cards/): 5 providers compared. American Express Credit Cards, Barclaycard Credit Cards, HSBC Credit Cards, NatWest Credit Cards, Santander Credit Cards
+- [Credit Cards](https://compare100.com/category/money/uk-credit-cards/): 6 providers compared. American Express Credit Cards, Balance Transfer Calculator, Barclaycard Credit Cards, HSBC Credit Cards, NatWest Credit Cards, Santander Credit Cards
 - [Current Accounts](https://compare100.com/category/money/uk-current-accounts/): 4 providers compared. First Direct 1st Account, Monzo Current Account, Nationwide FlexDirect Account, Santander Edge Account
 - [ISA's](https://compare100.com/category/money/compare-uk-isa-accounts/): 5 providers compared. Cash ISA vs Savings Tax, Leeds Building Society Cash ISA, Moneybox Cash ISA, Nationwide Cash ISA, Trading 212 Cash ISA
 - [Loans](https://compare100.com/category/money/compare-uk-loans/): 4 providers compared. Barclays Personal Loan, NatWest Personal Loan, Santander Personal Loan, Tesco Bank Personal Loan

@@ -41637,6 +41637,92 @@
   "short_title": "Tyres.net"
  },
  {
+  "slug": "uk-balance-transfer-calculator",
+  "new_page": true,
+  "short_title": "Balance Transfer Calculator",
+  "title": "UK Balance Transfer & Minimum Payment Trap Calculator (2027)",
+  "meta_title": "UK Balance Transfer Calculator & Minimum Payment Trap (2027)",
+  "meta_description": "Calculate UK 0% balance transfer fees vs interest, see the true cost of minimum payments, and find the exact monthly payment to clear your card.",
+  "checked": "21 December 2026",
+  "date": "2026-12-21",
+  "logo": "",
+  "offer_url": "",
+  "btn": "",
+  "cats": [
+   [
+    "uk-credit-cards",
+    "Credit Cards"
+   ]
+  ],
+  "headline": {
+   "label": "Typical UK minimum payment trap",
+   "value": "£2,500 at 24.9% APR takes 13y 6m on minimums"
+  },
+  "intro": "<p>Enter your credit card balance, APR and monthly budget below to see what minimum payments really cost, whether a 0% balance transfer saves you money after the transfer fee, and the exact monthly payment needed to clear the debt before the 0% window ends.</p>",
+  "key_facts": [
+   {
+    "label": "Minimum payment formula used",
+    "value": "Higher of 1% of balance plus monthly interest, or £25 (standard UK card floor)"
+   },
+   {
+    "label": "FCA persistent debt trigger",
+    "value": "18 months paying more in interest and charges than capital (CONC 6.7.27R); card suspension risk at 36 months"
+   },
+   {
+    "label": "Typical UK transfer window",
+    "value": "Usually 60 days from account opening to move balances at the 0% promotional rate"
+   },
+   {
+    "label": "Same-group transfer rule",
+    "value": "You cannot transfer a balance between two cards issued by the same banking group"
+   },
+   {
+    "label": "Credit score impact of this tool",
+    "value": "None. Runs entirely in your browser with no personal details and no credit check"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "How the UK minimum payment trap works",
+    "html": "<p>Most UK credit cards set your monthly minimum repayment as a small percentage of the balance (commonly 1% plus that month's interest) with a cash floor of £5 to £25. Because the payment shrinks every month as your balance inches down, a £2,500 post-Christmas balance at 24.9% APR takes 13 years and 6 months to clear and costs £3,598 in interest if you never fix the payment amount.</p><p>Simply switching from a percentage minimum to a fixed monthly Direct Debit breaks the trap even without moving cards. Under the Financial Conduct Authority's persistent debt rules (CONC 6.7.27R), if you pay more in interest, fees and charges than you repay off the balance over 18 months, your lender must contact you; if that continues to 36 months, the lender must offer a way to clear the balance in a reasonable period and may suspend your card.</p>"
+   },
+   {
+    "heading": "0% transfer fee vs longer 0% period: picking the cheaper deal",
+    "html": "<p>UK balance transfer cards split into two main camps: shorter 0% cards with no transfer fee (often 12 to 14 months) and longer 0% cards that charge a 2.5% to 3.5% transfer fee (often 24 to 34 months). A 3% fee on £3,000 adds £90 to your balance on day one, which is roughly 1.6 months of interest at 24.9% APR.</p><p>If you can comfortably clear the debt inside a shorter 0%-fee window, the 0%-fee card wins every time. If you need 18 to 30 months to pay it off without straining your monthly budget, paying a one-off 3% fee is usually far cheaper than rolling onto a 24.9% revert APR. Always check the transfer window (most UK lenders require transfers within 60 days of opening) and never spend on a balance transfer card unless it also carries a 0% purchase offer.</p>"
+   },
+   {
+    "heading": "5-point UK pre-application checklist before you apply",
+    "html": "<ol><li><strong>Register on the electoral roll:</strong> Lenders use the UK electoral register to verify your name and address. Being missing at your current address is one of the easiest reasons to be declined.</li><li><strong>Check your credit utilisation:</strong> Using more than 30% of your available credit limits can weigh on applications. Paying a balance down slightly before applying can improve your odds.</li><li><strong>Space out hard credit applications:</strong> Multiple hard searches in a short period look like financial stress. Avoid applying for several cards in the same week.</li><li><strong>Check your free statutory credit reports:</strong> Under UK law you can check your statutory report free with Experian, Equifax and TransUnion. Fix outdated addresses or closed accounts still showing open before applying.</li><li><strong>Check banking group exclusions:</strong> UK lenders block balance transfers from other brands in the same group (for example, NatWest, Royal Bank of Scotland and Ulster Bank share a group, and Barclaycard will not accept transfers from another Barclaycard).</li></ol>"
+   },
+   {
+    "heading": "Check eligibility without a hard credit search",
+    "html": "<p>A <strong>soft credit search</strong> lets an FCA-authorised lender or eligibility checker estimate your approval odds without leaving a mark other lenders can see. A <strong>hard credit search</strong> happens only when you submit a full application and stays on your file for 12 months.</p><p>Compare100 does not run credit checks, does not collect your personal details, and is not a credit broker. Before you apply, use a lender's own soft-search eligibility checker on their website or check your free statutory reports, and compare current UK card terms across our <a href=\"/category/money/uk-credit-cards/\">UK credit cards hub</a>, including <a href=\"/barclaycard-credit-cards/\">Barclaycard</a>, <a href=\"/natwest-credit-cards/\">NatWest</a>, <a href=\"/santander-credit-cards/\">Santander</a> and <a href=\"/hsbc-credit-cards/\">HSBC</a>.</p><!-- MODULAR_ELIGIBILITY_CTA_SLOT: ready for Experian (Awin 7716) or MoneySuperMarket Money (Awin 61791) once approved -->"
+   },
+   {
+    "heading": "How we calculate these figures",
+    "html": "<p id=\"how-we-calculate\">All figures are calculated client-side in your browser using the UK effective monthly interest rate formula <code>(1 + APR)^(1/12) - 1</code>. Minimum payments are modelled as the higher of 1% of the remaining balance plus that month's interest, or £25, capped at the remaining balance plus interest in the final month. Balance transfer fees are added to the opening balance on day one, and revert interest applies only to any balance still unpaid after the 0% promotional months end.</p><p>Individual card terms vary: some lenders use a 2% minimum or a £5 floor, and your actual 0% period, credit limit and APR depend on the lender's assessment when you apply. If you are struggling with repayments, free impartial help is available from <a href=\"https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt\" rel=\"nofollow noopener\" target=\"_blank\">MoneyHelper</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Does using this UK balance transfer calculator affect my credit score?",
+    "a": "No. The calculator runs entirely in your browser, asks for no personal information and runs no credit search of any kind."
+   },
+   {
+    "q": "Can I transfer a credit card balance to another card from the same bank?",
+    "a": "No. UK lenders do not allow balance transfers between cards issued by the same bank or banking group. For example, you cannot transfer a NatWest balance to Royal Bank of Scotland, or one Barclaycard balance to another Barclaycard."
+   },
+   {
+    "q": "What happens if I do not clear my balance before the 0% period ends?",
+    "a": "Any balance left unpaid when the promotional period expires starts accruing interest at the card's standard revert APR (commonly 24.9% or higher). Setting a fixed monthly Direct Debit equal to your opening balance plus fee divided by the 0% months clears it before revert interest starts."
+   },
+   {
+    "q": "What is the FCA persistent debt rule on UK credit cards?",
+    "a": "Under FCA rule CONC 6.7.27R, if you pay more in interest, fees and charges than you repay toward your actual balance over 18 consecutive months, your lender must warn you and encourage higher payments. If the pattern continues to 36 months, the lender must offer a repayment plan to clear the debt within a reasonable period and may suspend the card."
+   }
+  ]
+ },
+ {
   "slug": "uk-broadband-mobile-price-rise-calculator",
   "new_page": true,
   "short_title": "Price-Rise Calculator",
@@ -42538,92 +42624,6 @@
    {
     "q": "How do I complain, and how long does it take?",
     "a": "<p>Complaints go to the Potters Bar office on 01707 708262, by email or in writing. You should get an acknowledgement within five business days and a response within eight weeks; the firm aims to settle straightforward cases within three business days. If you are still unhappy, you have six months from the final response to refer it to the Financial Ombudsman Service on 0800 023 4567.</p>"
-   }
-  ]
- },
- {
-  "slug": "uk-balance-transfer-calculator",
-  "new_page": true,
-  "short_title": "Balance Transfer Calculator",
-  "title": "UK Balance Transfer & Minimum Payment Trap Calculator (2027)",
-  "meta_title": "UK Balance Transfer Calculator & Minimum Payment Trap (2027)",
-  "meta_description": "Calculate UK 0% balance transfer fees vs interest, see the true cost of minimum payments, and find the exact monthly payment to clear your card.",
-  "checked": "21 December 2026",
-  "date": "2026-12-21",
-  "logo": "",
-  "offer_url": "",
-  "btn": "",
-  "cats": [
-   [
-    "uk-credit-cards",
-    "Credit Cards"
-   ]
-  ],
-  "headline": {
-   "label": "Typical UK minimum payment trap",
-   "value": "£2,500 at 24.9% APR takes 13y 6m on minimums"
-  },
-  "intro": "<p>Enter your credit card balance, APR and monthly budget below to see what minimum payments really cost, whether a 0% balance transfer saves you money after the transfer fee, and the exact monthly payment needed to clear the debt before the 0% window ends.</p>",
-  "key_facts": [
-   {
-    "label": "Minimum payment formula used",
-    "value": "Higher of 1% of balance plus monthly interest, or £25 (standard UK card floor)"
-   },
-   {
-    "label": "FCA persistent debt trigger",
-    "value": "18 months paying more in interest and charges than capital (CONC 6.7.27R); card suspension risk at 36 months"
-   },
-   {
-    "label": "Typical UK transfer window",
-    "value": "Usually 60 days from account opening to move balances at the 0% promotional rate"
-   },
-   {
-    "label": "Same-group transfer rule",
-    "value": "You cannot transfer a balance between two cards issued by the same banking group"
-   },
-   {
-    "label": "Credit score impact of this tool",
-    "value": "None. Runs entirely in your browser with no personal details and no credit check"
-   }
-  ],
-  "sections": [
-   {
-    "heading": "How the UK minimum payment trap works",
-    "html": "<p>Most UK credit cards set your monthly minimum repayment as a small percentage of the balance (commonly 1% plus that month's interest) with a cash floor of £5 to £25. Because the payment shrinks every month as your balance inches down, a £2,500 post-Christmas balance at 24.9% APR takes 13 years and 6 months to clear and costs £3,598 in interest if you never fix the payment amount.</p><p>Simply switching from a percentage minimum to a fixed monthly Direct Debit breaks the trap even without moving cards. Under the Financial Conduct Authority's persistent debt rules (CONC 6.7.27R), if you pay more in interest, fees and charges than you repay off the balance over 18 months, your lender must contact you; if that continues to 36 months, the lender must offer a way to clear the balance in a reasonable period and may suspend your card.</p>"
-   },
-   {
-    "heading": "0% transfer fee vs longer 0% period: picking the cheaper deal",
-    "html": "<p>UK balance transfer cards split into two main camps: shorter 0% cards with no transfer fee (often 12 to 14 months) and longer 0% cards that charge a 2.5% to 3.5% transfer fee (often 24 to 34 months). A 3% fee on £3,000 adds £90 to your balance on day one, which is roughly 1.6 months of interest at 24.9% APR.</p><p>If you can comfortably clear the debt inside a shorter 0%-fee window, the 0%-fee card wins every time. If you need 18 to 30 months to pay it off without straining your monthly budget, paying a one-off 3% fee is usually far cheaper than rolling onto a 24.9% revert APR. Always check the transfer window (most UK lenders require transfers within 60 days of opening) and never spend on a balance transfer card unless it also carries a 0% purchase offer.</p>"
-   },
-   {
-    "heading": "5-point UK pre-application checklist before you apply",
-    "html": "<ol><li><strong>Register on the electoral roll:</strong> Lenders use the UK electoral register to verify your name and address. Being missing at your current address is one of the easiest reasons to be declined.</li><li><strong>Check your credit utilisation:</strong> Using more than 30% of your available credit limits can weigh on applications. Paying a balance down slightly before applying can improve your odds.</li><li><strong>Space out hard credit applications:</strong> Multiple hard searches in a short period look like financial stress. Avoid applying for several cards in the same week.</li><li><strong>Check your free statutory credit reports:</strong> Under UK law you can check your statutory report free with Experian, Equifax and TransUnion. Fix outdated addresses or closed accounts still showing open before applying.</li><li><strong>Check banking group exclusions:</strong> UK lenders block balance transfers from other brands in the same group (for example, NatWest, Royal Bank of Scotland and Ulster Bank share a group, and Barclaycard will not accept transfers from another Barclaycard).</li></ol>"
-   },
-   {
-    "heading": "Check eligibility without a hard credit search",
-    "html": "<p>A <strong>soft credit search</strong> lets an FCA-authorised lender or eligibility checker estimate your approval odds without leaving a mark other lenders can see. A <strong>hard credit search</strong> happens only when you submit a full application and stays on your file for 12 months.</p><p>Compare100 does not run credit checks, does not collect your personal details, and is not a credit broker. Before you apply, use a lender's own soft-search eligibility checker on their website or check your free statutory reports, and compare current UK card terms across our <a href=\"/category/money/uk-credit-cards/\">UK credit cards hub</a>, including <a href=\"/barclaycard-credit-cards/\">Barclaycard</a>, <a href=\"/natwest-credit-cards/\">NatWest</a>, <a href=\"/santander-credit-cards/\">Santander</a> and <a href=\"/hsbc-credit-cards/\">HSBC</a>.</p><!-- MODULAR_ELIGIBILITY_CTA_SLOT: ready for Experian (Awin 7716) or MoneySuperMarket Money (Awin 61791) once approved -->"
-   },
-   {
-    "heading": "How we calculate these figures",
-    "html": "<p id=\"how-we-calculate\">All figures are calculated client-side in your browser using the UK effective monthly interest rate formula <code>(1 + APR)^(1/12) - 1</code>. Minimum payments are modelled as the higher of 1% of the remaining balance plus that month's interest, or £25, capped at the remaining balance plus interest in the final month. Balance transfer fees are added to the opening balance on day one, and revert interest applies only to any balance still unpaid after the 0% promotional months end.</p><p>Individual card terms vary: some lenders use a 2% minimum or a £5 floor, and your actual 0% period, credit limit and APR depend on the lender's assessment when you apply. If you are struggling with repayments, free impartial help is available from <a href=\"https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt\" rel=\"nofollow noopener\" target=\"_blank\">MoneyHelper</a>.</p>"
-   }
-  ],
-  "faqs": [
-   {
-    "q": "Does using this UK balance transfer calculator affect my credit score?",
-    "a": "No. The calculator runs entirely in your browser, asks for no personal information and runs no credit search of any kind."
-   },
-   {
-    "q": "Can I transfer a credit card balance to another card from the same bank?",
-    "a": "No. UK lenders do not allow balance transfers between cards issued by the same bank or banking group. For example, you cannot transfer a NatWest balance to Royal Bank of Scotland, or one Barclaycard balance to another Barclaycard."
-   },
-   {
-    "q": "What happens if I do not clear my balance before the 0% period ends?",
-    "a": "Any balance left unpaid when the promotional period expires starts accruing interest at the card's standard revert APR (commonly 24.9% or higher). Setting a fixed monthly Direct Debit equal to your opening balance plus fee divided by the 0% months clears it before revert interest starts."
-   },
-   {
-    "q": "What is the FCA persistent debt rule on UK credit cards?",
-    "a": "Under FCA rule CONC 6.7.27R, if you pay more in interest, fees and charges than you repay toward your actual balance over 18 consecutive months, your lender must warn you and encourage higher payments. If the pattern continues to 36 months, the lender must offer a repayment plan to clear the debt within a reasonable period and may suspend the card."
    }
   ]
  }
