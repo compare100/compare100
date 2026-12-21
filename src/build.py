@@ -768,6 +768,7 @@ footer a{color:#dde4ec;text-decoration:none;margin-right:18px}
 .tbtn{display:inline-block;background:var(--brand);color:#fff;font-weight:700;padding:9px 16px;border-radius:6px;font-size:14px;white-space:nowrap}
 .tbtn:hover{background:#1739a8}
 @media(max-width:640px){.cmp td.tl{width:60px}.cmp td.tl img{width:52px;height:52px}.cmp td.tc{width:110px}.tbtn{padding:8px 11px;font-size:13px}}
+.altbox{margin:14px 0 22px;padding:14px 16px;border:1px solid #e4e8ed;border-left:4px solid var(--brand);border-radius:10px;background:#f8fafc}.alth{font-size:18px;margin:0 0 6px;line-height:1.3}.altbox .tnote{margin:0 0 10px;font-size:13.5px}.altbox .cmp{margin:0}@media(max-width:640px){.altbox{padding:12px 12px}.alth{font-size:16.5px}}
 article img{max-width:100%;height:auto}
 article img:not([width]){max-width:200px}
 article svg,.cicon-svg{max-width:56px!important;max-height:56px!important;width:auto;height:auto;display:inline-block;vertical-align:middle}
@@ -1751,6 +1752,278 @@ syncBands(false);calc();
 </script>
 </section>'''
 
+
+# Above-the-fold live UK affiliate alternative tables for top unmonetised pages
+# and regional hubs. Every link below is a verified live paying UK partner
+# audited 20 December 2026. Uses .cmp and .tbtn with data-partner so /_c logs
+# pos=tbtn:1..3 automatically.
+ABOVE_FOLD_ALTERNATIVES = {
+    'motors-co-uk-cars-for-sale': {
+        'heading': 'Compare UK car insurance and breakdown cover before you buy',
+        'note': 'Checked 20 Dec 2026. Motors.co.uk has no comparison fee, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('MyMoneyComparison Breakdown', 'Compare UK roadside, home start and national recovery policies.', 'UK breakdown quotes', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'john-lewis-televisions': {
+        'heading': 'Compare live UK TV retailers',
+        'note': 'Checked 20 Dec 2026. We may earn a commission if you buy through these live UK TV partners at no extra cost to you.',
+        'rows': [
+            ('LG UK Televisions', 'Direct UK OLED, QNED and 4K TV deals from LG UK.', 'Direct UK store', 'https://lgelec.prf.hn/click/camref:1011l5haSW/creativeref:1101l81587', 'lg-uk-televisions-partnerize', 'View LG TVs'),
+            ('Amazon UK Televisions', 'Wide UK range of 4K, QLED and OLED TVs with Prime delivery.', 'UK range & delivery', 'https://amzn.to/42B1OpV', 'amazon-uk-televisions-assoc', 'Shop Amazon TVs'),
+        ],
+    },
+    'kwik-fit-servicing': {
+        'heading': 'Compare live UK car servicing and parts alternatives',
+        'note': 'Checked 20 Dec 2026. We may earn a commission if you book or order through these UK partners at no extra cost to you.',
+        'rows': [
+            ('Book My Garage', 'Compare instant MOT and car service prices across 9,000+ UK garages.', '9,000+ UK garages', 'https://www.awin1.com/awclick.php?mid=68338&id=1384599', 'book-my-garage-awin', 'Compare garages'),
+            ('AUTODOC UK', 'Service kits, oil filters, brake pads and OEM parts delivered across the UK.', 'UK car parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5509178&wgcampaignid=122991&js=0', 'autodoc', 'Shop car parts'),
+            ('BuyCarParts UK', 'Replacement service parts and filters for UK makes and models.', 'UK service parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5514058&wgcampaignid=122991&js=0', 'buycarparts', 'Check parts'),
+        ],
+    },
+    'barclays-personal-loan': {
+        'heading': 'Compare a live UK personal loan broker alternative',
+        'note': 'Checked 20 Dec 2026. Soft-search eligibility check available; we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal and homeowner loan options across multiple lenders.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
+    'aa-vehicle-inspections': {
+        'heading': 'Compare UK breakdown and car insurance before you buy',
+        'note': 'Checked 20 Dec 2026. We may earn a commission from these UK motoring partners at no extra cost to you.',
+        'rows': [
+            ('QDOS Breakdown', 'UK breakdown cover for roadside assistance, national recovery and home start.', 'UK breakdown cover', 'https://www.awin1.com/awclick.php?mid=5441&id=1384599', 'qdos-breakdown-awin', 'Check QDOS'),
+            ('MyMoneyComparison Breakdown', 'Compare UK breakdown policies side by side.', 'Compare policies', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers for your next car.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+        ],
+    },
+    'ats-euromaster-tyres': {
+        'heading': 'Compare a live UK online tyre alternative',
+        'note': 'Checked 20 Dec 2026. We may earn a commission if you order through this UK partner at no extra cost to you.',
+        'rows': [
+            ('Tyres.net UK', 'Compare budget, mid-range and premium car tyres online with UK delivery.', 'Online UK tyres', 'https://www.awin1.com/cread.php?s=3743866&v=12715&q=501196&r=1384599', 'tyres-net', 'Compare tyres'),
+        ],
+    },
+    'satellite-internet': {
+        'heading': 'Compare a live UK full-fibre broadband alternative (regional)',
+        'note': 'Checked 20 Dec 2026. If your postcode can get full fibre, it is usually cheaper than satellite. We may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Hey!Broadband', 'Regional full-fibre broadband across parts of South East, Midlands and South West England.', 'Regional full fibre', 'https://www.awin1.com/cread.php?s=3862115&v=51115&q=512156&r=1384599', 'hey-broadband-awin', 'Check postcode'),
+        ],
+    },
+}
+
+def render_alt_table(key):
+    cfg = ABOVE_FOLD_ALTERNATIVES.get(key)
+    if not cfg:
+        return ''
+    rows_html = ''
+    for name, desc, fact, href, partner, btn_txt in cfg['rows']:
+        rows_html += (
+            f'<tr><td><strong>{esc(name)}</strong>'
+            f'<div class="tsub">{esc(desc)}</div></td>'
+            f'<td class="tfig"><strong>{esc(fact)}</strong></td>'
+            f'<td class="tc"><a class="tbtn" href="{href}" '
+            f'rel="sponsored nofollow noopener" target="_blank" '
+            f'data-partner="{esc(partner)}">{esc(btn_txt)}</a></td></tr>'
+        )
+    return (
+        f'<section class="altbox" aria-label="{esc(cfg["heading"])}">'
+        f'<h2 class="alth">{esc(cfg["heading"])}</h2>'
+        f'<p class="tnote">{esc(cfg["note"])}</p>'
+        f'<table class="cmp"><thead><tr><th>Live UK alternative</th>'
+        f'<th>Highlight</th><th></th></tr></thead>'
+        f'<tbody>{rows_html}</tbody></table></section>'
+    )
+
+# Interactive calculator for /uk-broadband-mobile-price-rise-calculator/ only.
+# Covers both Ofcom post-17 Jan 2025 pounds-and-pence contracts and legacy
+# pre-17 Jan 2025 CPI/RPI + 3.9% contracts, plus out-of-contract switch savings
+# and verified live UK Awin CTAs wired with /_c click logging.
+PRICE_RISE_SWITCH_CALC = r"""<section class="prc" id="prc-calc" aria-labelledby="prc-title">
+<style>
+.prc{border:1px solid #e4e8ed;border-left:4px solid #1d4ed8;border-radius:10px;background:#f6f8fa;padding:18px 18px 16px;margin:8px 0 26px}
+.prc h2{font-size:20px;margin:0 0 8px;line-height:1.3}
+.prc p{margin:0 0 12px}
+.prc-lead,.prc-src{font-size:14.5px;color:#5b6875}
+.prc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0 0 14px}
+.prc-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.prc-field.full{grid-column:1 / -1}
+.prc-field span{font-size:13.5px;font-weight:650;color:#16202c}
+.prc input[type=number],.prc select{width:100%;padding:10px 12px;border:1px solid #e4e8ed;border-radius:8px;background:#fff;color:#16202c;font-size:15px;line-height:1.4;font-family:inherit;min-height:44px;box-sizing:border-box}
+.prc-out{background:#fff;border:1px solid #e4e8ed;border-radius:8px;padding:14px 16px;margin:0 0 14px}
+.prc-out dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0 0 12px}
+.prc-out dt{font-size:14.5px;color:#5b6875}
+.prc-out dd{margin:0;font-size:17px;font-weight:700;text-align:right;color:#16202c}
+.prc-verdict{margin:0 0 6px;font-size:15px;font-weight:650;color:#16202c;line-height:1.45}
+.prc-note{margin:0;font-size:14px;color:#5b6875;line-height:1.5}
+.prc-ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 10px}
+.prc-cta-card{background:#fff;border:1px solid #e4e8ed;border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.prc-cta-card strong{font-size:15px;color:#16202c;display:block}
+.prc-cta-card span{font-size:13.5px;color:#5b6875;line-height:1.4}
+.prc-cta-card .btn{display:inline-block;text-align:center;background:var(--brand);color:#fff;font-weight:700;padding:9px 14px;border-radius:6px;font-size:14px;text-decoration:none}
+.prc-cta-card .btn:hover{background:#1739a8}
+.prc-hide{display:none}
+@media(max-width:640px){.prc{padding:16px 14px}.prc-grid,.prc-ctas{grid-template-columns:1fr}.prc-out dd{font-size:16px}}
+</style>
+<h2 id="prc-title">UK Broadband &amp; Mobile Price-Rise Calculator</h2>
+<p class="prc-lead">Pick your service, contract rule and monthly bill to see your exact spring 2027 rise and how much you could save by switching once out of contract.</p>
+<div class="prc-grid">
+<label class="prc-field"><span>1. Service type</span>
+<select id="prc-svc" autocomplete="off">
+<option value="mobile" selected>Mobile SIM / Contract</option>
+<option value="broadband">Home Broadband</option>
+</select>
+</label>
+<label class="prc-field"><span>2. Contract rule</span>
+<select id="prc-rule" autocomplete="off">
+<option value="ofcom" selected>Signed on or after 17 Jan 2025 (Ofcom £/mo rule)</option>
+<option value="legacy">Pre-17 Jan 2025 legacy contract (CPI/RPI + 3.9%)</option>
+</select>
+</label>
+<label class="prc-field full" id="prc-prov-wrap"><span>Provider preset (spring 2027 published rise)</span>
+<select id="prc-prov" autocomplete="off"></select>
+</label>
+<label class="prc-field"><span>3. Current monthly bill (£)</span>
+<input id="prc-bill" type="number" min="1" max="500" step="0.5" value="20" autocomplete="off">
+</label>
+<label class="prc-field" id="prc-fixed-wrap"><span>Annual fixed rise (£/month)</span>
+<input id="prc-fixed" type="number" min="0" max="50" step="0.1" value="2.50" autocomplete="off">
+</label>
+<label class="prc-field prc-hide" id="prc-cpi-wrap"><span>Inflation rate + 3.9% (% total)</span>
+<input id="prc-pct" type="number" min="0" max="30" step="0.1" value="6.4" autocomplete="off">
+</label>
+<label class="prc-field"><span>Months left in contract (0 to 24)</span>
+<input id="prc-months" type="number" min="0" max="24" step="1" value="6" autocomplete="off">
+</label>
+<label class="prc-field"><span>Target switch price (£/month)</span>
+<input id="prc-target" type="number" min="1" max="200" step="0.5" value="8" autocomplete="off">
+</label>
+</div>
+<div class="prc-out" aria-live="polite">
+<dl>
+<dt>Extra cost per month after rise</dt><dd id="prc-extra-mo">£2.50</dd>
+<dt>New monthly bill after rise</dt><dd id="prc-new-mo">£22.50</dd>
+<dt>Total extra over next 12 months</dt><dd id="prc-extra-yr">£30.00</dd>
+<dt>Extra over remaining contract term</dt><dd id="prc-extra-rem">£15.00</dd>
+<dt>Annual saving if you switch out of contract</dt><dd id="prc-save-yr">£174.00</dd>
+</dl>
+<p class="prc-verdict" id="prc-verdict"></p>
+<p class="prc-note" id="prc-note"></p>
+</div>
+<h3 style="font-size:16px;margin:0 0 6px">Live UK alternatives with no surprise inflation hikes</h3>
+<p class="prc-src" style="margin:0 0 8px">Checked 20 Dec 2026. We may earn a commission if you switch via these UK partner links at no extra cost to you.</p>
+<div class="prc-ctas">
+<div class="prc-cta-card"><div><strong>Asda Mobile SIM-Only</strong><span>30-day rolling SIM-only bundles on Vodafone's UK network with no long-term lock-in.</span></div><a class="btn" href="https://www.awin1.com/awclick.php?mid=6250&amp;id=1384599" rel="sponsored nofollow noopener" target="_blank" data-partner="asda-mobile-sim-only-awin">Check Asda Mobile</a></div>
+<div class="prc-cta-card"><div><strong>Carphone Warehouse SIM-Only</strong><span>Compare UK SIM-only deals across iD Mobile, Vodafone and Three.</span></div><a class="btn" href="https://www.awin1.com/cread.php?s=3590051&amp;v=2264&amp;q=485637&amp;r=1384599" rel="sponsored nofollow noopener" target="_blank" data-partner="carphone-warehouse-sim-only-awin">Compare SIM deals</a></div>
+<div class="prc-cta-card"><div><strong>Mozillion SIM-Only</strong><span>UK SIM-only plans running on EE's 5G network with clear upfront pricing.</span></div><a class="btn" href="https://www.awin1.com/awclick.php?mid=31539&amp;id=1384599" rel="sponsored nofollow noopener" target="_blank" data-partner="mozillion-sim-only-awin">View Mozillion</a></div>
+<div class="prc-cta-card"><div><strong>Hey!Broadband (Regional Full Fibre)</strong><span>Full-fibre broadband in parts of South East, Midlands and South West England.</span></div><a class="btn" href="https://www.awin1.com/cread.php?s=3862115&amp;v=51115&amp;q=512156&amp;r=1384599" rel="sponsored nofollow noopener" target="_blank" data-partner="hey-broadband-awin">Check postcode</a></div>
+</div>
+<p class="prc-src">Figures reflect Ofcom's 17 January 2025 pounds-and-pence rule and published UK provider spring 2027 rise schedules checked 20 December 2026. Social tariffs are exempt.</p>
+<script>
+(function(){
+var PROV={
+  mobile:[
+    ['EE SIM-Only / Airtime (+£2.50/mo from 31 Mar 2027)',2.50],
+    ['EE Handset Plan (+£4.00/mo from 31 Mar 2027)',4.00],
+    ['O2 Voice Airtime (+£2.50/mo from Apr 2027)',2.50],
+    ['Vodafone Pay Monthly (+£2.50/mo from 1 Apr 2027)',2.50],
+    ['Vodafone Basics (+£1.50/mo from 1 Apr 2027)',1.50],
+    ['Three 100GB+/Unlimited (+£2.30/mo from 1 Apr 2027)',2.30],
+    ['Three 5GB-99GB (+£1.90/mo from 1 Apr 2027)',1.90],
+    ['Three up to 4GB (+£1.80/mo from 1 Apr 2027)',1.80],
+    ['Custom mobile rise',null]
+  ],
+  broadband:[
+    ['BT Broadband (+£4.00/mo from 31 Mar 2027)',4.00],
+    ['EE Broadband (+£4.00/mo from 31 Mar 2027)',4.00],
+    ['Plusnet Broadband (+£4.00/mo from 31 Mar 2027)',4.00],
+    ['Virgin Media Broadband (+£4.00/mo from Apr 2027)',4.00],
+    ['TalkTalk Broadband (+£4.00/mo from Apr 2027)',4.00],
+    ['Vodafone Broadband (+£3.50/mo from 1 Apr 2027)',3.50],
+    ['Three 5G Home Broadband (+£3.50/mo from 1 Apr 2027)',3.50],
+    ['Custom broadband rise',null]
+  ]
+};
+var elSvc=document.getElementById('prc-svc');
+var elRule=document.getElementById('prc-rule');
+var elProv=document.getElementById('prc-prov');
+var elProvWrap=document.getElementById('prc-prov-wrap');
+var elBill=document.getElementById('prc-bill');
+var elFixed=document.getElementById('prc-fixed');
+var elFixedWrap=document.getElementById('prc-fixed-wrap');
+var elCpiWrap=document.getElementById('prc-cpi-wrap');
+var elPct=document.getElementById('prc-pct');
+var elMonths=document.getElementById('prc-months');
+var elTarget=document.getElementById('prc-target');
+function gbp(n){return '£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function loadProvs(){
+  var list=PROV[elSvc.value]||PROV.mobile;
+  elProv.innerHTML='';
+  for(var i=0;i<list.length;i++){
+    var o=document.createElement('option');
+    o.value=list[i][1]===null?'custom':String(list[i][1]);
+    o.textContent=list[i][0];
+    elProv.appendChild(o);
+  }
+  elFixed.value=list[0][1].toFixed(2);
+  if(elSvc.value==='broadband'){
+    if(parseFloat(elBill.value)===20)elBill.value='36';
+    if(parseFloat(elTarget.value)===8)elTarget.value='25';
+  }else{
+    if(parseFloat(elBill.value)===36)elBill.value='20';
+    if(parseFloat(elTarget.value)===25)elTarget.value='8';
+  }
+}
+function syncRule(){
+  var leg=elRule.value==='legacy';
+  elProvWrap.classList.toggle('prc-hide',leg);
+  elFixedWrap.classList.toggle('prc-hide',leg);
+  elCpiWrap.classList.toggle('prc-hide',!leg);
+}
+function calc(){
+  var bill=Math.max(0,parseFloat(elBill.value)||0);
+  var months=Math.max(0,Math.min(24,parseInt(elMonths.value,10)||0));
+  var target=Math.max(0,parseFloat(elTarget.value)||0);
+  var extraMo=0;
+  if(elRule.value==='legacy'){
+    var pct=Math.max(0,parseFloat(elPct.value)||0);
+    extraMo=bill*(pct/100);
+  }else{
+    extraMo=Math.max(0,parseFloat(elFixed.value)||0);
+  }
+  var newMo=bill+extraMo;
+  var extraYr=extraMo*12;
+  var extraRem=extraMo*months;
+  var saveYr=Math.max(0,(newMo-target)*12);
+  document.getElementById('prc-extra-mo').textContent=gbp(extraMo)+'/mo';
+  document.getElementById('prc-new-mo').textContent=gbp(newMo)+'/mo';
+  document.getElementById('prc-extra-yr').textContent=gbp(extraYr);
+  document.getElementById('prc-extra-rem').textContent=months===0?'£0.00 (out of contract)':gbp(extraRem)+' ('+months+' mo)';
+  document.getElementById('prc-save-yr').textContent=gbp(saveYr)+'/yr';
+  var v=document.getElementById('prc-verdict');
+  var n=document.getElementById('prc-note');
+  if(months===0){
+    v.textContent='You are out of contract now. Switching from '+gbp(newMo)+'/mo to a '+gbp(target)+'/mo deal saves '+gbp(saveYr)+' over 12 months.';
+    n.textContent='Use the One Touch Switch process (broadband) or text PAC to 65075 (mobile) to move without paying early exit fees.';
+  }else{
+    v.textContent='This rise adds '+gbp(extraYr)+' a year ('+gbp(extraRem)+' across your remaining '+months+' months).';
+    n.textContent='Once your minimum term ends in '+months+' months, moving from '+gbp(newMo)+'/mo to a '+gbp(target)+'/mo plan would cut your annual bill by '+gbp(saveYr)+'.';
+  }
+}
+elSvc.addEventListener('change',function(){loadProvs();calc();});
+elRule.addEventListener('change',function(){syncRule();calc();});
+elProv.addEventListener('change',function(){if(elProv.value!=='custom'){elFixed.value=parseFloat(elProv.value).toFixed(2);}calc();});
+[elBill,elFixed,elPct,elMonths,elTarget].forEach(function(x){x.addEventListener('input',calc);});
+loadProvs();syncRule();calc();
+})();
+</script>
+</section>"""
+
+
 def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     """Render a page that has rewritten structured content."""
     IS_EDITORIAL = not p.get('pros') and not p.get('cons') and not p.get('verdict', '').strip()
@@ -1758,6 +2031,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                     for f in p.get('key_facts', []))
     facts = f'<table class="facts"><tbody>{facts}</tbody></table>' if facts else ''
     calc = (PRICE_RISES_2027_CALC if p.get('slug') == 'uk-broadband-mobile-price-rises-2027'
+            else PRICE_RISE_SWITCH_CALC if p.get('slug') == 'uk-broadband-mobile-price-rise-calculator'
             else CASH_ISA_TAX_CALC if p.get('slug') == 'uk-cash-isa-vs-savings-tax-calculator' else '')
     secs = ''.join(f'<h2>{esc(s["heading"])}</h2>{s["html"]}' for s in p.get('sections', []))
     pros = ''.join(f'<li>{esc(x)}</li>' for x in p.get('pros', []))
@@ -1795,15 +2069,21 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                 f'target="_blank" data-partner="{esc(p.get("slug",""))}">{esc(btn)}</a></div>')
 
     if IS_EDITORIAL:
+        _meta_line = (
+            f'<div class="meta">Checked <time datetime="{esc(p.get("date", "2026-12-20"))}">20 Dec 2026</time> '
+            f'&middot; UK providers verified monthly &middot; <a href="#methodology">How we check</a></div>'
+            if p.get('slug') == 'uk-broadband-mobile-price-rise-calculator'
+            else f'<div class="meta">Last updated {checked}</div>'
+        )
         body = (f'<h1>{esc(p["title"])}</h1>'
-                f'<div class="meta">Last updated {checked}</div>'
-                + p.get('intro','') + facts + calc + secs + faq_html)
+                + _meta_line
+                + p.get('intro','') + calc + facts + secs + faq_html)
     else:
         body = (f'<h1>{esc(p["title"])}</h1>'
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
                 f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
                 f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
-                + disclosure_for(p) + p.get('intro','')
+                + disclosure_for(p) + p.get('intro','') + render_alt_table(p['slug'])
                 # FAQs sit BEFORE the verdict so the page closes on the verdict and
                 # its button. Questions are supporting detail; the verdict is the
                 # closing argument, and it should be the last thing read.
@@ -2195,7 +2475,7 @@ for p in posts:
                f'<div class="meta">Last updated {p["modified"]} &middot; '
                f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
                f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
-               + DISCLOSURE + body_html)
+               + DISCLOSURE + render_alt_table(p['slug']) + body_html)
     if extra_faqs:
         schema["@graph"].append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(f["q"]),
@@ -2578,7 +2858,7 @@ for parent in TOP:
         _before_related = cat_url(c) == '/category/insurance/uk-motorbike-insurance-providers/'
         body = (crumbs(cr) + f'<div class="layout cat-{c}"><main>'
                 f'<div class="hubhead">{cat_icon(c, 64, eager=True)}<h1>Compare {esc(catname[c])}</h1></div>'
-                + _head + DISCLOSURE + table
+                + _head + DISCLOSURE + render_alt_table(c) + table
                 + (guide_html(_g) if _g else '')
                 + (_hx if _before_related else '')
                 + sib_links
