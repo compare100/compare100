@@ -2024,6 +2024,256 @@ loadProvs();syncRule();calc();
 </section>"""
 
 
+# Interactive calculator for /uk-balance-transfer-calculator/ only.
+# Pure client-side UK credit card maths (no personal data, no credit check):
+# compares Minimum Payment Trap vs Fixed Monthly Payment vs 0% Balance Transfer,
+# plus transfer-fee break-even and day-one cross-link to bill-saving tools.
+BALANCE_TRANSFER_CALC = r"""<section class="btc" id="btc-calc" aria-labelledby="btc-title">
+<style>
+.btc{border:1px solid #e4e8ed;border-left:4px solid #1d4ed8;border-radius:10px;background:#f6f8fa;padding:18px 18px 16px;margin:8px 0 26px}
+.btc h2{font-size:20px;margin:0 0 8px;line-height:1.3}
+.btc p{margin:0 0 12px}
+.btc-lead,.btc-src{font-size:14.5px;color:#5b6875}
+.btc-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.btc-presets span{font-size:13.5px;font-weight:650;color:#16202c;margin-right:2px}
+.btc-chip{border:1px solid #cbd5e1;background:#fff;color:#16202c;border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:650;cursor:pointer;font-family:inherit;min-height:36px}
+.btc-chip:hover,.btc-chip.active{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+.btc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0 0 14px}
+.btc-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.btc-field span{font-size:13.5px;font-weight:650;color:#16202c}
+.btc input[type=number]{width:100%;padding:10px 12px;border:1px solid #e4e8ed;border-radius:8px;background:#fff;color:#16202c;font-size:15px;line-height:1.4;font-family:inherit;min-height:44px;box-sizing:border-box}
+.btc-trap{background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #dc2626;border-radius:8px;padding:12px 14px;margin:0 0 14px}
+.btc-trap strong{display:block;font-size:15.5px;color:#991b1b;margin:0 0 4px}
+.btc-trap p{margin:0;font-size:14px;color:#7f1d1d;line-height:1.45}
+.btc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+.btc-card{background:#fff;border:1px solid #e4e8ed;border-radius:8px;padding:13px 14px}
+.btc-card.best{border-color:#1d4ed8;box-shadow:0 0 0 1px #1d4ed8}
+.btc-card h3{font-size:14.5px;margin:0 0 8px;color:#16202c;line-height:1.3}
+.btc-card dl{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin:0}
+.btc-card dt{font-size:13px;color:#5b6875}
+.btc-card dd{margin:0;font-size:14.5px;font-weight:700;text-align:right;color:#16202c}
+.btc-summary{background:#fff;border:1px solid #e4e8ed;border-radius:8px;padding:13px 15px;margin:0 0 14px}
+.btc-verdict{margin:0 0 6px;font-size:15px;font-weight:650;color:#16202c;line-height:1.45}
+.btc-note{margin:0;font-size:14px;color:#5b6875;line-height:1.5}
+.btc-cross{background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:13px 15px;margin:0 0 12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.btc-cross strong{display:block;font-size:15px;color:#1e3a8a;margin:0 0 3px}
+.btc-cross span{display:block;font-size:13.5px;color:#1e40af;line-height:1.45}
+.btc-cross a.btn{display:inline-block;background:#1d4ed8;color:#fff;font-weight:700;padding:9px 14px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+.btc-cross a.btn:hover{background:#1739a8}
+@media(max-width:720px){.btc{padding:16px 14px}.btc-grid,.btc-cards{grid-template-columns:1fr}}
+</style>
+<h2 id="btc-title">UK Balance Transfer &amp; Minimum Payment Trap Calculator</h2>
+<p class="btc-lead">Enter your balance, APR and monthly payment to compare minimum payments, staying on your current card, and moving to a 0% balance transfer deal. Runs in your browser with no credit check.</p>
+<div class="btc-presets" role="group" aria-label="Quick balance presets">
+<span>Quick balance:</span>
+<button type="button" class="btc-chip" data-bal="1000">£1,000</button>
+<button type="button" class="btc-chip active" data-bal="2500">£2,500</button>
+<button type="button" class="btc-chip" data-bal="5000">£5,000</button>
+<button type="button" class="btc-chip" data-bal="10000">£10,000</button>
+</div>
+<div class="btc-grid">
+<label class="btc-field"><span>1. Credit card balance (£)</span>
+<input id="btc-bal" type="number" min="50" max="50000" step="50" value="2500" autocomplete="off">
+</label>
+<label class="btc-field"><span>2. Current card APR (%)</span>
+<input id="btc-apr" type="number" min="0" max="99.9" step="0.1" value="24.9" autocomplete="off">
+</label>
+<label class="btc-field"><span>3. Fixed monthly payment (£)</span>
+<input id="btc-pay" type="number" min="10" max="10000" step="5" value="150" autocomplete="off">
+</label>
+<label class="btc-field"><span>4. 0% transfer period (months)</span>
+<input id="btc-promo" type="number" min="1" max="40" step="1" value="24" autocomplete="off">
+</label>
+<label class="btc-field"><span>5. Balance transfer fee (%)</span>
+<input id="btc-fee" type="number" min="0" max="10" step="0.05" value="3.0" autocomplete="off">
+</label>
+<label class="btc-field"><span>6. Revert APR after 0% ends (%)</span>
+<input id="btc-revert" type="number" min="0" max="99.9" step="0.1" value="24.9" autocomplete="off">
+</label>
+</div>
+<div aria-live="polite">
+<div class="btc-trap" id="btc-trap">
+<strong id="btc-trap-head">Minimum payment trap</strong>
+<p id="btc-trap-body"></p>
+</div>
+<div class="btc-cards">
+<div class="btc-card">
+<h3>1. Minimum payments only</h3>
+<dl>
+<dt>Time to clear</dt><dd id="btc-min-time"></dd>
+<dt>Total interest</dt><dd id="btc-min-int"></dd>
+<dt>Total repaid</dt><dd id="btc-min-tot"></dd>
+</dl>
+</div>
+<div class="btc-card">
+<h3>2. Current card (fixed payment)</h3>
+<dl>
+<dt>Time to clear</dt><dd id="btc-cur-time"></dd>
+<dt>Total interest</dt><dd id="btc-cur-int"></dd>
+<dt>Total repaid</dt><dd id="btc-cur-tot"></dd>
+</dl>
+</div>
+<div class="btc-card best">
+<h3>3. 0% balance transfer</h3>
+<dl>
+<dt>Transfer fee</dt><dd id="btc-bt-fee"></dd>
+<dt>Interest after 0%</dt><dd id="btc-bt-int"></dd>
+<dt>Time to clear</dt><dd id="btc-bt-time"></dd>
+<dt>Total cost (fee + int.)</dt><dd id="btc-bt-cost"></dd>
+</dl>
+</div>
+</div>
+<div class="btc-summary">
+<p class="btc-verdict" id="btc-verdict"></p>
+<p class="btc-note" id="btc-breakeven"></p>
+</div>
+</div>
+<div class="btc-cross">
+<div>
+<strong>Free up £20 to £40 a month to clear your card faster</strong>
+<span id="btc-boost-copy">Cutting an out-of-contract broadband or mobile bill and adding £30/month to your card repayment clears debt months sooner.</span>
+</div>
+<a class="btn" href="/uk-broadband-mobile-price-rise-calculator/">Check bill savings</a>
+</div>
+<p class="btc-src">Maths uses effective monthly interest (1 + APR)^(1/12) - 1 and a standard UK minimum payment rule (higher of 1% of balance plus monthly interest, or £25). Pure illustration, not financial advice.</p>
+<script>
+(function(){
+var elBal=document.getElementById('btc-bal');
+var elApr=document.getElementById('btc-apr');
+var elPay=document.getElementById('btc-pay');
+var elPromo=document.getElementById('btc-promo');
+var elFee=document.getElementById('btc-fee');
+var elRevert=document.getElementById('btc-revert');
+var chips=document.querySelectorAll('.btc-chip');
+
+function gbp(n){return '£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function gbp0(n){return '£'+Math.round(n).toLocaleString('en-GB');}
+function fmtMo(m){
+  if(m===null)return 'Never clears';
+  var y=Math.floor(m/12),r=m%12;
+  if(y===0)return r+(r===1?' month':' months');
+  if(r===0)return y+(y===1?' year':' years');
+  return y+'y '+r+'m';
+}
+function monthlyRate(apr){return apr<=0?0:Math.pow(1+apr/100,1/12)-1;}
+
+function simMin(bal,apr){
+  var b=bal,r=monthlyRate(apr),totInt=0,m=0;
+  while(b>0.005&&m<1200){
+    var interest=b*r;
+    var minPay=Math.max(25,b*0.01+interest);
+    var pay=Math.min(b+interest,minPay);
+    b=b+interest-pay;
+    totInt+=interest;
+    m++;
+  }
+  return {months:m>=1200?null:m,interest:totInt,total:bal+totInt};
+}
+
+function simFixed(bal,apr,pay){
+  var b=bal,r=monthlyRate(apr),totInt=0,m=0;
+  if(b*r>=pay&&r>0)return {months:null,interest:null,total:null};
+  while(b>0.005&&m<1200){
+    var interest=b*r;
+    var p=Math.min(b+interest,pay);
+    b=b+interest-p;
+    totInt+=interest;
+    m++;
+  }
+  return {months:m>=1200?null:m,interest:totInt,total:bal+totInt};
+}
+
+function simBT(bal,feePct,promoMo,revertApr,pay){
+  var fee=bal*(feePct/100);
+  var b=bal+fee,r=monthlyRate(revertApr),totInt=0,m=0;
+  while(b>0.005&&m<1200){
+    var interest=m<promoMo?0:b*r;
+    if(m>=promoMo&&interest>=pay&&r>0)return {fee:fee,months:null,interest:null,cost:null};
+    var p=Math.min(b+interest,pay);
+    b=b+interest-p;
+    totInt+=interest;
+    m++;
+  }
+  return {fee:fee,months:m>=1200?null:m,interest:totInt,cost:fee+totInt};
+}
+
+function calc(){
+  var bal=Math.max(50,parseFloat(elBal.value)||0);
+  var apr=Math.max(0,parseFloat(elApr.value)||0);
+  var pay=Math.max(10,parseFloat(elPay.value)||0);
+  var promo=Math.max(1,Math.min(40,Math.round(parseFloat(elPromo.value)||1)));
+  var feePct=Math.max(0,parseFloat(elFee.value)||0);
+  var revert=Math.max(0,parseFloat(elRevert.value)||0);
+
+  chips.forEach(function(c){c.classList.toggle('active',parseFloat(c.getAttribute('data-bal'))===bal);});
+
+  var minR=simMin(bal,apr);
+  var curR=simFixed(bal,apr,pay);
+  var btR=simBT(bal,feePct,promo,revert,pay);
+  var clearInPromo=(bal+btR.fee)/promo;
+
+  document.getElementById('btc-min-time').textContent=fmtMo(minR.months);
+  document.getElementById('btc-min-int').textContent=minR.months===null?'Over 100 yrs':gbp(minR.interest);
+  document.getElementById('btc-min-tot').textContent=minR.months===null?'Never clears':gbp(minR.total);
+
+  document.getElementById('btc-cur-time').textContent=fmtMo(curR.months);
+  document.getElementById('btc-cur-int').textContent=curR.interest===null?'Payment too low':gbp(curR.interest);
+  document.getElementById('btc-cur-tot').textContent=curR.total===null?'Never clears':gbp(curR.total);
+
+  document.getElementById('btc-bt-fee').textContent=gbp(btR.fee);
+  document.getElementById('btc-bt-int').textContent=btR.interest===null?'Payment too low':gbp(btR.interest);
+  document.getElementById('btc-bt-time').textContent=fmtMo(btR.months);
+  document.getElementById('btc-bt-cost').textContent=btR.cost===null?'Never clears':gbp(btR.cost);
+
+  document.getElementById('btc-trap-head').textContent='Minimum payment trap: '+gbp0(minR.interest)+' in interest over '+fmtMo(minR.months);
+  document.getElementById('btc-trap-body').textContent='Paying only a typical UK minimum (1% of balance plus interest, £25 floor) on '+gbp0(bal)+' at '+apr.toFixed(1)+'% APR keeps you in debt for '+fmtMo(minR.months)+' and costs '+gbp(minR.interest)+' in interest alone.';
+
+  var v=document.getElementById('btc-verdict');
+  var be=document.getElementById('btc-breakeven');
+  if(curR.interest===null){
+    v.textContent='Your '+gbp(pay)+'/month payment does not cover monthly interest ('+gbp(bal*monthlyRate(apr))+') on your current card. Moving to 0% or raising your payment is essential.';
+  }else if(btR.cost===null){
+    v.textContent='After the '+promo+'-month 0% period ends, '+gbp(pay)+'/month will not cover revert interest. To clear the full balance inside 0%, pay '+gbp(clearInPromo)+'/month.';
+  }else{
+    var saveVsCur=curR.interest-btR.cost;
+    var saveVsMin=minR.interest-btR.cost;
+    if(saveVsCur>0){
+      v.textContent='A 0% transfer saves '+gbp(saveVsCur)+' versus staying on your current card at '+gbp(pay)+'/month (and '+gbp(saveVsMin)+' versus minimum payments). Pay '+gbp(clearInPromo)+'/month to clear it completely before 0% ends.';
+    }else{
+      v.textContent='At '+gbp(pay)+'/month, the '+gbp(btR.fee)+' transfer fee costs '+gbp(Math.abs(saveVsCur))+' more than staying put. Look for a 0%-fee balance transfer card or keep paying down your current card.';
+    }
+  }
+
+  var curMoInt=bal*monthlyRate(apr);
+  if(feePct>0&&curMoInt>0){
+    var eqMo=btR.fee/curMoInt;
+    be.textContent='Fee break-even: a '+feePct.toFixed(2)+'% fee ('+gbp(btR.fee)+') equals about '+eqMo.toFixed(1)+' months of interest on your current card. If you can clear '+gbp0(bal)+' within a shorter 0%-fee card window, a 0%-fee card is cheaper.';
+  }else if(feePct===0){
+    be.textContent='With a 0% transfer fee, every pound of your monthly payment reduces the debt from month one. Set a direct debit of '+gbp(clearInPromo)+'/month to finish inside '+promo+' months.';
+  }else{
+    be.textContent='Set a fixed monthly direct debit of '+gbp(clearInPromo)+' to clear the full balance inside the '+promo+'-month 0% period.';
+  }
+
+  var boost=simFixed(bal,apr,pay+30);
+  var boostEl=document.getElementById('btc-boost-copy');
+  if(curR.months!==null&&boost.months!==null&&curR.months>boost.months){
+    boostEl.textContent='Adding £30/month from a cheaper broadband or mobile deal cuts '+fmtMo(curR.months-boost.months)+' off your current card and saves '+gbp(curR.interest-boost.interest)+' in interest.';
+  }
+}
+
+chips.forEach(function(c){
+  c.addEventListener('click',function(){
+    elBal.value=c.getAttribute('data-bal');
+    calc();
+  });
+});
+[elBal,elApr,elPay,elPromo,elFee,elRevert].forEach(function(x){x.addEventListener('input',calc);});
+calc();
+})();
+</script>
+</section>"""
+
+
 def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     """Render a page that has rewritten structured content."""
     IS_EDITORIAL = not p.get('pros') and not p.get('cons') and not p.get('verdict', '').strip()
@@ -2032,7 +2282,8 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     facts = f'<table class="facts"><tbody>{facts}</tbody></table>' if facts else ''
     calc = (PRICE_RISES_2027_CALC if p.get('slug') == 'uk-broadband-mobile-price-rises-2027'
             else PRICE_RISE_SWITCH_CALC if p.get('slug') == 'uk-broadband-mobile-price-rise-calculator'
-            else CASH_ISA_TAX_CALC if p.get('slug') == 'uk-cash-isa-vs-savings-tax-calculator' else '')
+            else CASH_ISA_TAX_CALC if p.get('slug') == 'uk-cash-isa-vs-savings-tax-calculator'
+            else BALANCE_TRANSFER_CALC if p.get('slug') == 'uk-balance-transfer-calculator' else '')
     secs = ''.join(f'<h2>{esc(s["heading"])}</h2>{s["html"]}' for s in p.get('sections', []))
     pros = ''.join(f'<li>{esc(x)}</li>' for x in p.get('pros', []))
     cons = ''.join(f'<li>{esc(x)}</li>' for x in p.get('cons', []))
@@ -2073,6 +2324,9 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
             f'<div class="meta">Checked <time datetime="{esc(p.get("date", "2026-12-20"))}">20 Dec 2026</time> '
             f'&middot; UK providers verified monthly &middot; <a href="#methodology">How we check</a></div>'
             if p.get('slug') == 'uk-broadband-mobile-price-rise-calculator'
+            else (f'<div class="meta">Checked <time datetime="{esc(p.get("date", "2026-12-21"))}">21 Dec 2026</time> '
+                  f'&middot; Pure UK maths, no credit check &middot; <a href="#how-we-calculate">How we calculate</a></div>')
+            if p.get('slug') == 'uk-balance-transfer-calculator'
             else f'<div class="meta">Last updated {checked}</div>'
         )
         body = (f'<h1>{esc(p["title"])}</h1>'
