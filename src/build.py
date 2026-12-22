@@ -1102,13 +1102,6 @@ CLARITY = """<script type="text/javascript">
 ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7709487088508508"
      crossorigin="anonymous"></script>"""
 
-# CLOUDFLARE WEB ANALYTICS. Official snippet issued for compare100.com.
-# Stored exactly as Cloudflare published it, including the comment markers and
-# the single-quoted attributes. shell() is an f-string, so this stays a plain
-# literal and is interpolated as {CF_BEACON}: the token JSON is full of braces.
-# Placed immediately before </body> so every generated page carries it.
-CF_BEACON = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9e867b9e481d48cd95020aae7f4d8461"}'></script><!-- End Cloudflare Web Analytics -->"""
-
 # First-party outbound affiliate click beacon. Kept out of <head> and stored as
 # a plain literal because shell() is an f-string. The listener never calls
 # preventDefault, never rewrites href, and never blocks the outbound navigation.
@@ -1193,7 +1186,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <p>We are paid commission by providers when a reader takes out a product through our links. It costs you nothing extra and it does not affect the order providers are listed in. We do not cover the whole of the market. Rates, cover levels and terms change without notice. Each page shows the date its figures were last checked, and you should confirm them with the provider before applying.</p>
 <p>Site run by Andrew King. &copy; {datetime.now().year} Compare100.com</p>
 </div>
-</div></footer>{CLICK}{CF_BEACON}</body></html>"""
+</div></footer>{CLICK}</body></html>"""
 
 DISCLOSURE = '<p class="disc"><strong>Affiliate disclosure:</strong> we may earn a commission if you take out a product through links on this page. It costs you nothing extra and does not influence how providers are listed.</p>'
 
