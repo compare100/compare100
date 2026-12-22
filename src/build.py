@@ -1950,6 +1950,137 @@ ABOVE_FOLD_ALTERNATIVES = {
     },
 }
 
+# Batch 2 (22 Dec 2026): Shopping, Telecoms/Mobile & Travel unmonetised pages
+# mapped to verified live commercial UK partners (Awin, Partnerize, Amazon UK).
+TV_ROWS = [
+    ('LG UK Televisions', 'Direct UK OLED, QNED and 4K TV deals from LG UK.', 'Direct UK store', 'https://lgelec.prf.hn/click/camref:1011l5haSW/creativeref:1101l81587', 'lg-uk-televisions-partnerize', 'View LG TVs'),
+    ('Amazon UK Televisions', 'Wide UK range of 4K, QLED and OLED TVs with Prime delivery.', 'UK range & delivery', 'https://amzn.to/42B1OpV', 'amazon-uk-televisions-assoc', 'Shop Amazon TVs'),
+]
+COMPUTER_ROWS = [
+    ('Amazon UK Computers', 'Laptops, desktops, monitors and UK PC accessories.', 'UK range & delivery', 'https://amzn.to/44gyiXM', 'amazon-uk-computers-assoc', 'Shop computers'),
+]
+GAMING_ROWS = [
+    ('Amazon UK Gaming', 'Consoles, headsets, controllers and PC gaming accessories.', 'UK range & delivery', 'https://amzn.to/3GvGnxO', 'amazon-uk-gaming-assoc', 'Shop gaming'),
+    ('Game Over Bean Bags', 'UK gaming seating designed for console and PC setups.', 'UK gaming seating', 'https://www.awin1.com/cread.php?s=3242771&v=37282&q=447932&r=1384599', 'game-over-bean-bags-awin', 'View seating'),
+]
+PHONE_ROWS = [
+    ('Carphone Warehouse Phones', 'UK handset deals and upgrades across major networks.', 'UK handset deals', 'https://www.awin1.com/cread.php?s=4032071&v=2264&q=528999&r=1384599', 'carphone-warehouse-phones-awin', 'Compare phones'),
+    ('Mozillion', 'Buy and sell new or second-hand UK phones, plus SIM plans.', 'Buy/sell & SIMs', 'https://www.awin1.com/awclick.php?mid=31539&id=1384599', 'mozillion-awin', 'Check Mozillion'),
+    ('Asda Mobile', 'UK SIM-only and pay-as-you-go mobile plans.', 'SIM-only & PAYG', 'https://www.awin1.com/awclick.php?mid=6250&id=1384599', 'asda-mobile-awin', 'View SIM plans'),
+]
+CONTRACT_ROWS = [
+    ('Carphone Warehouse Contracts', 'Compare UK pay-monthly phone contracts and SIM-only plans.', 'UK contracts & SIMs', 'https://www.awin1.com/cread.php?s=3590051&v=2264&q=485637&r=1384599', 'carphone-warehouse-contracts-awin', 'Compare deals'),
+    ('Mozillion', 'Buy and sell new or second-hand UK phones, plus SIM plans.', 'Buy/sell & SIMs', 'https://www.awin1.com/awclick.php?mid=31539&id=1384599', 'mozillion-awin', 'Check Mozillion'),
+    ('Asda Mobile', 'UK SIM-only and pay-as-you-go mobile plans.', 'SIM-only & PAYG', 'https://www.awin1.com/awclick.php?mid=6250&id=1384599', 'asda-mobile-awin', 'View SIM plans'),
+]
+FASHION_ROWS = [
+    ('Amazon UK Women\'s Fashion', 'UK clothing, footwear and everyday essentials with Prime delivery.', 'UK range & delivery', 'https://amzn.to/4jBQdwI', 'amazon-uk-womens-fashion-assoc', 'Shop fashion'),
+]
+BOATING_ROWS = [
+    ('SamBoat UK', 'Boat rental and yacht, catamaran or motorboat holiday bookings.', 'UK & Europe boats', 'https://www.awin1.com/cread.php?s=3209902&v=32677&q=444285&r=1384599', 'samboat-uk-awin', 'Browse boats'),
+]
+
+ABOVE_FOLD_ALTERNATIVES.update({
+    'currys-televisions': {
+        'heading': 'Compare live UK TV retailers',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Currys. We may earn a commission from these live UK TV partners at no extra cost to you.',
+        'rows': TV_ROWS,
+    },
+    'ao-com-televisions': {
+        'heading': 'Compare live UK TV retailers',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with AO.com. We may earn a commission from these live UK TV partners at no extra cost to you.',
+        'rows': TV_ROWS,
+    },
+    'argos-televisions': {
+        'heading': 'Compare live UK TV retailers',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Argos. We may earn a commission from these live UK TV partners at no extra cost to you.',
+        'rows': TV_ROWS,
+    },
+    'samsung-uk-televisions': {
+        'heading': 'Compare live UK TV retailers',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Samsung UK direct. We may earn a commission from these live UK TV partners at no extra cost to you.',
+        'rows': TV_ROWS,
+    },
+    'lenovo-uk-computers': {
+        'heading': 'Compare a live UK computer retailer',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Lenovo UK direct. We may earn a commission from this live UK partner at no extra cost to you.',
+        'rows': COMPUTER_ROWS,
+    },
+    'ao-com-computers': {
+        'heading': 'Compare a live UK computer retailer',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with AO.com. We may earn a commission from this live UK partner at no extra cost to you.',
+        'rows': COMPUTER_ROWS,
+    },
+    'dell-uk-computers': {
+        'heading': 'Compare a live UK computer retailer',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Dell UK direct. We may earn a commission from this live UK partner at no extra cost to you.',
+        'rows': COMPUTER_ROWS,
+    },
+    'currys-gaming-and-accessories': {
+        'heading': 'Compare live UK gaming retailers',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Currys. We may earn a commission from these live UK gaming partners at no extra cost to you.',
+        'rows': GAMING_ROWS,
+    },
+    'argos-gaming-and-accessories': {
+        'heading': 'Compare live UK gaming retailers',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Argos. We may earn a commission from these live UK gaming partners at no extra cost to you.',
+        'rows': GAMING_ROWS,
+    },
+    'o2-recycle-your-phone': {
+        'heading': 'Compare live UK phone buy, sell and upgrade partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with O2 Recycle. We may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': [
+            ('Mozillion', 'Buy and sell new or second-hand UK phones, plus SIM plans.', 'Buy & sell phones', 'https://www.awin1.com/awclick.php?mid=31539&id=1384599', 'mozillion-awin', 'Sell or buy'),
+            ('Carphone Warehouse Phones', 'UK handset deals and upgrades across major networks.', 'UK handset upgrades', 'https://www.awin1.com/cread.php?s=4032071&v=2264&q=528999&r=1384599', 'carphone-warehouse-phones-awin', 'Compare phones'),
+        ],
+    },
+    'ee-new-phone-contract': {
+        'heading': 'Compare live UK mobile contract and SIM-only partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with EE direct. We may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': CONTRACT_ROWS,
+    },
+    'affordable-mobiles-no-contract-phones': {
+        'heading': 'Compare live UK handset and SIM-only partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Affordable Mobiles. We may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': PHONE_ROWS,
+    },
+    'samsung-no-contract-phones': {
+        'heading': 'Compare live UK handset and SIM-only partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Samsung UK direct. We may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': PHONE_ROWS,
+    },
+    'currys-no-contract-phones': {
+        'heading': 'Compare live UK handset and SIM-only partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Currys. We may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': PHONE_ROWS,
+    },
+    'ao-com-no-contract-phones': {
+        'heading': 'Compare live UK handset and SIM-only partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with AO.com. We may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': PHONE_ROWS,
+    },
+    'missguided-womens-fashion': {
+        'heading': 'Compare a live UK women\'s fashion retailer',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Missguided. We may earn a commission from this live UK partner at no extra cost to you.',
+        'rows': FASHION_ROWS,
+    },
+    'boohoo-womens-fashion': {
+        'heading': 'Compare a live UK women\'s fashion retailer',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with boohoo. We may earn a commission from this live UK partner at no extra cost to you.',
+        'rows': FASHION_ROWS,
+    },
+    'le-boat-uk-boating-holidays': {
+        'heading': 'Compare a live boat rental partner',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Le Boat. We may earn a commission from this live partner at no extra cost to you.',
+        'rows': BOATING_ROWS,
+    },
+    'black-prince-holidays-uk-boating-holidays': {
+        'heading': 'Compare a live boat rental partner',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Black Prince Holidays. We may earn a commission from this live partner at no extra cost to you.',
+        'rows': BOATING_ROWS,
+    },
+})
+
 def render_alt_table(key):
     cfg = ABOVE_FOLD_ALTERNATIVES.get(key)
     if not cfg:
