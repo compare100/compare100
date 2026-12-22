@@ -1800,6 +1800,120 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Tyres.net UK', 'Compare budget, mid-range and premium car tyres online with UK delivery.', 'Online UK tyres', 'https://www.awin1.com/cread.php?s=3743866&v=12715&q=501196&r=1384599', 'tyres-net', 'Compare tyres'),
         ],
     },
+    'black-circles-tyres': {
+        'heading': 'Compare a live UK online tyre alternative',
+        'note': 'Checked 22 Dec 2026. Blackcircles has no active affiliate programme with us, so here is a live UK tyre partner we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Tyres.net UK', 'Compare budget, mid-range and premium car tyres online with UK delivery.', 'Online UK tyres', 'https://www.awin1.com/cread.php?s=3743866&v=12715&q=501196&r=1384599', 'tyres-net', 'Compare tyres'),
+        ],
+    },
+    'kwik-fit-tyres': {
+        'heading': 'Compare a live UK online tyre alternative',
+        'note': 'Checked 22 Dec 2026. Kwik Fit has no active affiliate programme with us, so here is a live UK tyre partner we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Tyres.net UK', 'Compare budget, mid-range and premium car tyres online with UK delivery.', 'Online UK tyres', 'https://www.awin1.com/cread.php?s=3743866&v=12715&q=501196&r=1384599', 'tyres-net', 'Compare tyres'),
+        ],
+    },
+    'cazoo-cars-for-sale': {
+        'heading': 'Compare UK car insurance and breakdown cover before you buy',
+        'note': 'Checked 22 Dec 2026. Cazoo has no active affiliate programme with us, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('MyMoneyComparison Breakdown', 'Compare UK roadside, home start and national recovery policies.', 'UK breakdown quotes', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'carwow-cars-for-sale': {
+        'heading': 'Compare UK car insurance and breakdown cover before you buy',
+        'note': 'Checked 22 Dec 2026. Carwow has no active affiliate programme with us, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('MyMoneyComparison Breakdown', 'Compare UK roadside, home start and national recovery policies.', 'UK breakdown quotes', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'direct-line-car-insurance-review': {
+        'heading': 'Compare live UK car insurance alternatives',
+        'note': 'Checked 22 Dec 2026. Direct Line has no active affiliate programme with us, so these are live UK car insurance partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('MyMoneyComparison Breakdown', 'Compare UK roadside, home start and national recovery policies.', 'UK breakdown quotes', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'hastings-direct-car-insurance-review': {
+        'heading': 'Compare live UK car insurance alternatives',
+        'note': 'Checked 22 Dec 2026. Hastings Direct has no active affiliate programme with us, so these are live UK car insurance partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+        ],
+    },
+    'aviva-travel-insurance-review': {
+        'heading': 'Compare live UK travel insurance alternatives',
+        'note': 'Checked 22 Dec 2026. Aviva has no active affiliate programme with us, so these are live UK travel insurance partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Medical Travel Compared', 'Compare UK travel insurance quotes, including pre-existing medical conditions.', 'Medical & standard', 'https://www.awin1.com/cread.php?awinmid=23958&awinaffid=1384599', 'medical-travel-compared', 'Compare quotes'),
+            ('Coverwise.co.uk', 'Single-trip and annual multi-trip UK travel cover with optional extras.', 'Single & annual', 'https://www.awin1.com/cread.php?s=262777&v=3622&q=125415&r=1384599', 'coverwise-travel-insurance', 'Check Coverwise'),
+        ],
+    },
+    'lv-home-insurance-review': {
+        'heading': 'Compare a live UK home insurance alternative',
+        'note': 'Checked 22 Dec 2026. LV= has no active affiliate programme with us, so here is a live UK home insurance partner we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Admiral Home Insurance', 'Buildings, contents and combined UK home cover with multi-policy options.', 'UK home cover', 'https://prf.hn/l/BJGA2ko/', 'admiral-home-insurance-review', 'Get a quote'),
+        ],
+    },
+    'john-lewis-home-insurance-review': {
+        'heading': 'Compare a live UK home insurance alternative',
+        'note': 'Checked 22 Dec 2026. John Lewis Finance has no active affiliate programme with us, so here is a live UK home insurance partner we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Admiral Home Insurance', 'Buildings, contents and combined UK home cover with multi-policy options.', 'UK home cover', 'https://prf.hn/l/BJGA2ko/', 'admiral-home-insurance-review', 'Get a quote'),
+        ],
+    },
+    'rac-vehicle-inspections': {
+        'heading': 'Compare UK breakdown and car insurance before you buy',
+        'note': 'Checked 22 Dec 2026. RAC has no active affiliate programme with us, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QDOS Breakdown', 'UK breakdown cover for roadside assistance, national recovery and home start.', 'UK breakdown cover', 'https://www.awin1.com/awclick.php?mid=5441&id=1384599', 'qdos-breakdown-awin', 'Check QDOS'),
+            ('MyMoneyComparison Breakdown', 'Compare UK breakdown policies side by side.', 'Compare policies', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers for your next car.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+        ],
+    },
+    'start-rescue-breakdown-insurance-review': {
+        'heading': 'Compare live UK breakdown cover alternatives',
+        'note': 'Checked 22 Dec 2026. Start Rescue has no active affiliate programme with us, so these are live UK breakdown partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QDOS Breakdown', 'UK breakdown cover for roadside assistance, national recovery and home start.', 'UK breakdown cover', 'https://www.awin1.com/awclick.php?mid=5441&id=1384599', 'qdos-breakdown-awin', 'Check QDOS'),
+            ('MyMoneyComparison Breakdown', 'Compare UK breakdown policies side by side.', 'Compare policies', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'mr-clutch-servicing': {
+        'heading': 'Compare live UK car servicing and parts alternatives',
+        'note': 'Checked 22 Dec 2026. Mr Clutch has no active affiliate programme with us, so these are live UK partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Book My Garage', 'Compare instant MOT and car service prices across 9,000+ UK garages.', '9,000+ UK garages', 'https://www.awin1.com/awclick.php?mid=68338&id=1384599', 'book-my-garage-awin', 'Compare garages'),
+            ('AUTODOC UK', 'Service kits, oil filters, brake pads and OEM parts delivered across the UK.', 'UK car parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5509178&wgcampaignid=122991&js=0', 'autodoc', 'Shop car parts'),
+            ('BuyCarParts UK', 'Replacement service parts and filters for UK makes and models.', 'UK service parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5514058&wgcampaignid=122991&js=0', 'buycarparts', 'Check parts'),
+        ],
+    },
+    'formula-one-autocentres-servicing': {
+        'heading': 'Compare live UK car servicing and parts alternatives',
+        'note': 'Checked 22 Dec 2026. Formula One Autocentres has no active affiliate programme with us, so these are live UK partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Book My Garage', 'Compare instant MOT and car service prices across 9,000+ UK garages.', '9,000+ UK garages', 'https://www.awin1.com/awclick.php?mid=68338&id=1384599', 'book-my-garage-awin', 'Compare garages'),
+            ('AUTODOC UK', 'Service kits, oil filters, brake pads and OEM parts delivered across the UK.', 'UK car parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5509178&wgcampaignid=122991&js=0', 'autodoc', 'Shop car parts'),
+            ('BuyCarParts UK', 'Replacement service parts and filters for UK makes and models.', 'UK service parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5514058&wgcampaignid=122991&js=0', 'buycarparts', 'Check parts'),
+        ],
+    },
+    'british-gas-plumbing-insurance': {
+        'heading': 'Compare live UK plumbing and boiler cover alternatives',
+        'note': 'Checked 22 Dec 2026. British Gas has no active affiliate programme with us, so these are live UK home emergency partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Smart Cover', 'UK boiler, heating, plumbing and home emergency insurance plans.', 'Home emergency', 'https://www.awin1.com/cread.php?s=3049408&v=25007&q=428988&r=1384599', 'smart-cover-plumbing-insurance', 'Check Smart Cover'),
+            ('YourRepair', 'UK boiler, plumbing and appliance cover plans with nationwide engineers.', 'Boiler & plumbing', 'https://www.awin1.com/cread.php?awinmid=12343&awinaffid=1384599', 'yourrepair', 'Check YourRepair'),
+        ],
+    },
     'satellite-internet': {
         'heading': 'Compare a live UK full-fibre broadband alternative (regional)',
         'note': 'Checked 20 Dec 2026. If your postcode can get full fibre, it is usually cheaper than satellite. We may earn a commission at no extra cost to you.',
