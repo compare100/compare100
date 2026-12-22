@@ -1921,6 +1921,33 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Hey!Broadband', 'Regional full-fibre broadband across parts of South East, Midlands and South West England.', 'Regional full fibre', 'https://www.awin1.com/cread.php?s=3862115&v=51115&q=512156&r=1384599', 'hey-broadband-awin', 'Check postcode'),
         ],
     },
+    'holiday-extras-airport-parking': {
+        'heading': 'Compare live UK airport parking partners',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Holiday Extras direct. Purple Parking is owned by Holiday Extras Limited, and we may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': [
+            ('Purple Parking', 'Owned by Holiday Extras Limited. Covers 31 UK airports and ports, including Gatwick and Heathrow park and ride.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+            ('Park and Go Airport Parking', 'Booking agency covering over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
+            ('Ace Airport Parking', 'Meet and Greet, Park and Ride and Business parking at Heathrow, Gatwick, Birmingham, Luton and Stansted.', '5 major UK airports', 'https://assets.ikhnaie.link/click.html?wgcampaignid=122991&wgprogramid=310404&wgtarget=https%3A%2F%2Fwww.aceairportparking.co.uk%2F', 'ace-airport-parking-webgains', 'Get a quote'),
+        ],
+    },
+    'aph-airport-parking': {
+        'heading': 'Compare live UK airport parking alternatives',
+        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with APH. We may earn a commission if you book through these live UK airport parking partners at no extra cost to you.',
+        'rows': [
+            ('Ace Airport Parking', 'Meet and Greet, Park and Ride and Business parking at Heathrow, Gatwick, Birmingham, Luton and Stansted.', '5 major UK airports', 'https://assets.ikhnaie.link/click.html?wgcampaignid=122991&wgprogramid=310404&wgtarget=https%3A%2F%2Fwww.aceairportparking.co.uk%2F', 'ace-airport-parking-webgains', 'Get a quote'),
+            ('Park and Go Airport Parking', 'Booking agency covering over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
+            ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+        ],
+    },
+    'best-uk-airport-parking-deals': {
+        'heading': 'Live UK airport parking booking partners',
+        'note': 'Checked 22 Dec 2026. We may earn a commission if you book through these live UK partners at no extra cost to you.',
+        'rows': [
+            ('Ace Airport Parking', 'Meet and Greet, Park and Ride and Business parking at Heathrow, Gatwick, Birmingham, Luton and Stansted.', '5 major UK airports', 'https://assets.ikhnaie.link/click.html?wgcampaignid=122991&wgprogramid=310404&wgtarget=https%3A%2F%2Fwww.aceairportparking.co.uk%2F', 'ace-airport-parking-webgains', 'Get a quote'),
+            ('Park and Go Airport Parking', 'Booking agency covering over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
+            ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+        ],
+    },
 }
 
 def render_alt_table(key):
