@@ -1,6 +1,6 @@
 {
   "lane": "money",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "sources": [
     {
       "id": "boe-bank-rate",
@@ -135,6 +135,95 @@
       "url": "https://www.fscs.org.uk/what-we-cover/banks-building-societies-credit-unions/deposit-limit/",
       "expected_patterns": [
         "120,000"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "santander-personal-loan",
+      "slugs": [
+        "santander-personal-loan"
+      ],
+      "provider": "Santander",
+      "url": "https://www.santander.co.uk/personal/loans",
+      "expected_patterns": [
+        "6.8%"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "barclays-personal-loan",
+      "slugs": [
+        "barclays-personal-loan"
+      ],
+      "provider": "Barclays",
+      "url": "https://www.barclays.co.uk/loans/personal/",
+      "expected_patterns": [
+        "7.05%"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "natwest-personal-loan",
+      "slugs": [
+        "natwest-personal-loan"
+      ],
+      "provider": "NatWest",
+      "url": "https://www.natwest.com/loans.html",
+      "expected_patterns": [
+        "7.3%"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "aviva-pension",
+      "slugs": [
+        "aviva-pension"
+      ],
+      "provider": "Aviva",
+      "url": "https://www.aviva.co.uk/retirement/aviva-pension/",
+      "expected_patterns": [
+        "0.25%",
+        "0.15%"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "pensionbee-pension",
+      "slugs": [
+        "pensionbee-pension"
+      ],
+      "provider": "PensionBee",
+      "url": "https://www.pensionbee.com/uk/fees",
+      "expected_patterns": [
+        "0.50%",
+        "0.95%"
+      ],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "first-direct-1st-account",
+      "slugs": [
+        "first-direct-1st-account"
+      ],
+      "provider": "first direct",
+      "url": "https://www.firstdirect.com/banking/current-account/",
+      "expected_patterns": [
+        "7.00%"
+      ],
+      "forbidden_patterns": [
+        "\u00a3210"
+      ]
+    },
+    {
+      "id": "nationwide-flexdirect-account",
+      "slugs": [
+        "nationwide-flexdirect-account"
+      ],
+      "provider": "Nationwide",
+      "url": "https://www.nationwide.co.uk/current-accounts/flexdirect/",
+      "expected_patterns": [
+        "5%",
+        "\u00a3175"
       ],
       "forbidden_patterns": []
     }
