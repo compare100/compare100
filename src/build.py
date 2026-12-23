@@ -1782,6 +1782,51 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Amazon UK Televisions', 'Wide UK range of 4K, QLED and OLED TVs with Prime delivery.', 'UK range & delivery', 'https://amzn.to/42B1OpV', 'amazon-uk-televisions-assoc', 'Shop Amazon TVs'),
         ],
     },
+    'ats-euromaster-servicing': {
+        'heading': 'Compare live UK car servicing and parts alternatives',
+        'note': 'Checked 23 Dec 2026. ATS Euromaster closed servicing on 1 May 2026, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('Book My Garage', 'Compare instant MOT and car service prices across 9,000+ UK garages.', '9,000+ UK garages', 'https://www.awin1.com/awclick.php?mid=68338&id=1384599', 'book-my-garage-awin', 'Compare garages'),
+            ('AUTODOC UK', 'Service kits, oil filters, brake pads and OEM parts delivered across the UK.', 'UK car parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5509178&wgcampaignid=122991&js=0', 'autodoc', 'Shop car parts'),
+            ('OnlineCARPARTS UK', 'Online catalogue of replacement UK car parts and service consumables.', 'Replacement parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5523008&wgcampaignid=122991&js=0', 'onlinecarparts', 'Browse parts'),
+        ],
+    },
+    'parkers-cars-for-sale': {
+        'heading': 'Compare UK car insurance and breakdown cover before you buy',
+        'note': 'Checked 23 Dec 2026. Parkers has no active affiliate programme with us, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('MyMoneyComparison Breakdown', 'Compare UK roadside, home start and national recovery policies.', 'UK breakdown quotes', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'the-aa-van-insurance-review': {
+        'heading': 'Compare live UK van insurance alternatives',
+        'note': 'Checked 23 Dec 2026. The AA van insurance has no active affiliate programme with us, so these are live UK van cover partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Van Insurance', 'Compare UK van insurance quotes across multiple specialist brokers in one form.', 'UK van brokers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-002&type=van', 'quotezone-van', 'Compare quotes'),
+            ('Admiral Van Insurance', 'UK van cover with multi-vehicle discounts and optional breakdown add-ons.', 'UK van cover', 'https://r.admiral.com/andrewk-3110', 'admiral-van', 'Get a quote'),
+            ('Bettersafe.com', 'Commercial vehicle excess, GAP and roadside assistance insurance options.', 'Van excess & GAP', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+        ],
+    },
+    'byd-new-cars': {
+        'heading': 'Compare UK car insurance and GAP cover before you buy',
+        'note': 'Checked 23 Dec 2026. BYD has no active affiliate programme with us, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and EV-ready UK car cover.', 'MultiCar & EV cover', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('Bettersafe.com', 'GAP insurance, private car excess and pothole cover options.', 'GAP & excess cover', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+        ],
+    },
+    'honda-new-cars': {
+        'heading': 'Compare UK car insurance and GAP cover before you buy',
+        'note': 'Checked 23 Dec 2026. Honda has no active affiliate programme with us, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('Bettersafe.com', 'GAP insurance, private car excess and pothole cover options.', 'GAP & excess cover', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+        ],
+    },
     'kwik-fit-servicing': {
         'heading': 'Compare live UK car servicing and parts alternatives',
         'note': 'Checked 20 Dec 2026. We may earn a commission if you book or order through these UK partners at no extra cost to you.',
