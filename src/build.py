@@ -1798,6 +1798,27 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Loan.co.uk', 'UK credit broker comparing personal and homeowner loan options across multiple lenders.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
         ],
     },
+    'santander-personal-loan': {
+        'heading': 'Compare a live UK personal loan broker alternative',
+        'note': 'Checked 23 Dec 2026. Santander has no active affiliate programme with us; soft-search eligibility check available through this UK broker and we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal and homeowner loan options across multiple lenders.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
+    'natwest-personal-loan': {
+        'heading': 'Compare a live UK personal loan broker alternative',
+        'note': 'Checked 23 Dec 2026. NatWest has no active affiliate programme with us; soft-search eligibility check available through this UK broker and we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal and homeowner loan options across multiple lenders.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
+    'carmoola-car-finance': {
+        'heading': 'Compare a live UK personal loan alternative for buying a car',
+        'note': 'Checked 23 Dec 2026. Carmoola has no active affiliate programme with us; compare unsecured personal loan options across UK lenders and we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal loan options across multiple lenders for car purchases.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
     'aa-vehicle-inspections': {
         'heading': 'Compare UK breakdown and car insurance before you buy',
         'note': 'Checked 20 Dec 2026. We may earn a commission from these UK motoring partners at no extra cost to you.',
