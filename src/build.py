@@ -2228,6 +2228,24 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
         ],
     },
+    'loungekey-airport-lounge': {
+        'heading': 'Booking a UK airport trip? Compare parking and airport hotels',
+        'note': 'Checked 23 Dec 2026. We do not have an active affiliate agreement with LoungeKey. If you are booking the rest of your UK airport trip, we may earn a commission from these live UK travel partners at no extra cost to you.',
+        'rows': [
+            ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+            ('Park and Go Airport Parking', 'Compare over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
+            ('LateRooms.com', 'Last-minute and advance hotel stays near UK airports, cities and coastal breaks.', 'UK airport hotels', 'https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r=1384599', 'laterooms-awin', 'Check hotel prices'),
+        ],
+    },
+    'dragonpass-airport-lounge': {
+        'heading': 'Booking a UK airport trip? Compare parking and airport hotels',
+        'note': 'Checked 23 Dec 2026. We do not have an active affiliate agreement with Dragonpass. If you are booking the rest of your UK airport trip, we may earn a commission from these live UK travel partners at no extra cost to you.',
+        'rows': [
+            ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+            ('Park and Go Airport Parking', 'Compare over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
+            ('HotelPlanner UK', 'Hotel comparison and group-rate stays near UK airports and international destinations.', 'UK & global hotels', 'https://assets.ikhnaie.link/click.html?wglinkid=4680888&wgcampaignid=122991', 'hotelplanner-webgains', 'Compare hotels'),
+        ],
+    },
     'best-uk-airport-parking-deals': {
         'heading': 'Live UK airport parking booking partners',
         'note': 'Checked 22 Dec 2026. We may earn a commission if you book through these live UK partners at no extra cost to you.',
