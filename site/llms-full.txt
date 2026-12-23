@@ -160,7 +160,7 @@
 
 #### Savings Accounts
 
-- [Aldermore Savings Account](https://compare100.com/aldermore-savings-account/): Aldermore pays up to 5.20% AER on 3- and 5-year Fixed Rate Cash ISAs (£1,000 min) plus 7 fixed bonds from 9 months to 5 years. Checked 21 Dec 2026.
+- [Aldermore Savings Account](https://compare100.com/aldermore-savings-account/): Aldermore pays up to 5.16% AER on its 3-year fixed bond and 5.15% on its 3-year Fixed Cash ISA (£1,000 min), across 7 fixed terms. Checked 23 Dec 2026
 - [Cash ISA vs Savings Tax](https://compare100.com/uk-cash-isa-vs-savings-tax-calculator/): Compare a tax-free UK Cash ISA against a taxed savings account using 2026/27 HMRC Personal Savings Allowance rules, plus Year 1 vs Year 2 bonus drops.
 - [Close Brothers Savings Account](https://compare100.com/close-brothers-savings-account/): Every Close Brothers account starts at £10,000. In return: 4.05% easy access with no bonus, 4.50% notice, ISAs to 5.22% and two Moneyfacts 2026 awards
 - [Cynergy Bank Savings Account](https://compare100.com/cynergy-bank-savings-account/): Cynergy has closed its easy access account to new savers. What is left: a 5.36% one-year bond, notice to 4.18%, and a loyalty rate most never see.
@@ -182,7 +182,7 @@
 - [A2Z Airport Parking – Compare & Book](https://compare100.com/a2z-airport-parking-compare-book/): A2Z listed a week at Manchester from £57.04 on 23 September 2026. Real prices, the booking fee, the cancellation rules and the company behind the car 
 - [APH Airport Parking](https://compare100.com/aph-airport-parking/): APH has parked cars since 1980 and scored 80% with Which? in March 2026. Gatwick park and ride from £7.49 a day, plus the cancellation tiers to read f
 - [Airport Parking Shop Airport Parking](https://compare100.com/airport-parking-shop-airport-parking/): Manchester parking at £4.82 a day and Gatwick at £7.20 on 24 September 2026. The eight brokers behind the results, the cancellation fees and who you p
-- [Holiday Extras Airport Parking](https://compare100.com/holiday-extras-airport-parking/): What Holiday Extras airport parking costs at Gatwick and Heathrow, how its three fare types differ, and what a cancellation voucher is really worth.
+- [Holiday Extras Airport Parking](https://compare100.com/holiday-extras-airport-parking/): Holiday Extras UK airport parking: Gatwick from £5.74/day, Heathrow from £11.33/day, £0 amendment fee and the £10 cash-out fee on cancellation voucher
 - [Looking4Parking Airport Parking](https://compare100.com/looking4parking-airport-parking/): Looking4.com is Manchester Airports Group's parking site. Eight days at Gatwick from £47.99, 1,200 car parks, and the £9.50 cancellation fee explained
 - [Park and Go Airport Parking](https://compare100.com/park-and-go-airport-parking/): Park and Go is a booking agent for 70-odd UK airport car parks. We priced eight days at Heathrow at £81 keeping your own keys, and read the small prin
 - [Purple Parking Airport Parking – Compare Park & Ride vs Meet and Greet](https://compare100.com/purple-parking-airport-parking/): Purple Parking covers 31 UK airports and ports, with Gatwick parking from £33.75 a week. Who you really book with, what it costs, and the terms that b
@@ -198,7 +198,7 @@
 #### Cheap Flights
 
 - [Google Flights Cheap Flights](https://compare100.com/google-flights-cheap-flights/): Google Flights searches 300+ airlines and agents for nothing and adds no fee of its own. What the price covers, who you buy from, and what UK users mi
-- [Kayak Cheap Flights](https://compare100.com/kayak-cheap-flights/): KAYAK searches 700+ travel sites for nothing. What the free search covers, how the results are ordered in KAYAK's own words, and who you book with.
+- [Kayak Cheap Flights](https://compare100.com/kayak-cheap-flights/): KAYAK searches 700+ flight and hotel sites for £0 fee, refreshes cached prices every 24h and redirects you to book directly. Small print and alternati
 - [Momondo Cheap Flights](https://compare100.com/momondo-cheap-flights/): momondo is free to search with no booking fee. What it really costs, who you book with, how results are ordered, and the date under its booking advice
 - [Secret Flight Club Cheap Flights](https://compare100.com/secret-flight-club-cheap-flights/): Secret Flight Club emails flight deals for £36 a year after a 7-day trial. It books nothing itself, renews with no notice and refunds nothing.
 - [Skyscanner Cheap Flights](https://compare100.com/skyscanner-cheap-flights/): Skyscanner costs £0 and carries 160m monthly users. We read its own partner rulebook and 2025 accounts: ranking, price accuracy and self-transfer cove
@@ -304,7 +304,7 @@
 - [Envirofone Recycle Your Phone](https://compare100.com/envirofone-recycle-your-phone/): Envirofone quotes up to £1,450 and pays the day your phone lands. We read its terms, its price pages and its Which? rating to see what a trade-in is w
 - [Mazuma Mobile Recycle Your Phone](https://compare100.com/mazuma-mobile-recycle-your-phone/): Mazuma pays 100% of its quote or returns your phone free, and holds the price for 14 days. We read its promises, postage terms and Companies House fil
 - [MusicMagpie Recycle Your Phone](https://compare100.com/musicmagpie-recycle-your-phone/): musicMagpie holds your phone quote for 21 days and returns the handset free if it regrades. We read its terms, its regrade rules and Companies House.
-- [O2 Recycle Your Phone](https://compare100.com/o2-recycle-your-phone/): O2 Recycle has paid out £356m since 2009 and promises to beat EE, Vodafone and Three by £1 until 6 January 2027. The prices, payment routes and small 
+- [O2 Recycle Your Phone](https://compare100.com/o2-recycle-your-phone/): O2 Recycle beats EE, Vodafone and Three by £1 until 6 Jan 2027, pays by BACS in 3 working days, caps Royal Mail cover at £150 and has no cooling-off.
 - [Vodafone Recycle Your Phone](https://compare100.com/vodafone-recycle-your-phone/): Vodafone Recycle Your Phone: Cash for old phones. Up to £300. Free postage, same-day payment, price promise. Compare now!
 
 #### SIM Only
