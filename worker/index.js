@@ -77,6 +77,58 @@ export default {
       return clickNoContent();
     }
 
+    // First-party pageview log. Always 204, even when the payload is ignored:
+    // a failed beacon must never affect the reader, and this endpoint stores
+    // no PII, IP, cookies or User-Agent.
+    if (url.pathname === "/_v") {
+      try {
+        const ua = request.headers.get("user-agent") || "";
+        const secPurpose = (request.headers.get("sec-purpose") || "").toLowerCase();
+        const purpose = (request.headers.get("purpose") || "").toLowerCase();
+        const prefetch = secPurpose.includes("prefetch") || secPurpose.includes("prerender")
+          || purpose.includes("prefetch") || purpose.includes("prerender");
+        if (
+          request.method === "POST" &&
+          request.headers.get("origin") === "https://compare100.com" &&
+          !prefetch &&
+          request.cf?.botManagement?.verifiedBot !== true &&
+          ua &&
+          !/bot|crawl|spider|headless|lighthouse|pingdom|uptime|slurp|mediapartners/i.test(ua)
+        ) {
+          const buf = await request.arrayBuffer();
+          if (buf.byteLength <= 512) {
+            const data = JSON.parse(new TextDecoder().decode(buf));
+            if (
+              data && typeof data === "object" && !Array.isArray(data) &&
+              typeof data.path === "string" && data.path.startsWith("/")
+            ) {
+              let ref = "";
+              if (
+                typeof data.ref === "string" &&
+                data.ref !== "compare100.com" &&
+                /^[a-z0-9.-]{1,120}$/i.test(data.ref)
+              ) {
+                ref = data.ref.toLowerCase();
+              }
+              const code = typeof data.code === "string" && /^[0-9]{6}$/.test(data.code)
+                ? data.code
+                : "";
+              await env.DB.prepare(
+                "INSERT INTO page_views (ts_utc, path, country, ref_host, code) VALUES (?, ?, ?, ?, ?)"
+              ).bind(
+                new Date().toISOString(),
+                data.path.slice(0, 200),
+                typeof request.cf?.country === "string" ? request.cf.country.slice(0, 8) : "",
+                ref,
+                code
+              ).run();
+            }
+          }
+        }
+      } catch (_) {}
+      return clickNoContent();
+    }
+
     // Pending rewrites, for the GitHub Action to collect.
     //
     // Claude can write to D1 but cannot push to GitHub — the sandbox proxies git
