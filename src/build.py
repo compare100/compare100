@@ -1123,6 +1123,20 @@ else{fetch('/_c',{method:'POST',keepalive:true,headers:{'content-type':'applicat
 });
 </script>"""
 
+# First-party pageview beacon. Fires once on load, stores path, external
+# referrer host and optional 6-digit ?SMCCCC code. Wrapped so it can never
+# throw or affect rendering. Kept beside CLICK and out of <head>.
+VIEW = """<script>
+try{
+var refHost='';
+if(document.referrer){var h=new URL(document.referrer).hostname.toLowerCase();
+if(h&&h!=='compare100.com'&&h!=='www.compare100.com')refHost=h;}
+var m=location.search.match(/^\\?([0-9]{6})(?:&|$)/);
+var code=m?m[1]:'';
+navigator.sendBeacon('/_v', new Blob([JSON.stringify({path:location.pathname,ref:refHost,code:code})],{type:'application/json'}));
+}catch(_){}
+</script>"""
+
 # Two wrong turns before this, both worth recording so nobody repeats them:
 #
 #   Product      -> rejected. Google requires offers, review or aggregateRating.
@@ -1186,7 +1200,7 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <p>We are paid commission by providers when a reader takes out a product through our links. It costs you nothing extra and it does not affect the order providers are listed in. We do not cover the whole of the market. Rates, cover levels and terms change without notice. Each page shows the date its figures were last checked, and you should confirm them with the provider before applying.</p>
 <p>Site run by Andrew King. &copy; {datetime.now().year} Compare100.com</p>
 </div>
-</div></footer>{CLICK}</body></html>"""
+</div></footer>{CLICK}{VIEW}</body></html>"""
 
 DISCLOSURE = '<p class="disc"><strong>Affiliate disclosure:</strong> we may earn a commission if you take out a product through links on this page. It costs you nothing extra and does not influence how providers are listed.</p>'
 
@@ -4440,6 +4454,7 @@ Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
 Disallow: /_c
+Disallow: /_v
 
 # Named explicitly so the intent is on the record. Consecutive User-agent lines
 # form ONE group, so these share the rules below - which is the whole point.
@@ -4470,6 +4485,7 @@ Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
 Disallow: /_c
+Disallow: /_v
 
 Sitemap: {SITE}/sitemap.xml
 
