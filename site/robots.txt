@@ -11,6 +11,7 @@ Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
 Disallow: /_c
+Disallow: /_v
 
 # Named explicitly so the intent is on the record. Consecutive User-agent lines
 # form ONE group, so these share the rules below - which is the whole point.
@@ -41,6 +42,7 @@ Disallow: /?s=
 Disallow: /search/
 Disallow: /_pending.json
 Disallow: /_c
+Disallow: /_v
 
 Sitemap: https://compare100.com/sitemap.xml
 

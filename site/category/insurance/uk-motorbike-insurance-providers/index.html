@@ -267,4 +267,13 @@ if(navigator.sendBeacon){navigator.sendBeacon('/_c',new Blob([payload],{type:'ap
 else{fetch('/_c',{method:'POST',keepalive:true,headers:{'content-type':'application/json'},body:payload});}
 }catch(_){}
 });
+</script><script>
+try{
+var refHost='';
+if(document.referrer){var h=new URL(document.referrer).hostname.toLowerCase();
+if(h&&h!=='compare100.com'&&h!=='www.compare100.com')refHost=h;}
+var m=location.search.match(/^\?([0-9]{6})(?:&|$)/);
+var code=m?m[1]:'';
+navigator.sendBeacon('/_v', new Blob([JSON.stringify({path:location.pathname,ref:refHost,code:code})],{type:'application/json'}));
+}catch(_){}
 </script></body></html>
