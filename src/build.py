@@ -1819,6 +1819,27 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Loan.co.uk', 'UK credit broker comparing personal loan options across multiple lenders for car purchases.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
         ],
     },
+    'tesco-bank-personal-loan': {
+        'heading': 'Compare a live UK personal loan broker alternative',
+        'note': 'Checked 23 Dec 2026. Tesco Bank has no active affiliate programme with us; soft-search eligibility check available through this UK broker and we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal and homeowner loan options across multiple lenders.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
+    'compare-uk-loans': {
+        'heading': 'Compare live UK personal loan options across multiple lenders',
+        'note': 'Checked 23 Dec 2026. Compare personal and homeowner loan options through a UK credit broker; we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal and homeowner loan options across multiple lenders.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
+    'car-finance': {
+        'heading': 'Compare a live UK personal loan alternative for buying a car',
+        'note': 'Checked 23 Dec 2026. Compare unsecured personal loan options across UK lenders for buying a car; we may earn a commission at no extra cost to you.',
+        'rows': [
+            ('Loan.co.uk', 'UK credit broker comparing personal loan options across multiple lenders for car purchases.', 'Multi-lender broker', 'https://www.awin1.com/awclick.php?mid=18915&id=1384599', 'loan-co-uk-personal-loan', 'Check loans'),
+        ],
+    },
     'aa-vehicle-inspections': {
         'heading': 'Compare UK breakdown and car insurance before you buy',
         'note': 'Checked 20 Dec 2026. We may earn a commission from these UK motoring partners at no extra cost to you.',
