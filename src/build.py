@@ -2100,6 +2100,15 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Hey!Broadband', 'Regional full-fibre broadband across parts of South East, Midlands and South West England.', 'Regional full fibre', 'https://www.awin1.com/cread.php?s=3862115&v=51115&q=512156&r=1384599', 'hey-broadband-awin', 'Check postcode'),
         ],
     },
+    'kayak-cheap-flights': {
+        'heading': 'Compare live UK flight-deal and hotel partners',
+        'note': 'Checked 23 Dec 2026. We do not have an active affiliate agreement with KAYAK. We may earn a commission from these live UK travel partners at no extra cost to you.',
+        'rows': [
+            ('Secret Flight Club', 'UK flight-deal alert service covering discounted return fares and mistake fares from UK airports.', 'UK cheap flight alerts', 'https://assets.ikhnaie.link/click.html?wglinkid=4151711&wgcampaignid=122991', 'secret-flight-club-webgains', 'See flight deals'),
+            ('HotelPlanner UK', 'Hotel comparison and group-rate bookings across UK cities and international destinations.', 'UK & global hotels', 'https://assets.ikhnaie.link/click.html?wglinkid=4680888&wgcampaignid=122991', 'hotelplanner-webgains', 'Compare hotels'),
+            ('LateRooms.com', 'Last-minute and advance hotel bookings across UK cities, airports and coastal breaks.', 'UK hotel deals', 'https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r=1384599', 'laterooms-awin', 'Check hotel prices'),
+        ],
+    },
     'holiday-extras-airport-parking': {
         'heading': 'Compare live UK airport parking partners',
         'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Holiday Extras direct. Purple Parking is owned by Holiday Extras Limited, and we may earn a commission from these live UK partners at no extra cost to you.',
