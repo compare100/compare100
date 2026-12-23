@@ -91,7 +91,7 @@
 
 #### Travel Insurance
 
-- [Aviva Travel Insurance](https://compare100.com/aviva-travel-insurance-review/): Aviva's Basic tier pays £1,000 cancellation and £500 baggage. Gold pays £5,000 and £2,500. The tier gap matters more than the price.
+- [Aviva Travel Insurance](https://compare100.com/aviva-travel-insurance-review/): Aviva Basic caps cancellation at £1,000 and baggage at £500 with a £150 excess and no excess buy-down. Silver and Gold pay up to £5,000 and £15m medic
 - [Compare Your Travel Insurance Review: Compare Quotes Fast in the UK](https://compare100.com/compare-your-travel-insurance/): Compare Your Travel Insurance puts 26 FCA-authorised insurers behind one form, with quotes from £8.23 and medical limits of £5m to £20m.
 - [Coverwise Travel Insurance – Cheap Cover with 24/7 Medical Assistance](https://compare100.com/coverwise-travel-insurance/): Coverwise sells five levels of travel cover from £3.60, and every one carries £20,000,000 of emergency medical. What changes is the excess, not the li
 - [Insuremore.co.uk Travel Insurance](https://compare100.com/insuremore-travel-insurance-review/): InsureMore sells the BIBA broker travel scheme straight to the public: £12m medical cover, Munich Re capacity, four policies and four age limits.
@@ -172,8 +172,8 @@
 #### Airport Lounge
 
 - [Airport Lounges Airport Lounge](https://compare100.com/airport-lounges-airport-lounge/): Pre-booked UK airport lounge entry runs £29.99 to £64 an adult. What Airport Lounges sells, who runs the rooms, and the booking rules that decide refu
-- [DragonPass Airport Lounge](https://compare100.com/dragonpass-airport-lounge/): Dragonpass memberships start at £59 a year for two lounge passes. We price every pass, read the 1 October 2026 terms and work out a visit.
-- [LoungeKey Airport Lounge](https://compare100.com/loungekey-airport-lounge/): A LoungeKey visit costs £18.50 to £24 per person and your bank sets the price, against £38 to £48 at the desk. Who runs it and what the contract says.
+- [DragonPass Airport Lounge](https://compare100.com/dragonpass-airport-lounge/): Dragonpass UK plans run from £59/yr (2 passes) to £329/yr (12 passes), with extra visits at £27-£29 each across 1,400+ lounges. Full per-visit breakdo
+- [LoungeKey Airport Lounge](https://compare100.com/loungekey-airport-lounge/): LoungeKey UK visits cost £18.50 (Barclaycard Avios Plus) to £24 (Monzo Max) vs £38-£48 walk-up. How bank pricing works, who runs it and the small prin
 - [Loungepass.com Airport Lounge](https://compare100.com/loungepass-com-airport-lounge/): Lounge Pass sells single airport lounge visits from Priority Pass itself, with no membership. The catch for UK buyers: every price is quoted in US dol
 - [Priority Pass Airport Lounge](https://compare100.com/priority-pass-airport-lounge/): Priority Pass costs US$99 to US$469 a year and £24 a lounge visit through HSBC. We checked the sterling price, the renewal clauses and who owns the ro
 
@@ -363,7 +363,7 @@
 
 - [Alfred Household Bills Membership](https://compare100.com/alfred-household-bills/): Alfred bundles energy, mobile, broadband and insurance for £195 a year, no mark-up. Who it suits, who it doesn't, and how it compares to Utility Wareh
 - [British Gas](https://compare100.com/british-gas/): British Gas gas sits at 7.97p/kWh and 29.68p a day, the Ofgem cap. The company behind it, the Ofgem record and the protections if you prepay.
-- [Octopus Energy Gas](https://compare100.com/octopus-energy-gas/): Octopus gas is priced against a cap of 7.97p a kWh and 29.68p a day from 1 October 2026. Three tariffs carry gas, and the standing charge is the conte
+- [Octopus Energy Gas](https://compare100.com/octopus-energy-gas/): Octopus Energy UK gas rates vs the 7.97p/kWh unit cap and 29.68p/day standing charge across its three gas tariffs. Real costs and small print explaine
 - [SSE Gas](https://compare100.com/sse-gas/): SSE Gas: UK households. Gas from £36/month. Fixed-rate, green energy. Smart meters, app. Sustainability Focus Compare now!
 - [So Energy Gas](https://compare100.com/so-energy-gas/): So Energy gas from January 2027: 10.96p a kWh, 29.65p a day, and fixed deals at £1,779 and £1,840 against a £2,166 cap. Rates, service scores and acco
 - [Utility Warehouse Gas](https://compare100.com/utility-warehouse-gas/): UW's variable gas discount is 10.230p a day off the standing charge and nothing off the unit rate, identical on Value, Gold and Double Gold in all 14 
@@ -382,7 +382,7 @@
 
 - [Auto Trader Cars for Sale](https://compare100.com/auto-trader-cars-for-sale/): 457,000 cars and 83.3m monthly visits, set against a £2,994 monthly dealer fee rising faster than its audience. A numbers-first Auto Trader review.
 - [Carwow Cars for Sale](https://compare100.com/carwow-cars-for-sale/): Carwow charges £0 to sell your car: 6,000+ dealers bid, you set the reserve & same-day payment is offered. Cars it rejects, including write-offs & tax
-- [Cazoo Cars for Sale](https://compare100.com/cazoo-cars-for-sale/): Cazoo no longer sells or delivers cars. What the 2026 marketplace actually is, who protects your purchase, and how its 300,000 listings work.
+- [Cazoo Cars for Sale](https://compare100.com/cazoo-cars-for-sale/): Cazoo no longer owns, sells or delivers cars. It lists 300,000+ cars from 6,000+ UK dealers, free to search, with purchase cover via the selling deale
 - [Motors.co.uk Cars for Sale](https://compare100.com/motors-co-uk-cars-for-sale/): Motors.co.uk was retired on 27 May 2026 and now redirects to Cazoo. What happened to the brand, what survived it, and where your saved searches went.
 - [Parkers Cars for Sale](https://compare100.com/parkers-cars-for-sale/): Parkers writes the reviews and valuations but borrows its classified stock. Who supplies the listings now, what changed in 2024, and how to use it.
 
@@ -419,7 +419,7 @@
 
 - [ATS Euromaster Servicing](https://compare100.com/ats-euromaster-servicing/): ATS Euromaster stopped servicing cars on 1 May 2026, yet five non-tyre guarantee categories are still paid. The claim route and the evidence needed.
 - [Formula One Autocentres Servicing](https://compare100.com/formula-one-autocentres-servicing/): Formula One Autocentres charges £135 for a full service on a 1000cc car, rising £10 a band to £175 at 2500cc. The prices, the checks and the small pri
-- [Kwik Fit Servicing](https://compare100.com/kwik-fit-servicing/): Kwik Fit servicing prices are published up front: interim from £186.95, full from £246.95, MOT bundles from £281.95. What each one covers, and what it
+- [Kwik Fit Servicing](https://compare100.com/kwik-fit-servicing/): Kwik Fit servicing starts at £186.95 (Interim), £246.95 (Full), £230.95 (EV) and £281.95 with MOT across 600+ UK centres, with a 12-month guarantee.
 - [Mr Clutch Servicing](https://compare100.com/mr-clutch-servicing/): Mr Clutch prices a full service from £261.95 and an MOT from £41.99, and backs a new clutch for two years or 20,000 miles. Prices checked November 202
 - [National Tyres and Autocare Servicing](https://compare100.com/national-tyres-and-autocare-servicing/): National servicing prices run from £219.99 by engine size, parts are guaranteed two years or 24,000 miles, and the bundled MOT undercuts the legal cap
 
@@ -433,11 +433,11 @@
 
 #### Vehicle Inspections
 
-- [AA Vehicle Inspections](https://compare100.com/aa-vehicle-inspections/): AA vehicle inspections cost £110 to £339, with online booking, a video report and a digital battery test on the Advanced. Checked 15 September 2026.
+- [AA Vehicle Inspections](https://compare100.com/aa-vehicle-inspections/): AA car inspections cost £110 to £339 (10% off for members) with 98 to 221 checks, up to a 10-mile road test, 2-4 day turnaround and £20-£76 cancel fee
 - [CarExamer](https://compare100.com/carexamer/): CarExamer sends a self-employed mechanic to the car: Basic from £142.99, 100+ checks in 70 minutes, report in five hours. Prices and terms checked.
-- [ClickMechanic](https://compare100.com/clickmechanic/): ClickMechanic inspects a used car from £79 with 86 to 185 checks, a road test and same or next-day booking. Prices, limits and what it misses.
+- [ClickMechanic](https://compare100.com/clickmechanic/): ClickMechanic car inspections cost £79 (86 pts), £95 (136 pts) and £137 (185 pts), with no history check included and your contract with the mechanic.
 - [My Car Inspections](https://compare100.com/my-car-inspections/): My Car Inspections checks write-offs, imports and EVs of any age at the seller's door, with a 300+ point report in 24 hours. Prices are quote-only.
-- [RAC Vehicle Inspections](https://compare100.com/rac-vehicle-inspections/): RAC vehicle inspections run from £132 to £290, up to a 307-point check with a 20-mile road test. Prices, limits and small print, checked 14 September 
+- [RAC Vehicle Inspections](https://compare100.com/rac-vehicle-inspections/): RAC used car inspections start at £132 (Basic), £225 (Comprehensive) and £290 (Advanced) with up to 307 checks, a 20-mile road test and 48-hour aim.
 
 #### Vehicle Parts
 
@@ -551,7 +551,7 @@
 - [Amazon Televisions](https://compare100.com/amazon-televisions/): Amazon's own Fire TV sets start at £249.99 with a one-year guarantee. We read the compliance sheets for the watts, the parts period and the update dat
 - [Argos Televisions](https://compare100.com/argos-televisions/): Argos gives 12 months repair or replace on every TV, sells Freely-ready Bush sets, and has 16 Bush TiVo models under a plug recall. Checked 30 Septemb
 - [Currys Televisions](https://compare100.com/currys-televisions/): Currys TVs checked Dec 2026: extended returns to 23 Jan 2027, Click & Collect by 3pm 24 Dec, 12-month guarantee, 0% credit terms and 44-model fuse che
-- [John Lewis Televisions](https://compare100.com/john-lewis-televisions/): A free five-year guarantee on all 252 TVs John Lewis lists, from £139.99. What delivery, running costs and the small print add, checked 20 September 2
+- [John Lewis Televisions](https://compare100.com/john-lewis-televisions/): John Lewis includes a free 5-year guarantee on 252 TVs from £139.99, plus 7-day price matching across 25 retailers. The £29.95 return fee and small pr
 - [LG UK Televisions](https://compare100.com/lg-uk-televisions/): LG UK TV warranty and returns checked Dec 2026: 12 months parts and labour, 5-year panel-only cover on G/M/W/Z OLEDs, and the £49.99 large-TV return f
 - [Samsung UK Televisions](https://compare100.com/samsung-uk-televisions/): Samsung's UK shop lists 85 televisions from £379. The guarantee is 12 months unless you register inside 90 days, which turns it into five years.
 
