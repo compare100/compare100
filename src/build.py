@@ -2291,6 +2291,23 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('LateRooms.com', 'Last-minute and advance hotel stays near UK airports, cities and coastal breaks.', 'UK airport hotels', 'https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r=1384599', 'laterooms-awin', 'Check hotel prices'),
         ],
     },
+    'lebara-sim-only': {
+        'heading': 'Compare UK SIM-only deals with live booking partners',
+        'note': 'Checked 24 Dec 2026. We do not have an active affiliate agreement with Lebara. If you are comparing 30-day rolling or pay-monthly UK SIM-only plans, we may earn a commission from these live UK partners at no extra cost to you.',
+        'rows': [
+            ('Asda Mobile', '30-day rolling UK SIM-only and pay-as-you-go plans on Vodafone with no long-term lock-in.', 'SIM-only & PAYG', 'https://www.awin1.com/awclick.php?mid=6250&id=1384599', 'asda-mobile-awin', 'View SIM plans'),
+            ('Mozillion', 'UK SIM-only plans on EE 5G plus new and refurbished handsets.', 'EE 5G SIMs', 'https://www.awin1.com/awclick.php?mid=31539&id=1384599', 'mozillion-awin', 'Check Mozillion'),
+            ('Carphone Warehouse Contracts', 'Compare UK SIM-only and pay-monthly mobile deals across major networks.', 'UK SIMs & contracts', 'https://www.awin1.com/cread.php?s=3590051&v=2264&q=485637&r=1384599', 'carphone-warehouse-contracts-awin', 'Compare deals'),
+        ],
+    },
+    'hostelling-international-hostels': {
+        'heading': 'Compare budget UK and global stays with live partners',
+        'note': 'Checked 24 Dec 2026. We do not have an active affiliate agreement with Hostelling International. If you are comparing budget stays and city breaks, we may earn a commission from these live travel partners at no extra cost to you.',
+        'rows': [
+            ('LateRooms.com', 'Last-minute and advance budget hotel stays across UK cities and coastal breaks.', 'UK budget stays', 'https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r=1384599', 'laterooms-awin', 'Check prices'),
+            ('HotelPlanner UK', 'Hotel comparison and group-rate stays across UK cities and international destinations.', 'UK & group stays', 'https://assets.ikhnaie.link/click.html?wglinkid=4680888&wgcampaignid=122991', 'hotelplanner-webgains', 'Compare stays'),
+        ],
+    },
     'dragonpass-airport-lounge': {
         'heading': 'Booking a UK airport trip? Compare parking and airport hotels',
         'note': 'Checked 23 Dec 2026. We do not have an active affiliate agreement with Dragonpass. If you are booking the rest of your UK airport trip, we may earn a commission from these live UK travel partners at no extra cost to you.',
