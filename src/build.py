@@ -5089,6 +5089,8 @@ print(f'seo     robots.txt, site.webmanifest, llms.txt, llms-full.txt written')
 # copied to the site root verbatim: the redirects rescuing old WordPress URLs,
 # the cache headers, and ads.txt for AdSense. They live there so a rebuild
 # cannot lose them, and so a new one is picked up by dropping it in the folder.
+# Directories are copied too, so a folder such as pins/ lands at the site root
+# with its files intact. shutil.copy2 cannot copy a directory.
 #
 # Do NOT list or count them in this comment or in the line printed below. The
 # comment used to say "the 293 redirects" while the build was reporting 297, and
@@ -5099,7 +5101,14 @@ _static = os.path.join(HERE, 'static')
 if os.path.isdir(_static):
     _copied = sorted(os.listdir(_static))
     for _f in _copied:
-        shutil.copy2(os.path.join(_static, _f), os.path.join(OUT, _f))
+        _src = os.path.join(_static, _f)
+        _dst = os.path.join(OUT, _f)
+        if os.path.isdir(_src):
+            if os.path.isdir(_dst):
+                shutil.rmtree(_dst)
+            shutil.copytree(_src, _dst)
+        else:
+            shutil.copy2(_src, _dst)
     print(f'static  {len(_copied)} files copied ({", ".join(_copied)})')
 
 # Browsers request /favicon.ico even when the page already links the WebP icon.
