@@ -1882,6 +1882,7 @@ ABOVE_FOLD_ALTERNATIVES = {
         ],
     },
     'kwik-fit-servicing': {
+        'jump': 'Compare MOT and service prices at other UK garages before you book Kwik Fit',
         'heading': 'Compare live UK car servicing and parts alternatives',
         'note': 'Checked 20 Dec 2026. We may earn a commission if you book or order through these UK partners at no extra cost to you.',
         'rows': [
@@ -2760,6 +2761,13 @@ ABOVE_FOLD_ALTERNATIVES.update({
     },
 })
 
+def render_alt_jump(key):
+    # One-line jump link above the intro, only for pages whose box sits below a long intro.
+    cfg = ABOVE_FOLD_ALTERNATIVES.get(key)
+    if not cfg or not cfg.get('jump'):
+        return ''
+    return f'<p class="altjump"><a href="#compare-partners"><strong>{esc(cfg["jump"])}</strong> &darr;</a></p>'
+
 def render_alt_table(key):
     cfg = ABOVE_FOLD_ALTERNATIVES.get(key)
     if not cfg:
@@ -2775,7 +2783,7 @@ def render_alt_table(key):
             f'data-partner="{esc(partner)}">{esc(btn_txt)}</a></td></tr>'
         )
     return (
-        f'<section class="altbox" aria-label="{esc(cfg["heading"])}">'
+        f'<section class="altbox" id="compare-partners" aria-label="{esc(cfg["heading"])}">'
         f'<h2 class="alth">{esc(cfg["heading"])}</h2>'
         f'<p class="tnote">{esc(cfg["note"])}</p>'
         f'<table class="cmp"><thead><tr><th>Live UK alternative</th>'
@@ -3281,7 +3289,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
                 f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
                 f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
-                + disclosure_for(p) + p.get('intro','') + render_alt_table(p['slug'])
+                + disclosure_for(p) + render_alt_jump(p['slug']) + p.get('intro','') + render_alt_table(p['slug'])
                 # FAQs sit BEFORE the verdict so the page closes on the verdict and
                 # its button. Questions are supporting detail; the verdict is the
                 # closing argument, and it should be the last thing read.
