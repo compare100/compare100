@@ -2063,18 +2063,20 @@ ABOVE_FOLD_ALTERNATIVES = {
     },
     'british-gas-plumbing-insurance': {
         'heading': 'Compare live UK plumbing and boiler cover alternatives',
-        'note': 'Checked 22 Dec 2026. British Gas has no active affiliate programme with us, so these are live UK home emergency partners we may earn commission from at no extra cost to you.',
+        'note': 'Checked 24 Dec 2026. British Gas has no active affiliate programme with us, so these are live UK home emergency partners we may earn commission from at no extra cost to you.',
         'rows': [
             ('Smart Cover', 'UK boiler, heating, plumbing and home emergency insurance plans.', 'Home emergency', 'https://www.awin1.com/cread.php?s=3049408&v=25007&q=428988&r=1384599', 'smart-cover-plumbing-insurance', 'Check Smart Cover'),
             ('YourRepair', 'UK boiler, plumbing and appliance cover plans with nationwide engineers.', 'Boiler & plumbing', 'https://www.awin1.com/cread.php?awinmid=12343&awinaffid=1384599', 'yourrepair', 'Check YourRepair'),
+            ('Checkatrade', 'Find a vetted local tradesperson through Checkatrade.', 'Local tradespeople', 'https://clk.omgt1.com/?PID=56328&AID=515880', 'checkatrade-optimise', 'Find a tradesperson'),
         ],
     },
     'homeserve-plumbing-insurance': {
         'heading': 'Compare live UK plumbing and boiler cover alternatives',
-        'note': 'Checked 22 Dec 2026. HomeServe has no active affiliate programme with us, so these are live home emergency partners we may earn commission from at no extra cost to you.',
+        'note': 'Checked 24 Dec 2026. HomeServe has no active affiliate programme with us, so these are live home emergency partners we may earn commission from at no extra cost to you.',
         'rows': [
             ('Smart Cover', 'UK boiler, heating, plumbing and home emergency insurance plans.', 'Home emergency', 'https://www.awin1.com/cread.php?s=3049408&v=25007&q=428988&r=1384599', 'smart-cover-plumbing-insurance', 'Check Smart Cover'),
             ('YourRepair', 'UK boiler, plumbing and appliance cover plans with nationwide engineers.', 'Boiler & plumbing', 'https://www.awin1.com/cread.php?awinmid=12343&awinaffid=1384599', 'yourrepair', 'Check YourRepair'),
+            ('Checkatrade', 'Find a vetted local tradesperson through Checkatrade.', 'Local tradespeople', 'https://clk.omgt1.com/?PID=56328&AID=515880', 'checkatrade-optimise', 'Find a tradesperson'),
         ],
     },
     'axa-home-insurance-review': {
@@ -2257,29 +2259,31 @@ ABOVE_FOLD_ALTERNATIVES = {
     },
     'kayak-cheap-flights': {
         'heading': 'Compare live UK flight-deal and hotel partners',
-        'note': 'Checked 23 Dec 2026. We do not have an active affiliate agreement with KAYAK. We may earn a commission from these live UK travel partners at no extra cost to you.',
+        'note': 'Checked 24 Dec 2026. We do not have an active affiliate agreement with KAYAK. We may earn a commission from these live UK travel partners at no extra cost to you.',
         'rows': [
+            ('Trip.com International Flights', 'International flight search and booking with Trip.com.', 'International flights', 'https://clk.omgt6.com/?PID=54863&AID=515880', 'trip-com-intl-flights-optimise', 'Check flights'),
+            ('Trip.com Domestic Flights', 'Domestic flight search and booking with Trip.com.', 'Domestic flights', 'https://clk.omgt6.com/?PID=54870&AID=515880', 'trip-com-domestic-flights-optimise', 'Check flights'),
             ('Secret Flight Club', 'UK flight-deal alert service covering discounted return fares and mistake fares from UK airports.', 'UK cheap flight alerts', 'https://assets.ikhnaie.link/click.html?wglinkid=4151711&wgcampaignid=122991', 'secret-flight-club-webgains', 'See flight deals'),
-            ('HotelPlanner UK', 'Hotel comparison and group-rate bookings across UK cities and international destinations.', 'UK & global hotels', 'https://assets.ikhnaie.link/click.html?wglinkid=4680888&wgcampaignid=122991', 'hotelplanner-webgains', 'Compare hotels'),
-            ('LateRooms.com', 'Last-minute and advance hotel bookings across UK cities, airports and coastal breaks.', 'UK hotel deals', 'https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r=1384599', 'laterooms-awin', 'Check hotel prices'),
         ],
     },
     'holiday-extras-airport-parking': {
         'heading': 'Compare live UK airport parking partners',
-        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Holiday Extras direct. Purple Parking is owned by Holiday Extras Limited, and we may earn a commission from these live UK partners at no extra cost to you.',
+        'note': 'Checked 24 Dec 2026. We do not have an active affiliate agreement with Holiday Extras direct. Purple Parking is owned by Holiday Extras Limited, and we may earn a commission from these live UK partners at no extra cost to you.',
         'rows': [
             ('Purple Parking', 'Owned by Holiday Extras Limited. Covers 31 UK airports and ports, including Gatwick and Heathrow park and ride.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
             ('Park and Go Airport Parking', 'Booking agency covering over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
             ('Ace Airport Parking', 'Meet and Greet, Park and Ride and Business parking at Heathrow, Gatwick, Birmingham, Luton and Stansted.', '5 major UK airports', 'https://assets.ikhnaie.link/click.html?wgcampaignid=122991&wgprogramid=310404&wgtarget=https%3A%2F%2Fwww.aceairportparking.co.uk%2F', 'ace-airport-parking-webgains', 'Get a quote'),
+            ('Trip.com Airport Transfer', 'Airport transfer booking with Trip.com.', 'Airport transfers', 'https://clk.omgt6.com/?PID=56396&AID=515880', 'trip-com-airport-transfer-optimise', 'Check transfers'),
         ],
     },
     'aph-airport-parking': {
         'heading': 'Compare live UK airport parking alternatives',
-        'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with APH. We may earn a commission if you book through these live UK airport parking partners at no extra cost to you.',
+        'note': 'Checked 24 Dec 2026. We do not have an active affiliate agreement with APH. We may earn a commission if you book through these live UK airport parking partners at no extra cost to you.',
         'rows': [
             ('Ace Airport Parking', 'Meet and Greet, Park and Ride and Business parking at Heathrow, Gatwick, Birmingham, Luton and Stansted.', '5 major UK airports', 'https://assets.ikhnaie.link/click.html?wgcampaignid=122991&wgprogramid=310404&wgtarget=https%3A%2F%2Fwww.aceairportparking.co.uk%2F', 'ace-airport-parking-webgains', 'Get a quote'),
             ('Park and Go Airport Parking', 'Booking agency covering over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
             ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+            ('Trip.com Airport Transfer', 'Airport transfer booking with Trip.com.', 'Airport transfers', 'https://clk.omgt6.com/?PID=56396&AID=515880', 'trip-com-airport-transfer-optimise', 'Check transfers'),
         ],
     },
     'loungekey-airport-lounge': {
@@ -2304,6 +2308,7 @@ ABOVE_FOLD_ALTERNATIVES = {
         'heading': 'Compare budget UK and global stays with live partners',
         'note': 'Checked 24 Dec 2026. We do not have an active affiliate agreement with Hostelling International. If you are comparing budget stays and city breaks, we may earn a commission from these live travel partners at no extra cost to you.',
         'rows': [
+            ('Trip.com Hotels', 'Hotel search and booking with Trip.com.', 'Hotels', 'https://clk.omgt6.com/?PID=54862&AID=515880', 'trip-com-hotels-optimise', 'Check hotels'),
             ('LateRooms.com', 'Last-minute and advance budget hotel stays across UK cities and coastal breaks.', 'UK budget stays', 'https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r=1384599', 'laterooms-awin', 'Check prices'),
             ('HotelPlanner UK', 'Hotel comparison and group-rate stays across UK cities and international destinations.', 'UK & group stays', 'https://assets.ikhnaie.link/click.html?wglinkid=4680888&wgcampaignid=122991', 'hotelplanner-webgains', 'Compare stays'),
         ],
@@ -2319,11 +2324,12 @@ ABOVE_FOLD_ALTERNATIVES = {
     },
     'best-uk-airport-parking-deals': {
         'heading': 'Live UK airport parking booking partners',
-        'note': 'Checked 22 Dec 2026. We may earn a commission if you book through these live UK partners at no extra cost to you.',
+        'note': 'Checked 24 Dec 2026. We may earn a commission if you book through these live UK partners at no extra cost to you.',
         'rows': [
             ('Ace Airport Parking', 'Meet and Greet, Park and Ride and Business parking at Heathrow, Gatwick, Birmingham, Luton and Stansted.', '5 major UK airports', 'https://assets.ikhnaie.link/click.html?wgcampaignid=122991&wgprogramid=310404&wgtarget=https%3A%2F%2Fwww.aceairportparking.co.uk%2F', 'ace-airport-parking-webgains', 'Get a quote'),
             ('Park and Go Airport Parking', 'Booking agency covering over 70 car parks across more than 20 UK airports, including keep-your-keys options.', '20+ UK airports', 'https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991', 'park-and-go-webgains', 'Check prices'),
             ('Purple Parking', 'Park and ride and meet and greet across 31 UK airports and ports, including Gatwick and Heathrow.', '31 UK airports & ports', 'https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599', 'purple-parking-awin', 'Compare parking'),
+            ('Trip.com Airport Transfer', 'Airport transfer booking with Trip.com.', 'Airport transfers', 'https://clk.omgt6.com/?PID=56396&AID=515880', 'trip-com-airport-transfer-optimise', 'Check transfers'),
         ],
     },
 }
@@ -2456,6 +2462,301 @@ ABOVE_FOLD_ALTERNATIVES.update({
         'heading': 'Compare a live boat rental partner',
         'note': 'Checked 22 Dec 2026. We do not have an active affiliate agreement with Black Prince Holidays. We may earn a commission from this live partner at no extra cost to you.',
         'rows': BOATING_ROWS,
+    },
+})
+
+# 24 Dec 2026: live Optimise campaigns (AID 515880) on matching travel,
+# insurance, home and money pages. Tracking URLs are the approved export values.
+TRIP_HOTELS_ROW = ('Trip.com Hotels', 'Hotel search and booking with Trip.com.', 'Hotels', 'https://clk.omgt6.com/?PID=54862&AID=515880', 'trip-com-hotels-optimise', 'Check hotels')
+TRIP_BUNDLE_ROW = ('Trip.com Flight and Hotel', 'Flight and hotel packages booked together with Trip.com.', 'Flight and hotel', 'https://clk.omgt6.com/?PID=56314&AID=515880', 'trip-com-flight-hotel-optimise', 'Check packages')
+TRIP_INTL_ROW = ('Trip.com International Flights', 'International flight search and booking with Trip.com.', 'International flights', 'https://clk.omgt6.com/?PID=54863&AID=515880', 'trip-com-intl-flights-optimise', 'Check flights')
+TRIP_DOM_ROW = ('Trip.com Domestic Flights', 'Domestic flight search and booking with Trip.com.', 'Domestic flights', 'https://clk.omgt6.com/?PID=54870&AID=515880', 'trip-com-domestic-flights-optimise', 'Check flights')
+TRIP_CARS_ROW = ('Trip.com Car Rentals', 'Car hire search and booking with Trip.com.', 'Car hire', 'https://clk.omgt6.com/?PID=56282&AID=515880', 'trip-com-car-rentals-optimise', 'Check car hire')
+TRIP_TRANSFER_ROW = ('Trip.com Airport Transfer', 'Airport transfer booking with Trip.com.', 'Airport transfers', 'https://clk.omgt6.com/?PID=56396&AID=515880', 'trip-com-airport-transfer-optimise', 'Check transfers')
+TRIP_CRUISE_ROW = ('Trip.com Cruise', 'Cruise search and booking with Trip.com.', 'Cruises', 'https://clk.omgt6.com/?PID=56499&AID=515880', 'trip-com-cruise-optimise', 'Check cruises')
+TRIP_TRAIN_ROW = ('Trip.com Train', 'Train ticket search and booking with Trip.com.', 'Train tickets', 'https://clk.omgt6.com/?PID=54864&AID=515880', 'trip-com-train-optimise', 'Check trains')
+TRIP_TOURS_ROW = ('Trip.com Tours and Tickets', 'Tours, attractions and ticket booking with Trip.com.', 'Tours and tickets', 'https://clk.omgt6.com/?PID=54873&AID=515880', 'trip-com-tours-optimise', 'Check tickets')
+LUXURY_ESCAPES_ROW = ('Luxury Escapes', 'Hotel deals and holiday packages from Luxury Escapes.', 'Hotel deals', 'https://clk.omgt6.com/?PID=55916&AID=515880', 'luxury-escapes-optimise', 'Check deals')
+DREWBERRY_ROW = ('Drewberry Critical Illness Cover', 'UK critical illness cover from Drewberry.', 'Critical illness', 'https://clk.omgt1.com/?PID=16974&AID=515880', 'drewberry-critical-illness-optimise', 'Check cover')
+WECOVR_ROW = ('WeCovr Health', 'UK health insurance from WeCovr.', 'Health insurance', 'https://clk.omgt1.com/?PID=56039&AID=515880', 'wecovr-health-optimise', 'Check cover')
+CHECKATRADE_ROW = ('Checkatrade', 'Find a vetted local tradesperson through Checkatrade.', 'Local tradespeople', 'https://clk.omgt1.com/?PID=56328&AID=515880', 'checkatrade-optimise', 'Find a tradesperson')
+YOUNG_DRIVER_ROW = ('Young Driver Rewards', 'Rewards programme from Young Driver for young drivers.', 'Young drivers', 'https://clk.omgt1.com/?PID=56621&AID=515880', 'young-driver-rewards-optimise', 'Check rewards')
+WHICH_WILLS_ROW = ('Which? Wills', 'Which? Wills service for writing a will.', 'Wills', 'https://clk.omgt1.com/?PID=51367&AID=515880', 'which-wills-optimise', 'Check Which? Wills')
+WHICH_POA_ROW = ('Which? Power of Attorney', 'Which? Power of Attorney service.', 'Power of attorney', 'https://clk.omgt1.com/?PID=51366&AID=515880', 'which-poa-optimise', 'Check Which? POA')
+WHICH_MONEY_ROW = ('Which? Money', 'Which? Money magazine and money guidance.', 'Money guidance', 'https://clk.omgt1.com/?PID=56224&AID=515880', 'which-money-optimise', 'Check Which? Money')
+WHICH_TRAVEL_ROW = ('Which? Travel', 'Which? Travel magazine and travel guidance.', 'Travel guidance', 'https://clk.omgt1.com/?PID=56223&AID=515880', 'which-travel-optimise', 'Check Which? Travel')
+
+_NOTE_24 = 'Checked 24 Dec 2026. We may earn a commission from these live partners at no extra cost to you.'
+
+ABOVE_FOLD_ALTERNATIVES.update({
+    'trip-com-global-hotel-deals': {
+        'heading': 'Book Trip.com hotels and flight packages',
+        'note': _NOTE_24,
+        'rows': [TRIP_HOTELS_ROW, TRIP_BUNDLE_ROW],
+    },
+    'luxury-escapes-exclusive-hotel-deals': {
+        'heading': 'Book Luxury Escapes hotel deals',
+        'note': _NOTE_24,
+        'rows': [LUXURY_ESCAPES_ROW, TRIP_HOTELS_ROW],
+    },
+    'agoda-hotels': {
+        'heading': 'Compare live hotel booking partners',
+        'note': 'Checked 24 Dec 2026. Agoda has no active affiliate programme with us, so these are live hotel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_HOTELS_ROW, TRIP_BUNDLE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'expedia-hotels': {
+        'heading': 'Compare live hotel booking partners',
+        'note': 'Checked 24 Dec 2026. Expedia has no active affiliate programme with us, so these are live hotel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_HOTELS_ROW, TRIP_BUNDLE_ROW, LUXURY_ESCAPES_ROW],
+    },
+    'hotels-com-hotels': {
+        'heading': 'Compare live hotel booking partners',
+        'note': 'Checked 24 Dec 2026. Hotels.com has no active affiliate programme with us, so these are live hotel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_HOTELS_ROW, TRIP_BUNDLE_ROW, LUXURY_ESCAPES_ROW],
+    },
+    'booking-com-hotels': {
+        'heading': 'Compare live hotel booking partners',
+        'note': 'Checked 24 Dec 2026. Booking.com has no active affiliate programme with us, so these are live hotel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_HOTELS_ROW, TRIP_BUNDLE_ROW, LUXURY_ESCAPES_ROW],
+    },
+    'laterooms-hotel-deals': {
+        'heading': 'Compare live hotel booking alternatives',
+        'note': 'Checked 24 Dec 2026. LateRooms.com remains available through the links on this page. We may earn a commission from these live hotel partners at no extra cost to you.',
+        'rows': [TRIP_HOTELS_ROW, TRIP_BUNDLE_ROW, LUXURY_ESCAPES_ROW],
+    },
+    'compare-uk-hotel-deals': {
+        'heading': 'Live hotel booking partners',
+        'note': _NOTE_24,
+        'rows': [TRIP_HOTELS_ROW, LUXURY_ESCAPES_ROW, TRIP_BUNDLE_ROW],
+    },
+    'skyscanner-cheap-flights': {
+        'heading': 'Compare live flight booking partners',
+        'note': 'Checked 24 Dec 2026. Skyscanner has no active affiliate programme with us, so these are live flight partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_INTL_ROW, TRIP_DOM_ROW, WHICH_TRAVEL_ROW],
+    },
+    'momondo-cheap-flights': {
+        'heading': 'Compare live flight booking partners',
+        'note': 'Checked 24 Dec 2026. momondo has no active affiliate programme with us, so these are live flight partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_INTL_ROW, TRIP_DOM_ROW, WHICH_TRAVEL_ROW],
+    },
+    'google-flights-cheap-flights': {
+        'heading': 'Compare live flight booking partners',
+        'note': 'Checked 24 Dec 2026. Google Flights has no active affiliate programme with us, so these are live flight partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_INTL_ROW, TRIP_DOM_ROW, WHICH_TRAVEL_ROW],
+    },
+    'secret-flight-club-cheap-flights': {
+        'heading': 'Compare live flight booking alternatives',
+        'note': _NOTE_24,
+        'rows': [TRIP_INTL_ROW, TRIP_DOM_ROW, WHICH_TRAVEL_ROW],
+    },
+    'best-uk-cheap-flights': {
+        'heading': 'Live flight booking partners',
+        'note': _NOTE_24,
+        'rows': [TRIP_INTL_ROW, TRIP_DOM_ROW, WHICH_TRAVEL_ROW],
+    },
+    'rentalcars-com-holiday-car-hire': {
+        'heading': 'Compare live holiday car hire partners',
+        'note': 'Checked 24 Dec 2026. Rentalcars.com has no active affiliate programme with us, so these are live car hire partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CARS_ROW, TRIP_TRANSFER_ROW],
+    },
+    'avis-holiday-car-hire': {
+        'heading': 'Compare live holiday car hire partners',
+        'note': 'Checked 24 Dec 2026. Avis has no active affiliate programme with us, so these are live car hire partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CARS_ROW, TRIP_TRANSFER_ROW],
+    },
+    'europcar-holiday-car-hire': {
+        'heading': 'Compare live holiday car hire partners',
+        'note': 'Checked 24 Dec 2026. Europcar has no active affiliate programme with us, so these are live car hire partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CARS_ROW, TRIP_TRANSFER_ROW],
+    },
+    'holiday-autos-holiday-car-hire': {
+        'heading': 'Compare live holiday car hire partners',
+        'note': 'Checked 24 Dec 2026. Holiday Autos has no active affiliate programme with us, so these are live car hire partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CARS_ROW, TRIP_TRANSFER_ROW],
+    },
+    'sixt-holiday-car-hire': {
+        'heading': 'Compare live holiday car hire partners',
+        'note': 'Checked 24 Dec 2026. Sixt has no active affiliate programme with us, so these are live car hire partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CARS_ROW, TRIP_TRANSFER_ROW],
+    },
+    'compare-uk-holiday-car-hire': {
+        'heading': 'Live holiday car hire partners',
+        'note': _NOTE_24,
+        'rows': [TRIP_CARS_ROW, TRIP_TRANSFER_ROW],
+    },
+    'cruise-critic-worldwide-cruises': {
+        'heading': 'Compare live cruise booking partners',
+        'note': 'Checked 24 Dec 2026. Cruise Critic has no active affiliate programme with us, so these are live cruise partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CRUISE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'cruise-nation-worldwide-cruises': {
+        'heading': 'Compare live cruise booking partners',
+        'note': 'Checked 24 Dec 2026. Cruise Nation has no active affiliate programme with us, so these are live cruise partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CRUISE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'msc-cruises-worldwide-cruises': {
+        'heading': 'Compare live cruise booking partners',
+        'note': 'Checked 24 Dec 2026. MSC Cruises has no active affiliate programme with us, so these are live cruise partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CRUISE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'po-cruises-worldwide-cruises': {
+        'heading': 'Compare live cruise booking partners',
+        'note': 'Checked 24 Dec 2026. P&O Cruises has no active affiliate programme with us, so these are live cruise partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CRUISE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'royal-caribbean-worldwide-cruises': {
+        'heading': 'Compare live cruise booking partners',
+        'note': 'Checked 24 Dec 2026. Royal Caribbean has no active affiliate programme with us, so these are live cruise partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_CRUISE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'compare-uk-worldwide-cruises': {
+        'heading': 'Live cruise booking partners',
+        'note': _NOTE_24,
+        'rows': [TRIP_CRUISE_ROW, WHICH_TRAVEL_ROW],
+    },
+    'trainline-train-tickets': {
+        'heading': 'Compare a live train booking partner',
+        'note': 'Checked 24 Dec 2026. Trainline has no active affiliate programme with us, so these are live travel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_TRAIN_ROW, WHICH_TRAVEL_ROW],
+    },
+    'national-rail-train-tickets': {
+        'heading': 'Compare a live train booking partner',
+        'note': 'Checked 24 Dec 2026. National Rail has no active affiliate programme with us, so these are live travel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_TRAIN_ROW, WHICH_TRAVEL_ROW],
+    },
+    'eurostar-train-tickets': {
+        'heading': 'Compare a live train booking partner',
+        'note': 'Checked 24 Dec 2026. Eurostar has no active affiliate programme with us, so these are live travel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_TRAIN_ROW, WHICH_TRAVEL_ROW],
+    },
+    'lner-train-tickets': {
+        'heading': 'Compare a live train booking partner',
+        'note': 'Checked 24 Dec 2026. LNER has no active affiliate programme with us, so these are live travel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_TRAIN_ROW, WHICH_TRAVEL_ROW],
+    },
+    'avanti-west-coast-train-tickets': {
+        'heading': 'Compare a live train booking partner',
+        'note': 'Checked 24 Dec 2026. Avanti West Coast has no active affiliate programme with us, so these are live travel partners we may earn a commission from at no extra cost to you.',
+        'rows': [TRIP_TRAIN_ROW, WHICH_TRAVEL_ROW],
+    },
+    'train-tickets': {
+        'heading': 'Live train booking partners',
+        'note': _NOTE_24,
+        'rows': [TRIP_TRAIN_ROW, TRIP_TOURS_ROW, WHICH_TRAVEL_ROW],
+    },
+    'aviva-life-insurance': {
+        'heading': 'Compare live UK protection and health partners',
+        'note': 'Checked 24 Dec 2026. Aviva has no active affiliate programme with us, so these are live UK partners we may earn a commission from at no extra cost to you.',
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'legal-general-life-insurance': {
+        'heading': 'Compare live UK protection and health partners',
+        'note': 'Checked 24 Dec 2026. Legal & General has no active affiliate programme with us, so these are live UK partners we may earn a commission from at no extra cost to you.',
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'zurich-life-insurance': {
+        'heading': 'Compare live UK protection and health partners',
+        'note': 'Checked 24 Dec 2026. Zurich has no active affiliate programme with us, so these are live UK partners we may earn a commission from at no extra cost to you.',
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'vavista-life-insurance': {
+        'heading': 'Compare live UK protection and health partners',
+        'note': 'Checked 24 Dec 2026. Vavista has no active affiliate programme with us, so these are live UK partners we may earn a commission from at no extra cost to you.',
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'mymoneycomparison-com-life-insurance': {
+        'heading': 'Compare live UK protection and health partners',
+        'note': _NOTE_24,
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'sainsburys-bank-over-50s-life-insurance': {
+        'heading': 'Compare live UK protection and health partners',
+        'note': 'Checked 24 Dec 2026. Sainsbury\'s Bank has no active affiliate programme with us, so these are live UK partners we may earn a commission from at no extra cost to you.',
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'uk-life-insurance-deals': {
+        'heading': 'Live UK protection and health partners',
+        'note': _NOTE_24,
+        'rows': [DREWBERRY_ROW, WECOVR_ROW, WHICH_WILLS_ROW],
+    },
+    'aviva-pension': {
+        'heading': 'Compare a live Which? Power of Attorney service',
+        'note': 'Checked 24 Dec 2026. Aviva has no active affiliate programme with us, so here is a live UK partner we may earn a commission from at no extra cost to you.',
+        'rows': [WHICH_POA_ROW],
+    },
+    'legal-general-pension': {
+        'heading': 'Compare a live Which? Power of Attorney service',
+        'note': 'Checked 24 Dec 2026. Legal & General has no active affiliate programme with us, so here is a live UK partner we may earn a commission from at no extra cost to you.',
+        'rows': [WHICH_POA_ROW],
+    },
+    'pensionbee-pension': {
+        'heading': 'Compare a live Which? Power of Attorney service',
+        'note': 'Checked 24 Dec 2026. PensionBee has no active affiliate programme with us, so here is a live UK partner we may earn a commission from at no extra cost to you.',
+        'rows': [WHICH_POA_ROW],
+    },
+    'standard-life-pension': {
+        'heading': 'Compare a live Which? Power of Attorney service',
+        'note': 'Checked 24 Dec 2026. Standard Life has no active affiliate programme with us, so here is a live UK partner we may earn a commission from at no extra cost to you.',
+        'rows': [WHICH_POA_ROW],
+    },
+    'compare-uk-pensions': {
+        'heading': 'Compare a live Which? Power of Attorney service',
+        'note': _NOTE_24,
+        'rows': [WHICH_POA_ROW],
+    },
+    'compare-uk-savings-accounts': {
+        'heading': 'Compare live Which? Money guidance',
+        'note': _NOTE_24,
+        'rows': [WHICH_MONEY_ROW],
+    },
+    'compare-uk-isa-accounts': {
+        'heading': 'Compare live Which? Money guidance',
+        'note': _NOTE_24,
+        'rows': [WHICH_MONEY_ROW],
+    },
+    'uk-current-accounts': {
+        'heading': 'Compare live Which? Money guidance',
+        'note': _NOTE_24,
+        'rows': [WHICH_MONEY_ROW],
+    },
+    'uk-credit-cards': {
+        'heading': 'Compare live Which? Money guidance',
+        'note': _NOTE_24,
+        'rows': [WHICH_MONEY_ROW],
+    },
+    'home-emergency-assist-plumbing-insurance': {
+        'heading': 'Find a vetted local tradesperson',
+        'note': _NOTE_24,
+        'rows': [CHECKATRADE_ROW],
+    },
+    'smart-cover-plumbing-insurance': {
+        'heading': 'Find a vetted local tradesperson',
+        'note': _NOTE_24,
+        'rows': [CHECKATRADE_ROW],
+    },
+    'uk-plumbing-insurance-deals': {
+        'heading': 'Find a vetted local tradesperson',
+        'note': _NOTE_24,
+        'rows': [CHECKATRADE_ROW],
+    },
+    'uk-car-insurance-providers': {
+        'heading': 'Compare a live young driver rewards partner',
+        'note': _NOTE_24,
+        'rows': [YOUNG_DRIVER_ROW],
+    },
+    'hastings-direct-car-insurance-review': {
+        'heading': 'Compare live UK car insurance alternatives',
+        'note': 'Checked 24 Dec 2026. Hastings Direct has no active affiliate programme with us, so these are live UK car insurance partners we may earn commission from at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            YOUNG_DRIVER_ROW,
+        ],
+    },
+    'admiral-car-insurance-review': {
+        'heading': 'Compare a live young driver rewards partner',
+        'note': _NOTE_24,
+        'rows': [YOUNG_DRIVER_ROW],
     },
 })
 
