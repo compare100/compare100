@@ -31,3 +31,11 @@
   X-Robots-Tag: noindex
 /search-index.json
   X-Robots-Tag: noindex
+
+# Pinterest auto-publish feed and pin images. Machine endpoints, not search
+# results. Keep them crawlable so the header is seen.
+/pinterest.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  X-Robots-Tag: noindex
+/pins/*
+  X-Robots-Tag: noindex
