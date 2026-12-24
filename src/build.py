@@ -2791,6 +2791,33 @@ def render_alt_table(key):
         f'<tbody>{rows_html}</tbody></table></section>'
     )
 
+# Three loan pages where the Loan.co.uk box sat 320 to 370 words into <main>,
+# after the whole intro. On these slugs only, the box moves up to straight after
+# the first intro paragraph, with an optional one-line hook above it. Each hook
+# uses figures already on that page. Carmoola has no clean comparison figure,
+# so it gets no hook.
+ALT_AFTER_FIRST_PARA = {
+    'santander-personal-loan': "Borrow £7,500 not £7,499 and Santander's rate drops to 6.8% APR, saving £138.16 over 5 years.",
+    'natwest-personal-loan': "On £10,000 over five years, 7.3% APR costs £198.33 a month against £302.05 at NatWest's 29.9% ceiling, £6,223.72 of extra interest on the same loan.",
+    'carmoola-car-finance': '',
+}
+
+def intro_with_alt(p):
+    """Intro followed by the alternatives box, or, for the slugs above, the box
+    placed straight after the first intro paragraph."""
+    intro = p.get('intro', '')
+    alt = render_alt_table(p['slug'])
+    slug = p.get('slug')
+    if slug not in ALT_AFTER_FIRST_PARA or not alt:
+        return intro + alt
+    end = intro.find('</p>')
+    if end == -1:
+        return intro + alt
+    end += len('</p>')
+    hook = ALT_AFTER_FIRST_PARA[slug]
+    hook_html = f'<p class="althook"><strong>{hook}</strong></p>' if hook else ''
+    return intro[:end] + hook_html + alt + intro[end:]
+
 # Interactive calculator for /uk-broadband-mobile-price-rise-calculator/ only.
 # Covers both Ofcom post-17 Jan 2025 pounds-and-pence contracts and legacy
 # pre-17 Jan 2025 CPI/RPI + 3.9% contracts, plus out-of-contract switch savings
@@ -3289,7 +3316,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
                 f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
                 f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
-                + disclosure_for(p) + render_alt_jump(p['slug']) + p.get('intro','') + render_alt_table(p['slug'])
+                + disclosure_for(p) + render_alt_jump(p['slug']) + intro_with_alt(p)
                 # FAQs sit BEFORE the verdict so the page closes on the verdict and
                 # its button. Questions are supporting detail; the verdict is the
                 # closing argument, and it should be the last thing read.
