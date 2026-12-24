@@ -5097,12 +5097,18 @@ if os.path.isfile(_rfile):
                       'export default ' + json.dumps(_map, indent=0, sort_keys=True) + ';\n')
         # A redirect pointing at a page that does not exist sends the visitor
         # from one 404 to another. Catch it here rather than in Search Console.
+        # File destinations such as /sitemap.xml are allowed when that file is
+        # actually written into the output.
         _pages = {'/'}
+        _files = set()
         for _d, _, _fs in os.walk(OUT):
             if 'index.html' in _fs:
                 _u = '/' + os.path.relpath(_d, OUT).replace(os.sep, '/').strip('.').lstrip('/')
                 _pages.add(_u if _u.endswith('/') else _u + '/')
-        _dead = [f'{k} -> {v}' for k, v in _map.items() if v not in _pages]
+            for _f in _fs:
+                _fp = '/' + os.path.relpath(os.path.join(_d, _f), OUT).replace(os.sep, '/')
+                _files.add(_fp.replace('//', '/'))
+        _dead = [f'{k} -> {v}' for k, v in _map.items() if v not in _pages and v not in _files]
         if _dead:
             print(f'ERROR   {len(_dead)} redirects point at pages that do not exist:')
             for _x in _dead[:10]:
