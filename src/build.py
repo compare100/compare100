@@ -1782,6 +1782,60 @@ ABOVE_FOLD_ALTERNATIVES = {
             ('Amazon UK Televisions', 'Wide UK range of 4K, QLED and OLED TVs with Prime delivery.', 'UK range & delivery', 'https://amzn.to/42B1OpV', 'amazon-uk-televisions-assoc', 'Shop Amazon TVs'),
         ],
     },
+    'cars-for-sale': {
+        'heading': 'Compare UK car insurance and breakdown cover before you buy',
+        'note': 'Checked 24 Dec 2026. Compare live UK car insurance and breakdown partners below; we may earn commission at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('MyMoneyComparison Breakdown', 'Compare UK roadside, home start and national recovery policies.', 'UK breakdown quotes', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+        ],
+    },
+    'new-cars': {
+        'heading': 'Compare UK car insurance and GAP cover for a new car',
+        'note': 'Checked 24 Dec 2026. Compare live UK car insurance and GAP excess cover partners below; we may earn commission at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and EV-ready UK car cover.', 'MultiCar & EV cover', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('Bettersafe.com', 'GAP insurance, private car excess and pothole cover options.', 'GAP & excess cover', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+        ],
+    },
+    'sell-your-car': {
+        'heading': 'Compare UK car insurance and breakdown cover for your next car',
+        'note': 'Checked 24 Dec 2026. Switching cars? Compare live UK car insurance and breakdown partners below; we may earn commission at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+            ('Bettersafe.com', 'Private car excess, pothole and GAP insurance add-ons for UK drivers.', 'Excess & GAP cover', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+        ],
+    },
+    'servicing': {
+        'heading': 'Compare live UK car servicing and parts partners',
+        'note': 'Checked 24 Dec 2026. Compare MOT, car servicing and replacement parts through our live UK partners; we may earn commission at no extra cost to you.',
+        'rows': [
+            ('Book My Garage', 'Compare instant MOT and car service prices across 9,000+ UK garages.', '9,000+ UK garages', 'https://www.awin1.com/awclick.php?mid=68338&id=1384599', 'book-my-garage-awin', 'Compare garages'),
+            ('AUTODOC UK', 'Service kits, oil filters, brake pads and OEM parts delivered across the UK.', 'UK car parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5509178&wgcampaignid=122991&js=0', 'autodoc', 'Shop car parts'),
+            ('OnlineCARPARTS UK', 'Online catalogue of replacement UK car parts and service consumables.', 'Replacement parts', 'https://assets.ikhnaie.link/click.html?wglinkid=5523008&wgcampaignid=122991&js=0', 'onlinecarparts', 'Browse parts'),
+        ],
+    },
+    'hpi-checks': {
+        'heading': 'Compare UK car insurance and breakdown cover after your check',
+        'note': 'Checked 24 Dec 2026. Compare live UK car insurance and breakdown partners below; we may earn commission at no extra cost to you.',
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            ('QDOS Breakdown', 'UK breakdown cover for roadside assistance, national recovery and home start.', 'UK breakdown cover', 'https://www.awin1.com/awclick.php?mid=5441&id=1384599', 'qdos-breakdown-awin', 'Check QDOS'),
+            ('Bettersafe.com', 'Private car excess, GAP and roadside assistance insurance options.', 'Excess & GAP cover', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+        ],
+    },
+    'vehicle-inspections': {
+        'heading': 'Compare UK breakdown and car insurance before you buy',
+        'note': 'Checked 24 Dec 2026. Compare live UK breakdown and car insurance partners below; we may earn commission at no extra cost to you.',
+        'rows': [
+            ('QDOS Breakdown', 'UK breakdown cover for roadside assistance, national recovery and home start.', 'UK breakdown cover', 'https://www.awin1.com/awclick.php?mid=5441&id=1384599', 'qdos-breakdown-awin', 'Check QDOS'),
+            ('MyMoneyComparison Breakdown', 'Compare UK breakdown policies side by side.', 'Compare policies', 'https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r=1384599', 'mymoneycomparison-breakdown', 'Compare cover'),
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers for your next car.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+        ],
+    },
     'ats-euromaster-servicing': {
         'heading': 'Compare live UK car servicing and parts alternatives',
         'note': 'Checked 23 Dec 2026. ATS Euromaster closed servicing on 1 May 2026, so these are live UK motoring partners we may earn commission from at no extra cost to you.',
