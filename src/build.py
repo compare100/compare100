@@ -2801,7 +2801,7 @@ def render_alt_table(key):
 # so it gets no hook.
 ALT_AFTER_FIRST_PARA = {
     'santander-personal-loan': "Borrow £7,500 not £7,499 and Santander's rate drops to 6.8% APR, saving £138.16 over 5 years.",
-    'natwest-personal-loan': "On £10,000 over five years, 7.3% APR costs £198.33 a month against £302.05 at NatWest's 29.9% ceiling, £6,223.72 of extra interest on the same loan.",
+    'natwest-personal-loan': "On £10,000 over five years, NatWest's 7.3% APR costs £198.33 a month, compared with £302.05 at its 29.9% ceiling: £6,223.72 less interest on the same loan.",
     'carmoola-car-finance': '',
 }
 
@@ -3473,6 +3473,19 @@ FALSE_RATES = {
         (r"Borrow \u00a31k-\u00a335k", r"Borrow \u00a33k-\u00a335k"),
         ("You can borrow amounts from \u00a31,000 to \u00a335,000.", "You can borrow amounts from \u00a33,000 to \u00a335,000."),
         ("Rates start at a competitive 6.6% APR representative, typically for loans between \u00a37,500 and \u00a325,000.", "Tesco Bank's lowest advertised rate is 6.2% APR representative, for eligible Clubcard members borrowing \u00a37,500 to \u00a325,000 over 1 to 5 years; its general representative example is 6.6% APR."),
+        # Positive-tone wording (25 Dec 2026): same facts, stated neutrally.
+        ("Consequently, you avoid hidden costs, making the Tesco Bank Personal Loan transparent and cost-effective.",
+         "That keeps the cost clear from the start, making the Tesco Bank Personal Loan transparent and cost-effective."),
+        ("However, the actual rate depends on your credit score and other financial factors.",
+         "The actual rate you're offered depends on your credit score and other financial factors."),
+        ("However, early full repayment incurs a two-month interest fee.",
+         "If you repay the loan in full early, a two-month interest fee applies."),
+        ("While the Tesco Bank's Personal Loan offers compelling benefits, it's crucial to be aware of these points:",
+         "Alongside the benefits of the Tesco Bank Personal Loan, here are the key points to know:"),
+        ("The 6.6% APR representative is not guaranteed for everyone.",
+         "The 6.6% APR representative isn't the rate every applicant will receive."),
+        ("Tesco Bank will conduct a thorough assessment, and a poor credit score may result in rejection or higher rates.",
+         "Tesco Bank will carry out a thorough assessment, and your credit history helps decide whether you're approved and the rate you're offered."),
     ],
 }
 
@@ -3959,6 +3972,28 @@ HUB_META = {
 # has to live here rather than in the export. Only hubs named in the 20 December
 # 2026 indexing pass are overridden; every other hub keeps the escaped intro.
 HUB_INTRO_HTML = {
+    # Positive-tone hub intros (25 Dec 2026). The WordPress category descriptions
+    # are escaped on render, so these carry the same copy, reworded to lead with
+    # what the reader gains. Plain text only, so the hub layout is unchanged.
+    'compare-uk-loans': (
+        'Welcome to Compare100.com, where you can easily compare UK loans. Discover personal loans, '
+        'secured loans and debt consolidation options to fit your financial needs. Whether you’re '
+        'funding a big purchase, managing debt or tackling a project, we help you find loans with low '
+        'rates, flexible terms and fast approvals, from Barclays, NatWest, Santander and Tesco Bank. '
+        'Compare interest rates, loan amounts and repayment periods side by side to find the loan that '
+        'suits you. Start comparing now and borrow smarter!'
+    ),
+    'car-finance': (
+        'Welcome to Compare100.com, where you can easily compare UK car finance in one place. Whether '
+        'you’re buying your next car, upgrading to something newer or looking to lower your monthly '
+        'payments, we help you compare finance options side by side. Check PCP, Hire Purchase (HP) and '
+        'car loans, then compare by APR (interest rate), deposit, term length and the total amount '
+        'repayable. We focus on the real cost of finance, so you can choose a deal that suits your '
+        'budget now and your plans for the car later. Quick tip: compare the total repayable as well as '
+        'the monthly figure, because a lower monthly payment can cost more overall if the term is longer '
+        'or fees are higher. Compare UK loans | Cars for sale | Sell your car With UK car finance, '
+        'comparing APR, total repayable and contract terms helps you find the right option for your budget.'
+    ),
     'health-and-beauty': (
         '<p>Health and beauty shopping in the UK is mostly a question of returns, '
         'delivery and whether a product can go back once it has been opened. The '
