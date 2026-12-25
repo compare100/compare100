@@ -2755,9 +2755,12 @@ ABOVE_FOLD_ALTERNATIVES.update({
         ],
     },
     'admiral-car-insurance-review': {
-        'heading': 'Compare a live young driver rewards partner',
+        'heading': 'Renewing? Compare UK car insurance quotes before you auto-renew',
         'note': _NOTE_24,
-        'rows': [YOUNG_DRIVER_ROW],
+        'rows': [
+            ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+            YOUNG_DRIVER_ROW,
+        ],
     },
 })
 
