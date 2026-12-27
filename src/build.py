@@ -3270,7 +3270,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     pros = ''.join(f'<li>{esc(x)}</li>' for x in p.get('pros', []))
     cons = ''.join(f'<li>{esc(x)}</li>' for x in p.get('cons', []))
     pc_html = (f'<div class="pc"><div class="pros"><h3>Where it wins</h3><ul>{pros}</ul></div>'
-               f'<div class="cons"><h3>Where it falls short</h3><ul>{cons}</ul></div></div>'
+               f'<div class="cons"><h3>Things to keep in mind</h3><ul>{cons}</ul></div></div>'
                ) if (pros or cons) else ''
     verdict = (f'<div class="verdict"><h3>Our verdict</h3><p>{p["verdict"]}</p></div>'
                if p.get('verdict', '').strip() else '')
