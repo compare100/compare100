@@ -68,12 +68,18 @@ def content_hash(title: str, description: str, link: str, payload: bytes) -> str
     return h.hexdigest()
 
 
-def canonical_file(slug: str) -> str:
+def canonical_file(slug: str, fallback_filename: str) -> str:
     for ext in MEDIA_EXTS:
         path = os.path.join(PINS, slug + ext)
         if os.path.isfile(path):
             return path
-    raise SystemExit(f"ERROR   no canonical pin file for {slug} in {PINS}")
+    fallback = os.path.join(PINS, os.path.basename(fallback_filename))
+    if fallback_filename and os.path.isfile(fallback):
+        return fallback
+    raise SystemExit(
+        f"ERROR   no canonical pin file for {slug} in {PINS} "
+        f"and enclosure file {fallback_filename!r} is missing"
+    )
 
 
 def enclosure_filename(item_xml: str) -> str:
@@ -197,13 +203,13 @@ def main() -> int:
         title = item_text(item_xml, "title")
         description = item_text(item_xml, "description")
         slug = slug_from_link(link)
-        canon = canonical_file(slug)
+        guid = item_guid(item_xml)
+        filename = enclosure_filename(item_xml)
+        canon = canonical_file(slug, filename)
         ext = os.path.splitext(canon)[1].lower()
         mime = MIME[ext]
         payload = open(canon, "rb").read()
         digest = content_hash(title, description, link, payload)
-        guid = item_guid(item_xml)
-        filename = enclosure_filename(item_xml)
         published_path = os.path.join(PINS, filename)
         previous = pins.get(slug)
 
