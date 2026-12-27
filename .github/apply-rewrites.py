@@ -39,6 +39,23 @@ def rebuild():
     return 0
 
 
+def refresh_pinterest():
+    """Bump GUID and image filename when a pin's copy or creative changed.
+
+    Pinterest skips an RSS item whose GUID it has already published. Doing
+    this here, before the rebuild, means a pin update that lands on main is
+    republished on the next crawl without a separate manual edit.
+    """
+    r = subprocess.run(
+        [sys.executable, os.path.join(HERE, "src", "refresh-pinterest.py")],
+        capture_output=True, text=True)
+    print(r.stdout or "", r.stderr or "")
+    if r.returncode != 0:
+        print("PINTEREST REFRESH FAILED")
+        return 1
+    return 0
+
+
 def main():
     try:
         rows = fetch()
@@ -48,6 +65,8 @@ def main():
 
     if not rows:
         print("nothing pending - rebuilding anyway in case the templates changed")
+        if refresh_pinterest() != 0:
+            return 1
         return rebuild()
 
     existing = []
@@ -100,6 +119,11 @@ def main():
     print(gate.stdout or "", gate.stderr or "")
     if gate.returncode != 0:
         print("QUALITY GATE FAILED - nothing published")
+        undo()
+        return 1
+
+    if refresh_pinterest() != 0:
+        print("PINTEREST REFRESH FAILED - nothing published")
         undo()
         return 1
 
