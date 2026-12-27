@@ -1,0 +1,1258 @@
+{
+ "a2z-airport-parking-compare-book": {
+  "hash": "3e4cb60367dcf55f9d8b6c53553fb23515cda11d1f3202f6956675be57b9c56d",
+  "modified": "2026-09-24"
+ },
+ "aa-car-check": {
+  "hash": "fe9b060b07a84bb39b6c4cbddf2388447f8c6e6b3afb41cf9c2dcf773d1966ac",
+  "modified": "2026-09-22"
+ },
+ "aa-vehicle-inspections": {
+  "hash": "7aa2223b4cad1c7f27edf6b6063b08ac79fdc522ed9ab17169163fdae02c9dd7",
+  "modified": "2026-09-19"
+ },
+ "about-us": {
+  "hash": "d017f472faff78c77f05d04d0b0b63b8df61f7f7903a6f4a4d20fa6e14a1235f",
+  "modified": "2026-12-16"
+ },
+ "admiral-car-insurance-review": {
+  "hash": "3e11d0ae4668a096af7a10f5b8fc54f42d964bec216d6eb02dd08b71e0aa285e",
+  "modified": "2026-12-25"
+ },
+ "admiral-home-insurance-review": {
+  "hash": "0d0963c8f39b993ab53945f7391e9c80eb434ec14efb98f708ed477127179f4c",
+  "modified": "2026-12-20"
+ },
+ "admiral-motorbike-insurance-review": {
+  "hash": "aafe0c9c3561cafbad4e7f18e7b7ed7e8d8928bd888e0d7c863b5d6accba94e5",
+  "modified": "2026-12-20"
+ },
+ "admiral-van-insurance-review": {
+  "hash": "1e65a614b6a8ae727837331858f1d1444146387f5190ef3ad33d131a2d3c9837",
+  "modified": "2026-08-16"
+ },
+ "affordable-mobiles-no-contract-phones": {
+  "hash": "5661baa76a47766a443874a719842a42188752e999dadd74e6de3d00fdbd23a9",
+  "modified": "2026-12-19"
+ },
+ "agoda-hotels": {
+  "hash": "5bc0d31d0edb84449aa0419ac653fea02fcc4ed2c26d4c8a894de5376832720a",
+  "modified": "2026-09-24"
+ },
+ "airport-lounges-airport-lounge": {
+  "hash": "5c542e6c751d42827b6a7f34676b6b8bd24cb0d379ac9893d3ec5ca25a3c25e1",
+  "modified": "2026-09-22"
+ },
+ "airport-parking-shop-airport-parking": {
+  "hash": "6667260608d8f24473745d0fee2204555c0b9670577f3bec2d213d3613ba93fb",
+  "modified": "2026-09-25"
+ },
+ "aldermore-savings-account": {
+  "hash": "74dbc4ea23a020c712c1453b30cf2a41a6d35e392c27797817c81f29a37a5b9b",
+  "modified": "2026-12-27"
+ },
+ "alfred-household-bills": {
+  "hash": "3690011701f87831c6a9376d62fc2973ff9abc2fe76f9039d1a6e3b0b52b339c",
+  "modified": "2026-10-04"
+ },
+ "amazon-appliances": {
+  "hash": "aa013020d823c9213cb36e0ab0fcffe7793a811db049d55bbfecd389dc0dae06",
+  "modified": "2026-12-02"
+ },
+ "amazon-childrens-fashion": {
+  "hash": "d9ccdc17ea203a88a885d55558975b5ba7b1e2260eb902d2919acb2dbe2def53",
+  "modified": "2026-09-25"
+ },
+ "amazon-computers": {
+  "hash": "ad31c0d6d490a7994fe3f08868f6ec4317a8ac47fb75ceec091d1161350a61d1",
+  "modified": "2026-12-20"
+ },
+ "amazon-fitness-wearables": {
+  "hash": "9e2dd127fbb0a71c5ae5e28e6274d9a1024fb0499280a999ea48851c760c8a88",
+  "modified": "2026-09-26"
+ },
+ "amazon-floorcare": {
+  "hash": "fc08654b149b88ebfcef5471cd2a8cb0b16f1bc6c94a2e8ac7196eb7305de484",
+  "modified": "2026-11-30"
+ },
+ "amazon-furniture": {
+  "hash": "c09107e7e3e56b5cbc649c6f5b5e4d98aebb2624f862936019df1538a7ee5c25",
+  "modified": "2026-09-26"
+ },
+ "amazon-gaming-and-accessories": {
+  "hash": "a0b2fedf3c3f807925b675b56d4a3c8eb8a45ec3d7ef337ef4cdbe16baa4c379",
+  "modified": "2026-09-26"
+ },
+ "amazon-groceries": {
+  "hash": "8c78fc7fe1ea96d484aae05080d5d241b64032b0f42c43e3f69e85a51f753fa5",
+  "modified": "2026-09-26"
+ },
+ "amazon-health-and-beauty": {
+  "hash": "2db235952ea199ffe84ee6b0e031d722021d7b1c6fd13f4b7e3cf2eb379fd24f",
+  "modified": "2026-12-20"
+ },
+ "amazon-mens-fashion": {
+  "hash": "ed8c99595809aa069eebda8310eab18811a5bfcd0d1d6abbc1f10e51645eaba2",
+  "modified": "2026-09-27"
+ },
+ "amazon-smart-things": {
+  "hash": "dcf0bd46a75494baddee0f45adc5fe1fa9c5773d0edc9dc11a698ebdf69f438b",
+  "modified": "2026-09-28"
+ },
+ "amazon-televisions": {
+  "hash": "24fc8672952bf7173a4cba1bd68b9887be82966fbd3bc3fdbe1ab5a8ac0aa558",
+  "modified": "2026-09-28"
+ },
+ "amazon-womens-fashion": {
+  "hash": "2e836ee14f27e453671b3b95fdd507f54c2429d2c7c923fce007ca00a7b7c41b",
+  "modified": "2026-09-28"
+ },
+ "american-express-credit-cards": {
+  "hash": "116b7b5812f16f90b62c4eaafbffff117130beec2a1f4e07b341119b18bc0f61",
+  "modified": "2026-12-21"
+ },
+ "anglo-welsh-uk-boating-holidays": {
+  "hash": "892bbd928a6656df98f9b3d4aaf41fc31b7617b3141b7cdcad951ec4a204d439",
+  "modified": "2026-09-29"
+ },
+ "ao-com-appliances": {
+  "hash": "923d3f83d222dca62be8179562fb1b670e509f7cdd11ffa9b5efb7346f6a5d00",
+  "modified": "2026-12-02"
+ },
+ "ao-com-computers": {
+  "hash": "57fbcc955bb181cf44802f855985843f672ab444fe53669244af9412b78f30e0",
+  "modified": "2026-12-02"
+ },
+ "ao-com-floorcare": {
+  "hash": "ce9ceeb0ad5322ac40fb3ab593ce7e2de10ea8ab71c746f6f9d860cbf7de2503",
+  "modified": "2026-12-02"
+ },
+ "ao-com-gaming-and-accessories": {
+  "hash": "3284fcf21710ff426c9fad406caa837db4ab414931a4785fa8660055290ecba0",
+  "modified": "2026-12-02"
+ },
+ "ao-com-no-contract-phones": {
+  "hash": "1c15a622c52d55290bb5bbd9323d4227ce3e50a8c066d4531c0ad8d300c8a830",
+  "modified": "2026-12-02"
+ },
+ "ao-com-smart-things": {
+  "hash": "8312318cbd6d59c5858980d890e1f06b53c41e945f1dc740cbd7d5a54daa9673",
+  "modified": "2026-12-02"
+ },
+ "ao-com-televisions": {
+  "hash": "cf234ae3cf64f325ca9f1e33d3d2489abbe806f19e110bda8e6239023d542d0b",
+  "modified": "2026-12-25"
+ },
+ "aph-airport-parking": {
+  "hash": "d95f18423b5522e03484c6ce0acca833082d072f4fd3f4199710cc40c12cb06f",
+  "modified": "2026-12-25"
+ },
+ "apple-watch-fitness-wearables": {
+  "hash": "c87b7219e583b13addb86d4185f7c52f2f5c4b619277243ac0e83e89668f7bb4",
+  "modified": "2026-09-29"
+ },
+ "argos-gaming-and-accessories": {
+  "hash": "1a713f3796aa221b0b41b4d5599e5fb5c9e3209e2c8e4826eefd6732cca87697",
+  "modified": "2026-09-29"
+ },
+ "argos-televisions": {
+  "hash": "6791aca0fce4088cc24b6d8bebdfbada26048c5aa42419bbaafe73c43d0925e1",
+  "modified": "2026-12-25"
+ },
+ "asda-groceries": {
+  "hash": "d1df1e82c44a112df01e575b0aa4ca1e922cbe80d2d56c26f4206e71449f9ca3",
+  "modified": "2026-09-30"
+ },
+ "asos-mens-fashion": {
+  "hash": "54621e69e7bee4ad1d8c624aa9614f75aeba6447ae84c53fc62acd5e46af40f6",
+  "modified": "2026-10-01"
+ },
+ "asos-womens-fashion": {
+  "hash": "450f7275f9ac890d236d6b1849803b555eb0c6b13b40a25515952c1d9e5fbf94",
+  "modified": "2026-10-01"
+ },
+ "ats-euromaster-servicing": {
+  "hash": "d59bc2b46dc6785bf2cef17664e69e8a5b62cedde3cc647b6df67b434f5758a2",
+  "modified": "2026-10-01"
+ },
+ "ats-euromaster-tyres": {
+  "hash": "2e7fa1573008159a7f1fd73b22ded45cedcc264b12ae4378e68cb64d18f1090f",
+  "modified": "2026-09-24"
+ },
+ "audi-new-cars": {
+  "hash": "ada45853c5fb8968482ab01508923c3dfb448f29c6fdedfd516bc0455f43fdd6",
+  "modified": "2026-12-18"
+ },
+ "auto-trader-cars-for-sale": {
+  "hash": "5c12edf10b378cf8354595dba3d29fbd55a3826940c9310e4e1843b8b7fce499",
+  "modified": "2026-08-16"
+ },
+ "auto-trader-sell-my-car": {
+  "hash": "80581ea47af51f906c9892ff03b08dd5fd23563370b4d3e2c6e1cf5080ea5382",
+  "modified": "2026-10-02"
+ },
+ "autodoc-vehicle-parts": {
+  "hash": "266db418337c5fb3485b67d6e84773994b568ee46a6a57274d009dd04f06feef",
+  "modified": "2026-10-03"
+ },
+ "avanti-west-coast-train-tickets": {
+  "hash": "1fcc7f93f1d4b4371102ade8a8c67767fbccc5071a1854c46134307e462e9bc7",
+  "modified": "2026-10-03"
+ },
+ "avis-holiday-car-hire": {
+  "hash": "ca4fc25f087c053d3a9f8342a0a3de24253487b5420b9ddf0fdc60a87fedf5a3",
+  "modified": "2026-10-03"
+ },
+ "aviva-car-insurance-review": {
+  "hash": "078cfaf8a79c67ce362ff7dc53c2199730b7fb5c4bb42ca0f15e5e48213ca8db",
+  "modified": "2026-12-27"
+ },
+ "aviva-landlord-insurance-review": {
+  "hash": "0eb126771b4fb6d4dfe3130ba9b172c8ba51b614e943a34749b3014636e59a69",
+  "modified": "2026-08-30"
+ },
+ "aviva-life-insurance": {
+  "hash": "25d4e4fa0eefcff58a80bd30d148a3607f95650779e50843223b1c5ccb5024dc",
+  "modified": "2026-10-04"
+ },
+ "aviva-over-50s-insurance": {
+  "hash": "e531bea0c481fee6528652d3201d0e3ac5f1e193e686bfb773487d3351d504ac",
+  "modified": "2026-09-10"
+ },
+ "aviva-pension": {
+  "hash": "37faf6b8bc1cbd28e56109beb5cf7c93a0e229823fef733151eb9a76159fe929",
+  "modified": "2026-12-27"
+ },
+ "aviva-travel-insurance-review": {
+  "hash": "c31afcd481f640f3e4531b62e1ed82ff53ddb09c7012f11f32dce5dec1e98bee",
+  "modified": "2026-09-11"
+ },
+ "avonline-broadband-satellite-internet": {
+  "hash": "7b6942da07597245c3aa727999294933c81797648499d8b37d7c333d00798779",
+  "modified": "2026-10-04"
+ },
+ "axa-home-insurance-review": {
+  "hash": "19d6b89a3fd61bf6e1d675a8f9e8451ef06511c512618d4b71827a539d019a13",
+  "modified": "2026-08-23"
+ },
+ "axa-landlord-insurance-review": {
+  "hash": "41c6e6499f6e9f7567aee612bbc6e29ecca3e16d665193234224fab5cd589ff4",
+  "modified": "2026-08-30"
+ },
+ "axa-tradesman-insurance-review": {
+  "hash": "363a6f4fd79f581a5e2133f44f21ef62258d9bfac62565e0b945a0993d2436b1",
+  "modified": "2026-09-10"
+ },
+ "barclaycard-credit-cards": {
+  "hash": "c9a5a3900d34cf3bf67a4afd9ba287cb2f3baa7092a2b0080ae71541a7ffe17c",
+  "modified": "2026-12-21"
+ },
+ "barclays-mortgage-deals": {
+  "hash": "884c7a416ff7cc49109dbfbd26f7aac3a3f201335d131d50fd00bf1a407f768a",
+  "modified": "2026-12-27"
+ },
+ "barclays-personal-loan": {
+  "hash": "912dc2a9d91bc641d837e7931f997f4e1adf3ff798eef0cbe83598775d7dcbe2",
+  "modified": "2026-12-27"
+ },
+ "bigblu-broadband-satellite-internet": {
+  "hash": "0a2e171d38246cad54f8099a284785634f25885196f1b826f9558611573f4b89",
+  "modified": "2026-10-12"
+ },
+ "black-circles-tyres": {
+  "hash": "8e2a49f0a2be6084f993d4501dbd5d125a32d680a4d407e7e81908ca3d7de54e",
+  "modified": "2026-12-18"
+ },
+ "black-prince-holidays-uk-boating-holidays": {
+  "hash": "976a54cbefa13ca716b8543eea3ccc9ac1998d4066f8088562388e3046d30c31",
+  "modified": "2026-12-05"
+ },
+ "boohoo-womens-fashion": {
+  "hash": "287f0548b438800d06b5e0e70713b9e4bb6ebdb88996bfede2476883b7db1ec4",
+  "modified": "2026-10-13"
+ },
+ "booking-com-hotels": {
+  "hash": "06bd734d61b1556be3188add5be91fe1b3b82f68247d60129e771472a0fa67fe",
+  "modified": "2026-10-16"
+ },
+ "boots-health-and-beauty": {
+  "hash": "bf1603ca7d8cd0572e0cfd2792f096f6cf96805e8eafa0506cd1679f891376be",
+  "modified": "2026-12-05"
+ },
+ "branded-beauty-luxe-beauty-deals": {
+  "hash": "455d6437be0edbd9f4709bbb46e47372e41061eed28179fc6a57f442c4ef1dd8",
+  "modified": "2026-09-19"
+ },
+ "breeze-esim-review": {
+  "hash": "2ae5b5db2bc51c711c01f6799db00efc36fccb36cb85572cbcce780e677c2db3",
+  "modified": "2026-12-20"
+ },
+ "british-gas": {
+  "hash": "16b87121dc20b853c64acc803f1f5acf5c719fb71edcdf300ab6b3d0985a511e",
+  "modified": "2026-12-27"
+ },
+ "british-gas-business-dual-fuel": {
+  "hash": "57f7c4cc1a550707ec8c85d7ade32bf11b6a531f0dd7e36d8dda51a6500d7627",
+  "modified": "2026-10-16"
+ },
+ "british-gas-dual-fuel": {
+  "hash": "678444e6fba1bf208812245dd3721fdb314c84db272ddf7863cffbd17777621f",
+  "modified": "2026-10-07"
+ },
+ "british-gas-electricity": {
+  "hash": "d97d1df1d77d8a8041f8080ca5428f9988e543fdf1ed78c39f73e5a48f8a9b1b",
+  "modified": "2026-10-07"
+ },
+ "british-gas-plumbing-insurance": {
+  "hash": "2561cc868783acc2141a90d4ebad3e93f2b82c3382a0c8707e16acb63c0b126a",
+  "modified": "2026-10-16"
+ },
+ "british-seniors-over-50s-insurance": {
+  "hash": "def3dc5466702d2a1d7fa38624127e1e04fe68b19f389a1def3bc1524233a892",
+  "modified": "2026-09-19"
+ },
+ "brittany-ferries-ferry-tickets": {
+  "hash": "6f538e38f7370264a5e98c7f1c208f37adac75a7c488f51f5d3964edbefe881f",
+  "modified": "2026-12-27"
+ },
+ "bt-broadband": {
+  "hash": "47d1d8f9fa7c7138cd5ae0e059cb892782b2ef822cf1d0128ff2992910b859d1",
+  "modified": "2026-10-16"
+ },
+ "bt-business-mobiles": {
+  "hash": "6cb4fecc11092928bd742549a8ad76f64899831c9deaad5497a7e7322b837a6a",
+  "modified": "2026-10-16"
+ },
+ "burton-mens-fashion": {
+  "hash": "455f57cc3b5f8efaac403407acbd4bad714f7f3bdeabdf3ff43a52f8761fa0cd",
+  "modified": "2026-10-16"
+ },
+ "business-mobiles-deals": {
+  "hash": "96acb0938b4c6b3a8ec9f8c64858bd3f8b35fd3435c22ea7b08967fefb4eaace",
+  "modified": "2026-09-10"
+ },
+ "buy-car-parts-vehicle-parts": {
+  "hash": "1fd03a1972e1bc06fde99d668e34b8dc940c11852f170c0bc795b19f988645a8",
+  "modified": "2026-10-08"
+ },
+ "byd-new-cars": {
+  "hash": "8efb4c317818ec176c46794b004c861d3be39fb6c868aec947bcd2d4d5f20e52",
+  "modified": "2026-10-17"
+ },
+ "campsites-co-uk-campsites-and-resorts": {
+  "hash": "02b11eb6fe4062a33946caff37915b4759f267bf2ebb2e9fee8357cbfe4ff191",
+  "modified": "2026-10-17"
+ },
+ "carexamer": {
+  "hash": "428ba95cf130747277543ee6d640121c7e376519e059c11a2deaf9981eb598f4",
+  "modified": "2026-10-17"
+ },
+ "carmoola-car-finance": {
+  "hash": "352597d57c0d69399dca175c73f425291440ec883212b400bedee51b2ec909c7",
+  "modified": "2026-12-25"
+ },
+ "carphone-warehouse-new-phone-contract-deals": {
+  "hash": "dca0051fc62424eae2ba92edce97a0270a77ca0fd99d64ab9efb08680256b202",
+  "modified": "2026-09-10"
+ },
+ "carphone-warehouse-phones": {
+  "hash": "58632c82a1832790be25f465bd2d2470bb7f14e382d7bddf47470cf207082446",
+  "modified": "2026-09-10"
+ },
+ "carphone-warehouse-sim-only": {
+  "hash": "dab3ae82f1f264909b5b98d313240e63ccc2b9ca0509f494c92b5fc15f051cdf",
+  "modified": "2026-12-20"
+ },
+ "carvertical": {
+  "hash": "e483ba19c247fddc389d7acace5cee7c17761019d5e75bda7fb785653688b2d0",
+  "modified": "2026-10-17"
+ },
+ "carwow-cars-for-sale": {
+  "hash": "9d1a34909438a1356bf57b357ced2999118f7d6f84191642c4725856ceea83c3",
+  "modified": "2026-08-16"
+ },
+ "carwow-sell-my-car": {
+  "hash": "ace152319f7e0a1e8e7e83638917676e7e46628cf10f865efe4d91491701073d",
+  "modified": "2026-10-17"
+ },
+ "catered-ski-chalets-hostels": {
+  "hash": "e08c53b7bcf18ddc61f052ae530c455e0755c5c2fffe845731a79667f4650dd7",
+  "modified": "2026-10-31"
+ },
+ "cazoo-cars-for-sale": {
+  "hash": "ebc258d2112534ca05794f6554b013bca7b8c92522c7ea81d6bfb7c8cc59b34b",
+  "modified": "2026-12-18"
+ },
+ "cazoo-sell-my-car": {
+  "hash": "c4abe7bf815292349c8ad654beb93bb0fc219440209e3ce2d2398f4d808f37ca",
+  "modified": "2026-09-19"
+ },
+ "clickmechanic": {
+  "hash": "0f1f55db334b2979c25a288d6b75ff52d3642d481b8c9a3e42d430199e0269a0",
+  "modified": "2026-10-17"
+ },
+ "close-brothers-savings-account": {
+  "hash": "649523760246b06c4d17bda9a81b1a32d3fda59abc6bcfe508306951b81b66a6",
+  "modified": "2026-12-21"
+ },
+ "comfort-breakdown-insurance-review": {
+  "hash": "306aa30e5fe65e722d37d15f2b2d73690fb35b50d8fab1c192e4a69dff49e972",
+  "modified": "2026-12-19"
+ },
+ "compare-boat-insurance-review": {
+  "hash": "63f27a809979ff1e550c1af82fbd50874d73dd12e19711bdda98cc3751828c6d",
+  "modified": "2026-09-11"
+ },
+ "compare-your-travel-insurance": {
+  "hash": "e8bbfa4e6289b367a9c581ef9a1910106cec89c3b51375b3eeb7d7830ae627f6",
+  "modified": "2026-09-19"
+ },
+ "coventry-building-society-mortgage-deals": {
+  "hash": "2ec62a89f38b760b3fa694007b7813d078efe5cd3d790bfb67440d063d59d887",
+  "modified": "2026-12-18"
+ },
+ "coverwise-travel-insurance": {
+  "hash": "d337eeed9b44fd26ccd5be73356c40d05ecac1436f80c17437942850e704d779",
+  "modified": "2026-12-20"
+ },
+ "cruise-critic-worldwide-cruises": {
+  "hash": "c09fc092a188caf44080288d2833569bbd7863b5934e7fca9e98e4cd250bd14a",
+  "modified": "2026-10-23"
+ },
+ "cruise-nation-worldwide-cruises": {
+  "hash": "4885b8079680ffbaf155e759acd93a0d866f7d42dfcc7bcf4ea1cf69e289b83f",
+  "modified": "2026-10-23"
+ },
+ "cult-beauty-health-and-beauty": {
+  "hash": "8baa73ea4400b9a93031166cf4bd910058ac5a68c14a9eb2aaf201d3a471f49a",
+  "modified": "2026-10-23"
+ },
+ "currys-appliances": {
+  "hash": "8aa57902e3412d9ed2c44ea61e68bd206bef4876c331831996736aa89789276f",
+  "modified": "2026-12-02"
+ },
+ "currys-floorcare": {
+  "hash": "5c434cefad79bfea024cadeddba6bddc8ded5e005b242643ceba019dcaf52463",
+  "modified": "2026-11-30"
+ },
+ "currys-gaming-and-accessories": {
+  "hash": "9e7379aa1bac58cb68a43d9164f749b6698cb8a51a6d8076a67e6a8c008b8eec",
+  "modified": "2026-10-23"
+ },
+ "currys-no-contract-phones": {
+  "hash": "c113418569ecd33a8253170193d39abb34a3b00c8aa3e27cfc3642e1b46edab9",
+  "modified": "2026-12-19"
+ },
+ "currys-smart-tech": {
+  "hash": "67949df69c50e3d1abbad7a47a2c3b3bf101030c2638a89719ebc5486fab68db",
+  "modified": "2026-10-23"
+ },
+ "currys-televisions": {
+  "hash": "61635d4006bc8c01c7e5e2cab4c425319c218cff51a51991dd6a21869abb8a0f",
+  "modified": "2026-12-25"
+ },
+ "cynergy-bank-savings-account": {
+  "hash": "f2f23b1eb11ba583b590d0d5bfb9780fb0801ef2d632d1db7c39e9ce66762309",
+  "modified": "2026-12-21"
+ },
+ "dell-uk-computers": {
+  "hash": "b53281b120c5d8ec5b02aec462564df27ecfd29a9335a6305910def113ba10e4",
+  "modified": "2026-12-05"
+ },
+ "dfds-ferry-tickets": {
+  "hash": "0d43eed80fd223b65618911c03a47deb9545021453221946582db2adcd8d132f",
+  "modified": "2026-12-27"
+ },
+ "direct-ferries-ferry-tickets": {
+  "hash": "786f837fbbb991d52b61d6e477a32eaf3bba4ff136eafb7daf3e88c807b9693d",
+  "modified": "2026-10-27"
+ },
+ "direct-line-car-insurance-review": {
+  "hash": "78351fd46fd4e0dc13bd5e5388141fcdbe004a9fdb527cb75b018a36baa81e20",
+  "modified": "2026-12-25"
+ },
+ "direct-line-landlord-insurance-review": {
+  "hash": "249c79c9f4673a694c282994f6fefe028f2e942c884863bfcf8d0a312e52bd94",
+  "modified": "2026-08-21"
+ },
+ "dragonpass-airport-lounge": {
+  "hash": "5a8f5111efd684c01f2e370ee9f2393bd924dc3ed59c7887817b04a8463c9121",
+  "modified": "2026-10-27"
+ },
+ "dunelm-furniture": {
+  "hash": "9e9cc3474e841d417c88ab5309dcdb5c55e54b2ea3a9d6dcf0cd2ca00f1f0b2a",
+  "modified": "2026-10-27"
+ },
+ "e-on-next-dual-fuel": {
+  "hash": "692c1aad340a87c5b17a8722fe61282fb43991f720a8a0167e4056bcb469c601",
+  "modified": "2026-10-27"
+ },
+ "ebc-brakes-vehicle-parts": {
+  "hash": "c7cd6382bf82e5c5c04a9720138ed3ac270b15fb55f1b05a4306015b26148d78",
+  "modified": "2026-10-08"
+ },
+ "ebuyer-computers": {
+  "hash": "312acf60e45d07acabf60c994f9a22f2d84096df77d849e88fec2874f4911185",
+  "modified": "2026-10-08"
+ },
+ "edf-energy-business-dual-fuel": {
+  "hash": "77ddf13935d5492d8613cec62cc9dc85e13183590735dce9825bf20a1358dbc6",
+  "modified": "2026-10-27"
+ },
+ "edf-energy-dual-fuel": {
+  "hash": "137b2125159f6af71f404e2ab96cfcc30bdca37b54125966c99ddc29def60e17",
+  "modified": "2026-10-27"
+ },
+ "edf-energy-electricity": {
+  "hash": "6873e68c8c2361af8877b0462378dd690e328d90014440b0a79771dbb0992789",
+  "modified": "2026-11-08"
+ },
+ "ee-business-mobiles": {
+  "hash": "e83d2041923b5297a0133f73badcb7c2af87f61c510958df1fdd3fe4e9360a81",
+  "modified": "2026-11-08"
+ },
+ "ee-new-phone-contract": {
+  "hash": "8b53ddf34682dc4344a7a882f565bc33891db7933a3bce94f95936a056c0ed9a",
+  "modified": "2026-11-08"
+ },
+ "envirofone-recycle-your-phone": {
+  "hash": "4d77803b42e67a3e0c332b0aaf63d28f33c44bad1b5517926d2cbd5dd7235008",
+  "modified": "2026-11-08"
+ },
+ "euro-car-parts-vehicle-parts": {
+  "hash": "16e8d926d8b1afb3b30430dae457e5cc2547ad8801e30187967f85d815c4a10d",
+  "modified": "2026-11-08"
+ },
+ "eurocamp-campsites-and-resorts": {
+  "hash": "928655d8e21c2d8c281d9f8a28727c569dd15b3a27ceaa89830f55058679bd63",
+  "modified": "2026-11-08"
+ },
+ "europcar-holiday-car-hire": {
+  "hash": "8cd721aa7f293c64d4eacf5f66e409f3f7fd60735cb86538c682a14b622cbc66",
+  "modified": "2026-11-08"
+ },
+ "eurostar-train-tickets": {
+  "hash": "8ebc9ffec13dd1fd04cddccc793b69e4b96d6832234861f2a4a9e8b2a83774ca",
+  "modified": "2026-11-08"
+ },
+ "eversure-breakdown-insurance-review": {
+  "hash": "96e09eb725ad5935681663d4d53f3e92de72d7ed981e6446c2801f88b6e5fa3e",
+  "modified": "2026-12-19"
+ },
+ "expedia-hotels": {
+  "hash": "34b50f8a09f2c9a3c581cdc439eb6b3a33ac10d157d6561b318545f5e894b375",
+  "modified": "2026-11-08"
+ },
+ "first-direct-1st-account": {
+  "hash": "2d988379d030d3ddb6d5ff27b164214aecaa0cdeb1a3e2c1c3e4382a1ab35ef7",
+  "modified": "2026-12-22"
+ },
+ "fitbit-fitness-wearables": {
+  "hash": "55ebbd3e9ed8a56dfe09443380a4d8e7cfc01c5a9b4b35f2710ebd730490cbf0",
+  "modified": "2026-12-02"
+ },
+ "ford-new-cars": {
+  "hash": "2dfabbbf1dae6be9087ff4007c7527693b733fa9d23b43491e6ae0df3f75c210",
+  "modified": "2026-12-18"
+ },
+ "formula-one-autocentres-servicing": {
+  "hash": "2215cd5afaffaa143b0a36e03d03b17b6872d910d2603d1995788eb7759a32ea",
+  "modified": "2026-12-27"
+ },
+ "game-gaming-and-accessories": {
+  "hash": "63f406b077a142f38f8ecff4f7ff1cde91ddba81f75e74cf5e742078dd1d49fd",
+  "modified": "2026-12-02"
+ },
+ "game-over-bean-bags": {
+  "hash": "cb04a5f48a3c158b3a69d06ef4eebc42a03bc9b288434921d1fac4cca05ac1dd",
+  "modified": "2026-09-19"
+ },
+ "gap-kids-childrens-fashion": {
+  "hash": "26071141d9153c88c5005af2d51696db1ebbd9284bf25c897f371fe600f20fdb",
+  "modified": "2026-12-02"
+ },
+ "garmin-fitness-wearables": {
+  "hash": "73908b74dbef3e4c845a46b0e23f226df362a5c9cf73823c2ed01aef32d60ae1",
+  "modified": "2026-12-02"
+ },
+ "giffgaff-sim-only": {
+  "hash": "4a008dac2b12485103d923ac5f3098a859159eacc77bb98e622137b3308d7823",
+  "modified": "2026-12-20"
+ },
+ "go-compare-phone-insurance": {
+  "hash": "d15922f7aac246c42de939d3f03c91b96d8892c0b25a139ad6c7629f0b20478a",
+  "modified": "2026-12-02"
+ },
+ "google-flights-cheap-flights": {
+  "hash": "812a6c53a215d72af2a702fdce2c4501a3ce606beaa9d6db5aee4031e07537a2",
+  "modified": "2026-12-02"
+ },
+ "google-store-smart-things": {
+  "hash": "057b9bb6e78867aac402e788a85999423cfc7da973005ae8c47a2d13c36a3f7a",
+  "modified": "2026-12-02"
+ },
+ "gusto-camp-campsites-and-resorts": {
+  "hash": "090d3776f1d28a8adae43afc80649da853e97b6f9810de0189484f83abbacec0",
+  "modified": "2026-10-08"
+ },
+ "habitat-furniture": {
+  "hash": "abbc542c5dd30388d36dc72b62388bcf09ad57e610150447cf38587ef56b8ec2",
+  "modified": "2026-12-02"
+ },
+ "hastings-direct-car-insurance-review": {
+  "hash": "d0f2e38176e549d5023eaebd032bc3ae479c0b42dff6e9f7530d2c501461b08e",
+  "modified": "2026-12-27"
+ },
+ "haven-knox-johnston-boat-insurance-review": {
+  "hash": "a4f7d811a38d52d6fa2dab02223fa656d71938128b8caea6f5a34803fe5ea9ff",
+  "modified": "2026-12-18"
+ },
+ "hey-broadband": {
+  "hash": "eae27e5973cf464836bf6b1aa3c10c0a02360cf5ae2a015843726993eb441957",
+  "modified": "2026-09-19"
+ },
+ "hipcamp-campsites-and-resorts": {
+  "hash": "f6a577eedccb7d75f405c7ddd12b03b61c7d868e8417bf779a19f4e406a004ba",
+  "modified": "2026-12-02"
+ },
+ "hiscox-tradesman-insurance-review": {
+  "hash": "cd588b318b9159b21143248375c559a167dc65a9f827c2b2c41ab421ddadfa8a",
+  "modified": "2026-08-30"
+ },
+ "hm-womens-fashion": {
+  "hash": "b26da042b60dd25bd616d6ac65822e5722710b89ed93248abc5d51416aa4269c",
+  "modified": "2026-12-02"
+ },
+ "holiday-autos-holiday-car-hire": {
+  "hash": "c4258192c14312a263065ac037e11ff759a140b6a3aca1f0660e25a515c501cc",
+  "modified": "2026-12-27"
+ },
+ "holiday-extras-airport-parking": {
+  "hash": "bf3f7a64ceb965e9b6c35af9e5c3e463cbeb95c311bf613dafcd0b3283fc1bc1",
+  "modified": "2026-12-25"
+ },
+ "home-emergency-assist-plumbing-insurance": {
+  "hash": "1e148bb5adea7e6213d6269800928ab7052e647dab0c6aa074bc9dc0960b15b1",
+  "modified": "2026-12-21"
+ },
+ "homeserve-plumbing-insurance": {
+  "hash": "4f358f8a148ee25769d1a6fd399cd846281bb5efa9265f70169457021e68f57f",
+  "modified": "2026-09-19"
+ },
+ "honda-new-cars": {
+  "hash": "cf0fa00273417de1c24ce4bb880219465a8c45812b1358c49e78db6075724e6c",
+  "modified": "2026-12-02"
+ },
+ "hostelling-international-hostels": {
+  "hash": "f908da6b85e32875595b882ee43997148b07a7f8bf78ceb4ea2118c2101bd6df",
+  "modified": "2026-12-25"
+ },
+ "hostelworld-hostels": {
+  "hash": "17cec58a5044833c9fef618cb97d1873833eb2c484b3c4ef8d565fe2b55b47d4",
+  "modified": "2026-10-31"
+ },
+ "hotelplanner-hotels": {
+  "hash": "81824a42cacd853b4ba7933dd321d5dfdaefd2fde8cbe22ffd7fd782a719cd27",
+  "modified": "2026-09-24"
+ },
+ "hotels-com-hotels": {
+  "hash": "c36151ba99c993a2a298ca48b571442b98dd36027c29ca2ffc56a512ffa570bc",
+  "modified": "2026-12-02"
+ },
+ "hp-uk-computers": {
+  "hash": "592fcc43b5e5aaa1110f37feaead3d88aff6ee0f19f1eeb9f839d99988797830",
+  "modified": "2026-12-02"
+ },
+ "hpi-checks": {
+  "hash": "0dbd3064cdaab23568619317854e24bea9831bdc386759786293ef6f112f219f",
+  "modified": "2026-09-10"
+ },
+ "hsbc-credit-cards": {
+  "hash": "627e552dfef0b7109de6376ed309e482a890becb3e549e953ba52627c3dbdb6b",
+  "modified": "2026-12-21"
+ },
+ "id-mobile-sim-only": {
+  "hash": "bdac8975d96f9657dd65d79f45e61d32e9afa619d89f1fd8f92482676b3b0f1c",
+  "modified": "2026-12-20"
+ },
+ "ikea-furniture": {
+  "hash": "6f9ade43c19c33d02f4042a8625f1a909eae189052883a5de0c970f00ad230af",
+  "modified": "2026-12-02"
+ },
+ "insurance2go-phone-insurance": {
+  "hash": "ea9521960221a68a656c487f79368e0d3caa34d4787c57704a0764b8752d05ad",
+  "modified": "2026-12-18"
+ },
+ "insure4boats-boat-insurance-review": {
+  "hash": "15fa80fdcb876993091d1a91e076d39001088bb20d88e172ec669de55ccc34d8",
+  "modified": "2026-09-11"
+ },
+ "insuremore-travel-insurance-review": {
+  "hash": "ade0ac551cb6567a396a409dd32bd4d06f641b5f5e93bbababb02ae8b4cc9fe4",
+  "modified": "2026-09-11"
+ },
+ "john-lewis-home-insurance-review": {
+  "hash": "d1f40caa40f76ae340d46ab725d932a800ed7a19230471a6203c3686541ef9dc",
+  "modified": "2026-08-21"
+ },
+ "john-lewis-smart-home": {
+  "hash": "5ccf734a022ba710b1be8c0c2827ac39639b2306e6ff0caff67b30f9bee07e2b",
+  "modified": "2026-12-02"
+ },
+ "john-lewis-televisions": {
+  "hash": "93a5e6d7cc45a967bc70148eb27ae47ca63bbf50143e5c68ab1c58f51ecf31c7",
+  "modified": "2026-12-25"
+ },
+ "jojo-maman-bebe-childrens-fashion": {
+  "hash": "c51da88603ae8068b33f5d28784631f8b78b78f383b310fe01783aa0ac398242",
+  "modified": "2026-12-02"
+ },
+ "kayak-cheap-flights": {
+  "hash": "ede4f498aac23949f322facfc5c89438f1ada37daaa907f91cf711dfaf5521b5",
+  "modified": "2026-12-25"
+ },
+ "konnect-satellite-internet": {
+  "hash": "34153e8f120bbe265f024d135dd9e0b962bc9ca8deaaa72381080bda61c04730",
+  "modified": "2026-12-05"
+ },
+ "kwik-fit-servicing": {
+  "hash": "39a570fee6aa1527991e72163c1cbb15640f5955027e68cdcbad87fcd0999f50",
+  "modified": "2026-09-10"
+ },
+ "kwik-fit-tyres": {
+  "hash": "568f44a9c983afee47177bc9452ce9dcec409d68db3fb5582a13b08fc276c67c",
+  "modified": "2026-12-27"
+ },
+ "laterooms-hotel-deals": {
+  "hash": "18699d7cf4124d3720f72a6827ef28d3c73dc1429e563189eb3aee4b027e08af",
+  "modified": "2026-09-19"
+ },
+ "le-boat-uk-boating-holidays": {
+  "hash": "f9e5c0d2eb56ef1a262dae7191245d883e7d698198fb84b3e3e2954d63119b07",
+  "modified": "2026-12-02"
+ },
+ "lebara-sim-only": {
+  "hash": "1ae644329d6bf0a90d4ed4cbdebb56fa65bf665a2460f3793623d0d093923121",
+  "modified": "2026-12-25"
+ },
+ "leeds-building-society-cash-isa": {
+  "hash": "544e3366ee22921d996583e501a82445690e74bef07a775bc61787d014e304c1",
+  "modified": "2026-12-18"
+ },
+ "legal-general-life-insurance": {
+  "hash": "2700fd75da93533f0f356db4bf08b443db8f4725cb66c9ed724220b8e89d2601",
+  "modified": "2026-09-10"
+ },
+ "legal-general-pension": {
+  "hash": "8b10cd290cc07c9fd9ad2e05aa154f4264c1345d9f26446c3f7b586f5d470b5b",
+  "modified": "2026-12-27"
+ },
+ "lenovo-uk-computers": {
+  "hash": "cdd2ca594e403b609afa6e462186e02dde8d1bf9012df16f31c55d1617c666ca",
+  "modified": "2026-12-19"
+ },
+ "lg-uk-televisions": {
+  "hash": "8834bd4480e47d148101faba1cde80382928ee08976d7b167977189b261d5539",
+  "modified": "2026-12-19"
+ },
+ "lner-train-tickets": {
+  "hash": "0c682a6e463d0e5a6a14507d8220442c2755e27a9da94497c3eba8286bd47f3b",
+  "modified": "2026-12-02"
+ },
+ "logitech-g-gaming-and-accessories": {
+  "hash": "06ecb41ead194532081d7829a084a6b999e85b37df4ff54111f22022daa0aadb",
+  "modified": "2026-12-02"
+ },
+ "lookfantastic-health-and-beauty": {
+  "hash": "e8489b63a40c3c2601ff7dce91c9c8fabdb9a21424889b040b02b181fae3e073",
+  "modified": "2026-12-02"
+ },
+ "looking4parking-airport-parking": {
+  "hash": "73ea1b4f31c993e82c6b2ff361f8ea24b83044096b02c74dc565764e6f2fc60f",
+  "modified": "2026-12-02"
+ },
+ "loungekey-airport-lounge": {
+  "hash": "9f02877b686142972d1c1ac182edb97759d978867899f395ecd6cf448a996806",
+  "modified": "2026-09-22"
+ },
+ "loungepass-com-airport-lounge": {
+  "hash": "a3ad4adc42a88f81c5af11c37451fd3ac48a619797ec7289806f6e3ae6f70069",
+  "modified": "2026-10-08"
+ },
+ "luxury-escapes-exclusive-hotel-deals": {
+  "hash": "3e4cd91c71bbb51e1e80d002f0c2de25b11b33d6ef80d838218bf6bdb40c8705",
+  "modified": "2026-10-08"
+ },
+ "lv-home-insurance-review": {
+  "hash": "5afa760678a4e8c2d013a1e24cfcc6db49a7d1be223816b9d4baeba91957818b",
+  "modified": "2026-12-27"
+ },
+ "made-com-furniture": {
+  "hash": "1bd91767a30e89d3317cf3c1778437b4dda7d6b91ed447d2e69be17939e403a0",
+  "modified": "2026-12-02"
+ },
+ "marks-spencer-childrens-fashion": {
+  "hash": "f2b17ab55e64652d0acb24ae6e97912e8ca5ffaf60f74133b54d289fec157c9c",
+  "modified": "2026-12-02"
+ },
+ "mazuma-mobile-recycle-your-phone": {
+  "hash": "419a36c844d57c1764b8d0e14e49e0f5341ba18e234526a7222c01613f0b9e0e",
+  "modified": "2026-12-02"
+ },
+ "mercedes-benz-new-cars": {
+  "hash": "fc2c8757642ea4d70c2d43cdf12cd6d9572aa8cf3bc752ec6f0e112f3a64785e",
+  "modified": "2026-12-18"
+ },
+ "missguided-womens-fashion": {
+  "hash": "e475435cac5a3510393d0f8fcb246d058cc76455bc0a0c75bc168cf9e15d5139",
+  "modified": "2026-12-02"
+ },
+ "mobiles-co-uk-no-contract-phones": {
+  "hash": "2e500a403d7fb227831215fde7b8ae9a1cdfec80b7ffa0262675496c8ca5a9d8",
+  "modified": "2026-12-02"
+ },
+ "momondo-cheap-flights": {
+  "hash": "d380699b131e139f448214b0514a608ef839f140dc2c9a42f8b9086abd284ce7",
+  "modified": "2026-12-02"
+ },
+ "moneybox-cash-isa": {
+  "hash": "51ee6971f23f9ca5bb2f5b50a7a200711ccba4f83f2e06f893e5b6a596d5bc1c",
+  "modified": "2026-12-18"
+ },
+ "monzo-current-account": {
+  "hash": "0babdcd765068a2204093a3a0169daf8b45e224a73a695b3bded1437225d09eb",
+  "modified": "2026-12-22"
+ },
+ "moss-bros-mens-fashion": {
+  "hash": "c92c01515fc79a1f0bcd4620037707dc06c487cc4c88fa548144d5c986681d65",
+  "modified": "2026-12-02"
+ },
+ "motors-co-uk-cars-for-sale": {
+  "hash": "0b2bf34ade9e029daa5d57c94e6a774c332ad68312ed06741d1296a04f97cfe3",
+  "modified": "2026-08-16"
+ },
+ "motorway-sell-your-car": {
+  "hash": "84c85d27a2cd150bc43f94e12cd0985bf7770d5c170a713f7cffecbd86a2a485",
+  "modified": "2026-12-02"
+ },
+ "mr-clutch-servicing": {
+  "hash": "76f430d4ca6ba5cb6cbd7ebedfd39cddccca4613d6d68cdf18c14d6f4ac030d5",
+  "modified": "2026-12-02"
+ },
+ "msc-cruises-worldwide-cruises": {
+  "hash": "8a4634989c36a9229d081d4fbf99636ddf7eb77f8b5dd0a32cbdb3a6697e6b25",
+  "modified": "2026-12-02"
+ },
+ "musicmagpie-recycle-your-phone": {
+  "hash": "42806744d661cc3f34ec54574d3ae03dd365d15818500acf1f5522d811717c4c",
+  "modified": "2026-12-02"
+ },
+ "my-car-inspections": {
+  "hash": "d3aa769cbd984a2beaa1997ad4df9348304a1620233975077fadae8600116a29",
+  "modified": "2026-12-02"
+ },
+ "mymoneycomparison-breakdown-insurance-review": {
+  "hash": "7aef8adc629f7e547d63b7f9636885c498059b9aee647f6bb805f40437ef8481",
+  "modified": "2026-12-19"
+ },
+ "mymoneycomparison-com-life-insurance": {
+  "hash": "ed2a6cdca7fa5633c5b85fdf03d487d8f0cee029e4c04cec053667b6f9fb2c14",
+  "modified": "2026-10-08"
+ },
+ "mytyres": {
+  "hash": "7b6c7dc1479692dd416d61bedf36aa8ec347630cb68e304ea829d8da6e2e766d",
+  "modified": "2026-12-02"
+ },
+ "national-rail-train-tickets": {
+  "hash": "ac73ddac17566569994b234d2a02dbf84d4ef921e1ef66424987fb00b2b0ceb0",
+  "modified": "2026-12-02"
+ },
+ "national-tyres-and-autocare-servicing": {
+  "hash": "c6e4cd98dca2f7d6c46e318803066f3ab24c65261806d65a37c3660e36a3d81f",
+  "modified": "2026-09-10"
+ },
+ "nationwide-cash-isa": {
+  "hash": "c11f74eb3bf611629e75710673778a38b9e788ab2c7a201c07a0b545ddccfedd",
+  "modified": "2026-12-18"
+ },
+ "nationwide-flexdirect-account": {
+  "hash": "60304a6f24b3f5a7a3a4b38aa018dd9b4956b22e4f38497565eb98c839e17873",
+  "modified": "2026-12-27"
+ },
+ "nationwide-mortgage-deals": {
+  "hash": "ff56e8543fda7a0586d3c6875cfa7c3ba9c789dc434e50850afadbc8d6ffd3ef",
+  "modified": "2026-12-18"
+ },
+ "nationwide-savings-account": {
+  "hash": "94d04c913f882f95f78c4318191cb85a850464ae597a27e071f0582e0f6a16d4",
+  "modified": "2026-12-21"
+ },
+ "natwest-credit-cards": {
+  "hash": "93676ebc4eee445c121f46b6ef184659808f7c4a7931e9f130e84f7f3f9439c0",
+  "modified": "2026-12-21"
+ },
+ "natwest-personal-loan": {
+  "hash": "199a971df56a95b0d5f08d8922c13f90dd8eaac27788e6ebdab57b05f1fb1d28",
+  "modified": "2026-12-25"
+ },
+ "next-childrens-fashion": {
+  "hash": "612e19fc34e2b59bb34190acbceb1b2d145f68783ae58093dc2bfe737d40bc09",
+  "modified": "2026-12-02"
+ },
+ "nissan-new-cars": {
+  "hash": "8f40e8ef8213dace64b862d8b9c061b446c3228c9d941b5a18ca1015c87b205c",
+  "modified": "2026-12-05"
+ },
+ "noble-marine-boat-insurance-review": {
+  "hash": "3423a4a47f88aa4025cb02d5013a81059fd7b20c517f6cfbf00010aa569a8f99",
+  "modified": "2026-09-11"
+ },
+ "o2-business-mobiles": {
+  "hash": "dc00da882358bf2c10070578c78eff61f886f6035e61b7abcea11909c2f3bce8",
+  "modified": "2026-12-05"
+ },
+ "o2-new-phone-contract": {
+  "hash": "aace835150ffb23aafcc1a145aad5ab9964f90843094cf91d26637e0b14f1236",
+  "modified": "2026-12-05"
+ },
+ "o2-recycle-your-phone": {
+  "hash": "45a4ea63105c8269c83fc9bc276c7b1d4be58eabd03dd0ad662f87b1846014a7",
+  "modified": "2026-12-05"
+ },
+ "ocado-groceries": {
+  "hash": "18e2bc3b19db544650dbcbb92a8a68a15b987106f0f49bdea032a6d4d5b08bbd",
+  "modified": "2026-12-05"
+ },
+ "octopus-energy-business-dual-fuel": {
+  "hash": "1504ccecf1fdced34f2109b248d2e7d02f2e1fbae3dcd4101c6d2d93bfb34509",
+  "modified": "2026-12-05"
+ },
+ "octopus-energy-dual-fuel": {
+  "hash": "b4daad32d9e70f52403df6981c460c820b93ab606c4582ee6b107a33388199c9",
+  "modified": "2026-12-05"
+ },
+ "octopus-energy-electricity": {
+  "hash": "463aa03f104e16a4d7c21e2d3bd711c3af0060394213a79285c7d1f0669e72ec",
+  "modified": "2026-12-05"
+ },
+ "octopus-energy-gas": {
+  "hash": "38d691631137d36591705de2347c9fb7e262d90548bc7bdad97f4e2a4723966f",
+  "modified": "2026-09-19"
+ },
+ "oneweb-satellite-internet": {
+  "hash": "0d682f87ff0afae4f7fb5d6ec508246bc5c1c728bbbc03c7fffda2e3cd936303",
+  "modified": "2026-12-05"
+ },
+ "online-car-parts-uk-vehicle-parts": {
+  "hash": "4454d2201eccec25ba18bceda1929868d9e5698fb8303b75679ff4962408d884",
+  "modified": "2026-10-08"
+ },
+ "ovo-energy-electricity": {
+  "hash": "7c552bd6622f01f4b7691ffd7c7ceeb85379c1a1932f338490246b3fd7e59045",
+  "modified": "2026-12-05"
+ },
+ "park-and-go-airport-parking": {
+  "hash": "bb104157f08f80128ba651d0311ec71c042cd86bbe8ea1cdc9e3080cb0bea447",
+  "modified": "2026-10-08"
+ },
+ "parkers-cars-for-sale": {
+  "hash": "037d5af703e5830378a9f23afc7aabb949a33da30875be3ed1028653b8898f88",
+  "modified": "2026-08-16"
+ },
+ "pensionbee-pension": {
+  "hash": "eddc730c8215fdf736d6abd09f09d22412902e73420d6eb6a340d638461dc357",
+  "modified": "2026-12-22"
+ },
+ "performance-direct-motorbike-insurance-review": {
+  "hash": "56c52d3fe797d9675960dc9742f671f08d0e49cad963763101caf639bdc8e58d",
+  "modified": "2026-09-10"
+ },
+ "philips-hue-smart-things": {
+  "hash": "0b110cdeb6e62d56c20f866e324b0f85cce1f7b79b0cb02b0dc1e963f632e728",
+  "modified": "2026-12-05"
+ },
+ "pitchup-campsites-and-resorts": {
+  "hash": "e0ad4094e2b93996c47deb52129bf9f77b4247a25bd8aed4ef8490aea8e296e5",
+  "modified": "2026-10-31"
+ },
+ "po-cruises-worldwide-cruises": {
+  "hash": "ed89402d57d94d4f412a5ffedf66dd3d58fb572d0ca33b4c0d15249b07475859",
+  "modified": "2026-12-05"
+ },
+ "po-ferries-ferry-tickets": {
+  "hash": "e7968a2dd1c1ee90b0486b97344b7604ada48f46d2eef67dce89e6e6e99deb49",
+  "modified": "2026-12-27"
+ },
+ "polar-fitness-wearables": {
+  "hash": "9b3568911de555f471e209cb9f287ec5554e62b861e31d0254e45125e6c91cdc",
+  "modified": "2026-12-07"
+ },
+ "priority-pass-airport-lounge": {
+  "hash": "88e5928b3e5750f0b5885290411a813f4c0ad5b5c6735c1d79a559a448d824c8",
+  "modified": "2026-12-05"
+ },
+ "protect-your-bubble-phone-insurance": {
+  "hash": "b2efbed54ca44828c902925bbeb058f4275ccf11a569245c2cc89f93fff1101d",
+  "modified": "2026-09-19"
+ },
+ "purple-parking-airport-parking": {
+  "hash": "48863fc383eff027a6d2ccf2e03e71fd645e33f73886d1f826c88d4e4d546872",
+  "modified": "2026-12-25"
+ },
+ "quick-mortgages": {
+  "hash": "8aa33501fba02a38c9531568a1f5968bc0f464c25a09b07d28b531b79a318715",
+  "modified": "2026-12-18"
+ },
+ "quotezone-car-insurance-review": {
+  "hash": "beaf5d87eb60e270fcb7678f21ffe1b6774db64f48958b224e1e7f33c54b8d39",
+  "modified": "2026-12-20"
+ },
+ "quotezone-home-insurance-review": {
+  "hash": "e39a986c8edc4fa6d53a5786a917b2eb8e063c5fbbb7fc10f7a775d7e314d80e",
+  "modified": "2026-08-16"
+ },
+ "quotezone-landlord-insurance-review": {
+  "hash": "eb7d39a74c3309eb0b1167ec45cd18f96920a006cc99aab61b714f07c5bd6c15",
+  "modified": "2026-08-17"
+ },
+ "quotezone-motorbike-insurance-review": {
+  "hash": "89f6fe7ca4ed734d09ccacc749608816a0937a114610742db70c9f04cb12e659",
+  "modified": "2026-08-18"
+ },
+ "quotezone-tradesman-insurance-review": {
+  "hash": "2bfc0524e45a4fd5604c2003f716dc883c88a5d5ff5603facf0a1f2366342b05",
+  "modified": "2026-08-19"
+ },
+ "quotezone-travel-insurance-review": {
+  "hash": "f668a8510496273e0b34e8be3c8240e401f61ccf04ceb6fba8ca96ece6eebf0d",
+  "modified": "2026-09-11"
+ },
+ "quotezone-van-insurance-review": {
+  "hash": "04b2100e32ae89ea1431b5d900cd2aafa71ee4c05be4067fcfc06982f571a241",
+  "modified": "2026-08-19"
+ },
+ "rac-vehicle-history-check": {
+  "hash": "e34bec2affe0a6df7088793b0ecff9712e10380d75f53b9a1707c1b8b96a6925",
+  "modified": "2026-12-05"
+ },
+ "rac-vehicle-inspections": {
+  "hash": "7979f54a0689b73e9ba29295c6208b8827d991014016165eb2e4876ac0bb7bfa",
+  "modified": "2026-09-19"
+ },
+ "razer-gaming-and-accessories": {
+  "hash": "339395edbc33eca353a889a6f279d13cfdec420f8a036138aceba336146c9512",
+  "modified": "2026-12-07"
+ },
+ "rentalcars-com-holiday-car-hire": {
+  "hash": "22fa28f228bd87fbbb21e28944519d4400d3edf0e6887d2095dff333c690d6c3",
+  "modified": "2026-12-07"
+ },
+ "richardsons-boating-holidays-uk-boating-holidays": {
+  "hash": "8413216e943207092fe44e7bc1034919f45c686abca7f96d22fa3d6fd6654c26",
+  "modified": "2026-12-12"
+ },
+ "river-island-mens-fashion": {
+  "hash": "d8b2296e9f1d0ad37b70ffe62661d26a291a5abb5d3b91d0860055441bee8b99",
+  "modified": "2026-12-07"
+ },
+ "row-co-uk-phone-insurance": {
+  "hash": "606ccb925ff490013483d9dcfbc275ee8d42093ddede6ad729f7824af999d948",
+  "modified": "2026-09-10"
+ },
+ "royal-caribbean-worldwide-cruises": {
+  "hash": "611cd0ef6e814869d48017afff1f9ff1fd22908e75bc3428f2768fb3355652aa",
+  "modified": "2026-12-07"
+ },
+ "saga-landlord-insurance-review": {
+  "hash": "1acd43721d5c0c1fff1d4f7dba8e732db20ab67484033e6fb9a1f9da2bc7e0bd",
+  "modified": "2026-08-30"
+ },
+ "saga-travel-insurance-review": {
+  "hash": "fdc1cf071b64c5f9684a33fcaa3706a1a35fb99743b2afb207ab7d3a8e0a3dc3",
+  "modified": "2026-12-21"
+ },
+ "sainsburys-bank-over-50s-life-insurance": {
+  "hash": "232a685be4eb0bb3a934c35b27b17fc6bbbeb73eae27f2614fe552e1e9a01e9f",
+  "modified": "2026-12-12"
+ },
+ "sainsburys-groceries": {
+  "hash": "1d7393de7fa1254804d89198afda3a126cbbdcc85ca26afccbad8749d0bde55f",
+  "modified": "2026-12-13"
+ },
+ "samboat-boat-rental": {
+  "hash": "6279a0622448ab0b2e00b897df0f39ae584653ddd6482eb517320444c13a5cd0",
+  "modified": "2026-09-20"
+ },
+ "samsung-no-contract-phones": {
+  "hash": "8555330f50391eea464d0227d5838bc0325dd4c263db0735d14dbfb5b1a9eed2",
+  "modified": "2026-12-13"
+ },
+ "samsung-uk-televisions": {
+  "hash": "be4dbe5ba3b4c76f5832e92ca39df462cbc9449ceaa538fb415b5a2a75fa5e1c",
+  "modified": "2026-12-15"
+ },
+ "samsung-wearables-fitness-wearables": {
+  "hash": "556766a539537600b1a9be32b4bbd6c8fd6f2c8643be3ed5319880637363c143",
+  "modified": "2026-12-15"
+ },
+ "santander-credit-cards": {
+  "hash": "9c2922073f6bb443a6d39fa2a583ddfbf095834bc15e7cf403c066695c7f8d5d",
+  "modified": "2026-12-21"
+ },
+ "santander-edge-account": {
+  "hash": "c5b1cf2de2d163db05b8e3f347650474a68fc756ff8913471953a51cb084db2c",
+  "modified": "2026-12-22"
+ },
+ "santander-mortgage-deals": {
+  "hash": "e86100033c05d2894660ba2617a08842b49320e944609527a6a215e0b47bfec7",
+  "modified": "2026-12-22"
+ },
+ "santander-personal-loan": {
+  "hash": "15ec38143f5f4dba0ea34b6e6fb031da53c829a31e02bd9ce1880209af8657e5",
+  "modified": "2026-12-25"
+ },
+ "santander-savings-account": {
+  "hash": "6bcbf32e4a992a8b6b189a427362018189b1e5a05c6ca997f940f1083899bfd4",
+  "modified": "2026-12-21"
+ },
+ "scottish-power-business-dual-fuel": {
+  "hash": "9d4900ecce17bb7e998aa810f86dff572527fba3aff917acae02ad875251e3d7",
+  "modified": "2026-12-16"
+ },
+ "scottish-power-electricity": {
+  "hash": "a9a4d7a22a3581a7dfef6215a39671429c16dc85f147c7f17e3b2973a4ff0e9e",
+  "modified": "2026-12-16"
+ },
+ "secret-flight-club-cheap-flights": {
+  "hash": "37583108be317ca4e623af600d461b6339dfe49c6c8b059691c13d037248aaaa",
+  "modified": "2026-10-08"
+ },
+ "shepherds-friendly-over-50s-insurance": {
+  "hash": "d65f881f3e31d2cea24e9e12b9ac63db49a01693db25a5ad677adcc67a15bbfa",
+  "modified": "2026-12-16"
+ },
+ "simply-business-tradesman-insurance-review": {
+  "hash": "c86b3db077484c49ce56368ab1afb126c2c6bf9303536436d73e1fd3b5b9bedf",
+  "modified": "2026-09-10"
+ },
+ "sixt-holiday-car-hire": {
+  "hash": "2174d6a4867f7d3f12f91821e5df0810efcb2cee2de6950ea8a890c6f50cff83",
+  "modified": "2026-12-16"
+ },
+ "sky-broadband": {
+  "hash": "6c6e3442bc1d80af2110b231eed19e0370e96c3410cb75ff9464ec1495676283",
+  "modified": "2026-12-16"
+ },
+ "skyscanner-cheap-flights": {
+  "hash": "3c98038bec040d9073af4a3086de9c8638bada9654a26f3b26ba5a67a114c889",
+  "modified": "2026-12-16"
+ },
+ "smart-cover-plumbing-insurance": {
+  "hash": "3c8dacd5f565ea7a9fc91b98971dde51147bcb5b18c72a2c839adb9763c799e3",
+  "modified": "2026-12-18"
+ },
+ "smarty-sim-only": {
+  "hash": "af89604fb5ada0f8fc51d8b3e9817f6121135b0f7337ad10553b06ac14522957",
+  "modified": "2026-12-20"
+ },
+ "so-energy-gas": {
+  "hash": "d06b193084adb2d9186838ae0dc154625a55a2018e1b9ae486f83dc4395b83fd",
+  "modified": "2026-12-16"
+ },
+ "st-christophers-inns-hostels": {
+  "hash": "b1192d6b9f5bd07f7119977713f7edc28ab2a0efa317604153566f73ad5bbd2d",
+  "modified": "2026-11-01"
+ },
+ "start-rescue-breakdown-insurance-review": {
+  "hash": "8de6f05f2b8b032a6e446db0e75d1ae3c914733a65ec9c65d62615ab50d9038e",
+  "modified": "2026-12-25"
+ },
+ "tesco-mobile-new-phone-contract": {
+  "hash": "ef5266cbe469f4c5960dd304361ac712315d36940f30bf891e434d8c5f13d745",
+  "modified": "2026-09-10"
+ },
+ "the-aa-breakdown-insurance-review": {
+  "hash": "4fe3164367aaf95debd2706131172fb82506dba1c4b1cbd2e35fffb585d7104a",
+  "modified": "2026-12-19"
+ },
+ "the-aa-europa-bike-insurance-review": {
+  "hash": "31d3d879c509997578e298cc9c611be8dfbcede7d80e42d3a7d59681a74ef258",
+  "modified": "2026-08-30"
+ },
+ "the-aa-van-insurance-review": {
+  "hash": "4ceabe4de3dc1c697a1f01f1b17a379331cf7c9fd5072c744f7d0b26008796b6",
+  "modified": "2026-08-30"
+ },
+ "the-battery-guys-vehicle-parts": {
+  "hash": "c37a071a2bafc359d13d3a64b637dba32c01cddbeb3ef98fd27b723f22eb6a70",
+  "modified": "2026-10-08"
+ },
+ "three-business-mobiles": {
+  "hash": "fecb1dc4ac2d636a85395717b616b4a4bdeaed9502300397a41f68fa29128a15",
+  "modified": "2026-10-08"
+ },
+ "three-new-phone-contract": {
+  "hash": "39fffeb3141544885453b0346d88a64673ff238ca1c25a04f81af8485d733f89",
+  "modified": "2026-10-08"
+ },
+ "total-car-check": {
+  "hash": "c05482eae9df0461e122a68c7764d0ce95aceb6d11db7b093bcba59245b9a065",
+  "modified": "2026-12-18"
+ },
+ "towergate-boat-insurance-review": {
+  "hash": "c2f988f2ec320fb70642aef65146a35d724d1776b096d2b50c284f8b68e7bb5d",
+  "modified": "2026-12-18"
+ },
+ "towergate-tradesman-insurance": {
+  "hash": "fb8685f11231e9981fc5e62f567254b690e460ff2ff7455862614a3a9d5a8522",
+  "modified": "2026-09-21"
+ },
+ "trading-212-cash-isa": {
+  "hash": "7abe2a0200fc390d3bcc7b793769d650df1c0ed0f97c6354f18788706ea7f214",
+  "modified": "2026-12-18"
+ },
+ "trainline-train-tickets": {
+  "hash": "f2df67fad752bbcd36ec96cfb78a4e9550cd1e2c8acf5256a1a7c5174611044f",
+  "modified": "2026-09-20"
+ },
+ "trip-com-global-hotel-deals": {
+  "hash": "269282f75ce61e1ccf2d5d048456a42874af3b0526a68c599e53696af87f79ed",
+  "modified": "2026-10-08"
+ },
+ "tyres-net": {
+  "hash": "d3832c811a34f2b1d606ba5e190f19ed748a6685d9f12d9d14ce49d437621566",
+  "modified": "2026-12-20"
+ },
+ "uk-balance-transfer-calculator": {
+  "hash": "e6c3391b94c796dda0951024a8fdb541620058f816380d6a5b6f8c7931084c2d",
+  "modified": "2026-12-21"
+ },
+ "uk-broadband-mobile-price-rise-calculator": {
+  "hash": "7e4b0bbf89d736b3211d6bc28bb24c4be41787965f20cc82a48d552ba959db77",
+  "modified": "2026-12-21"
+ },
+ "uk-broadband-mobile-price-rises-2027": {
+  "hash": "88ff48bd3e0bbf74ffaccfe7e8dcda1b87e7d56e069c4c07a720a99bcace2976",
+  "modified": "2026-12-18"
+ },
+ "uk-cash-isa-vs-savings-tax-calculator": {
+  "hash": "c472fed3758a50ba22a9e613074eca3489b3b7fc10c0aca3542dbacfb857f6b3",
+  "modified": "2026-12-19"
+ },
+ "utility-warehouse-dual-fuel": {
+  "hash": "815af8b37d7b85c0721a339e8bf466460ef29c136099c1e373ee1ab910791e6f",
+  "modified": "2026-10-08"
+ },
+ "utility-warehouse-gas": {
+  "hash": "14ec6128f32f8c4c29d4aa8c3b4f2192c6ad257e804ac9787c6e2a7b67bb12d8",
+  "modified": "2026-10-08"
+ },
+ "voyager-travel-insurance-review": {
+  "hash": "9f7283f66ab28dd517551935192eb7f72470608169a31d37b34b53d07792a312",
+  "modified": "2026-09-11"
+ },
+ "wicked-quotes-motorbike-insurance-review": {
+  "hash": "bb3048acc6029d1f5c06a2c4dbf222a7ba52ae9b681aa89683f7b7ed34686283",
+  "modified": "2026-09-10"
+ }
+}

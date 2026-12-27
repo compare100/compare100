@@ -1,11 +1,11 @@
 [
  {
   "slug": "moneybox-cash-isa",
-  "title": "Moneybox Cash ISA Review",
-  "meta_title": "Moneybox Cash ISA Review 2026: The 4th Withdrawal Trap",
+  "title": "Moneybox Cash ISA Review: 4.50% Open Access vs Standard Cash ISA",
+  "meta_title": "Moneybox Cash ISA 2026: Rates, Bonus and Withdrawal Rules",
   "meta_description": "Moneybox Open Access Cash ISA pays 4.50% AER from £1 with unlimited withdrawals, beating its 4.00% standard Cash ISA and its 0.75% 4th-withdrawal drop.",
   "checked": "18 December 2026",
-  "intro": "<p>Moneybox's Cash ISA range has flipped upside down. Its <strong>Open Access Cash ISA</strong> now pays <strong>4.50% AER (variable)</strong> from <strong>£1</strong> with <strong>unlimited withdrawals</strong>, including a 1.00% bonus for 12 months over a 3.50% underlying rate. Meanwhile its standard <strong>Cash ISA</strong> pays <strong>4.00% AER (variable)</strong> as a new-customer rate dated 1 December 2026, made up of 3.70% underlying plus a 0.30% 12-month bonus.</p><p>The standard Cash ISA still carries the same sharp penalty: <strong>a fourth withdrawal in any 12-month period collapses your rate to 0.75% AER</strong> for the rest of that period. Letting your balance drop below £500 does the same thing.</p><p>For the first 12 months, Open Access pays 50 basis points more with no withdrawal cap and a £1 minimum. The only catch is year two: once both bonuses expire, Open Access drops to 3.50% while the standard Cash ISA reverts to 3.70%.</p>",
+  "intro": "<p>Moneybox's <strong>Open Access Cash ISA pays 4.50% AER (variable)</strong> from just <strong>£1</strong> with <strong>unlimited withdrawals</strong>, combining a 3.50% underlying rate with a 1.00% 12-month bonus. That makes it the highest-paying variable Cash ISA in this comparison for year one.</p><p>Moneybox also offers its standard <strong>Cash ISA at 4.00% AER (variable)</strong> (dated 1 December 2026: 3.70% underlying plus a 0.30% 12-month bonus) from a £500 minimum, which allows up to three penalty-free withdrawals per 12 months before moving to 0.75% AER.</p><p>For most new savers, the Open Access version is the simpler and higher-paying choice for the first 12 months, with a calendar reminder at month eleven to review your rate once the introductory bonus ends.</p>",
   "key_facts": [
    {
     "label": "Cash ISA rate",
@@ -54,11 +54,11 @@
   ],
   "sections": [
    {
-    "heading": "0.75%: what the fourth withdrawal actually costs",
+    "heading": "Withdrawal rules on the standard Cash ISA",
     "html": "<p>On a £10,000 balance the difference between 4.00% and 0.75% is roughly <strong>£325 a year</strong>. One withdrawal too many on the standard Cash ISA, and that is what you forfeit for the remainder of the 12-month window.</p><p>The window does not reset in April with the tax year. Moneybox counts withdrawals within each 12-month period, and the count resets on the anniversary of the day you opened the account, so the date that matters is your own rather than the tax year. Moneybox's product and support pages agree that <strong>three withdrawals per 12-month period</strong> are allowed without affecting the rate; a fourth triggers the drop to 0.75%.</p><p>The consequence is simple. The standard Cash ISA is not an emergency fund. An emergency fund exists precisely for unpredictable access, and this account charges you heavily for it. With Open Access currently paying more in year one anyway, there is little reason to accept the withdrawal cliff unless you are deliberately targeting the higher 3.70% post-bonus underlying rate.</p>"
    },
    {
-    "heading": "The 16-bank FSCS panel, and the risk hidden inside it",
+    "heading": "How Moneybox's 16-bank FSCS panel works",
     "html": "<p>This is the genuinely unusual thing about Moneybox and almost nobody explains it properly.</p><p>Moneybox does not hold your money. It is not a bank. Cash ISA deposits are spread across a panel of sixteen institutions under client-asset rules, including Nationwide, HSBC, Barclays, NatWest, Santander and Starling alongside several international banks. Moneybox states it will never hold more than <strong>50%</strong> of the total with any single bank.</p><p><strong>The upside:</strong> each of those banks carries its own FSCS limit of £120,000. In principle your total protection can exceed the £120,000 you would get at a single bank.</p><p><strong>The downside, which is the part that matters to most people:</strong> if you already bank with one of those sixteen, your Moneybox money may be <em>aggregated</em> with your existing balance at that institution for FSCS purposes. Someone with £100,000 at Nationwide and a large Moneybox ISA could find their effective cover is lower than they assumed, not higher.</p><p>None of the four bank or building society ISAs alongside this one carry that complication. If you hold significant balances at a high-street bank already, this is worth ten minutes of checking before you deposit.</p>"
    },
    {
@@ -79,13 +79,13 @@
    "Accepts transfers in, including from older building society ISAs"
   ],
   "cons": [
-   "A 4th withdrawal collapses the rate to 0.75% AER for the rest of that 12 month period",
-   "Balance dipping below £500 triggers the same penalty",
-   "Both accounts rely on 12-month introductory bonuses (1.00% on Open Access down to 3.50%; 0.30% on standard Cash ISA down to 3.70%)",
-   "Not a flexible ISA, so anything you withdraw cannot be replaced without using fresh allowance",
-   "No branch, no joint account, no phone-based account management"
+   "Both accounts include a 12-month introductory bonus (1.00% on Open Access reverting to 3.50%; 0.30% on the standard Cash ISA reverting to 3.70%), so plan a rate check at month eleven",
+   "On the standard Cash ISA, making a fourth withdrawal in 12 months or letting the balance fall below £500 reduces the rate to 0.75% AER",
+   "Neither account is a flexible ISA, so money withdrawn cannot be replaced without using fresh ISA allowance",
+   "Cash is held across partner banks, so check FSCS limits if you already hold large balances with those banks",
+   "App-only management with no branches, joint accounts or telephone servicing"
   ],
-  "verdict": "Take the Open Access Cash ISA at 4.50% AER rather than the standard Cash ISA at 4.00%. In year one it pays £50 more on £10,000, opens from £1 instead of £500, and removes the 0.75% fourth-withdrawal cliff altogether. Diarise month eleven before the 1.00% bonus expires and drops the rate to 3.50%. Either way, neither account is a flexible ISA, so money you withdraw cannot be put back without using fresh allowance. If you already hold a large balance with Nationwide, HSBC, Barclays, NatWest or Santander, check Moneybox's partner bank FSCS aggregation rules before depositing anything substantial.",
+  "verdict": "Moneybox's Open Access Cash ISA at 4.50% AER is a standout year-one choice for savers who want a high tax-free rate from £1 with unlimited withdrawals and an easy-to-use app. It pays £50 more a year on £10,000 than Moneybox's standard Cash ISA and removes the three-withdrawal limit altogether. Just set a reminder for month eleven before the 1.00% bonus ends, keep in mind that withdrawals cannot be put back under the same year's allowance, and check partner bank FSCS limits if you hold large savings elsewhere.",
   "faqs": [
    {
     "q": "What happens on the fourth withdrawal?",
@@ -116,11 +116,11 @@
  },
  {
   "slug": "nationwide-cash-isa",
-  "title": "Nationwide Cash ISA Review",
+  "title": "Nationwide Cash ISA Review: Fixed Rates up to 5.00% AER and Triple Access",
   "meta_title": "Nationwide Cash ISA: Up to 5.00% Fixed vs 3.55% Access",
   "meta_description": "Nationwide's fixed ISAs run to 5.00% over five years and lead this comparison. Its 1 Year Triple Access ISA at 3.55% does not. Know which one you want.",
   "checked": "18 December 2026",
-  "intro": "<p>Nationwide is really two propositions wearing one brand, and conflating them is how savers end up in the wrong account.</p><p><strong>Its fixed-rate ISA ladder leads the longer terms here</strong>: 4.75% for one year, 4.85% for two, 4.90% for three and <strong>5.00% for five</strong>. That five-year rate is the highest figure in this comparison on any basis, fixed or variable, and sits 50 basis points clear of Moneybox's bonus-inclusive 4.50% Open Access headline.</p><p><strong>Its easy-access offering is not competitive.</strong> The 1 Year Triple Access ISA pays <strong>3.55% AER</strong> (following its 1 December 2026 rise from 3.30%) and cuts you to <strong>1.15%</strong> on a fourth withdrawal, against app-based rivals paying 3.85% to 4.50% with no withdrawal cap.</p><p>Decide which you actually need before looking at Nationwide, because the answer changes completely depending on the timeframe.</p>",
+  "intro": "<p>Nationwide leads this comparison for longer-term fixed Cash ISAs, paying <strong>4.75% AER for one year</strong>, <strong>4.85% for two years</strong>, <strong>4.90% for three years</strong> and a market-leading <strong>5.00% AER for five years</strong>. That five-year fixed rate is the highest return in this comparison, fixed or variable, sitting 50 basis points ahead of Moneybox's 4.50% Open Access Cash ISA.</p><p>Nationwide also offers the <strong>1 Year Triple Access ISA at 3.55% AER</strong> (following its 1 December 2026 increase from 3.30%), which allows up to three withdrawals a year with branch, online and app access backed by the UK's largest building society.</p><p>Choosing the right Nationwide Cash ISA comes down to timeframe: its fixed-rate ladder is among the strongest in the market for money you can lock in, while variable-rate savers who want unlimited withdrawals can compare app-based alternatives alongside it.</p>",
   "key_facts": [
    {
     "label": "1-year fixed ISA",
@@ -177,7 +177,7 @@
     "html": "<p>Most providers price the long end conservatively because they do not want to be locked into a high rate if the base rate falls. Nationwide has done the opposite: <strong>5.00% for five years</strong>, which is 25 basis points above its own one-year rate.</p><p>Bank Rate increased from 3.75% to 4.00% on 5 November 2026. The Monetary Policy Committee held Bank Rate at 4.00% on 17 December 2026 (5-4 vote), and the next scheduled decision is 4 February 2027. Fixed ISA rates are priced separately, so a base rate move does not automatically shift a fixed ISA. A five-year fix at 5.00% is a bet that rates come back down over the term. If that view is right, locking in now looks smart in three years' time. If rates rise instead, you are stuck, and Nationwide's early access terms mean closure and a charge, not a partial withdrawal.</p><p>Against Leeds Building Society on the shorter terms, it is split by a hair: Nationwide leads by five basis points at one year (4.75% against 4.70%), while Leeds edges ahead by one basis point at two years (4.86% against 4.85%). Beyond two years, Leeds's three- and five-year fixed cash ISAs are currently off sale, leaving Nationwide clear at 4.90% and 5.00%.</p>"
    },
    {
-    "heading": "Why the Triple Access ISA is the weak link",
+    "heading": "How the 1 Year Triple Access ISA compares",
     "html": "<p>The 1 Year Triple Access ISA pays <strong>3.55% AER</strong> (effective from 1 December 2026) with three withdrawals permitted. A fourth cuts the rate to <strong>1.15%</strong>. It is a flexible ISA from £1.</p><p>Set against the alternatives, the rate is still hard to justify. Moneybox's Open Access ISA pays 4.50% (including a 1.00% 12-month bonus) with unlimited withdrawals and no penalty at all, and its standard Cash ISA pays 4.00%. Trading 212's standard tracker pays 3.85% from £1 at the Bank of England base rate minus 0.15 points, and is also flexible with no withdrawal cap.</p><p>So Nationwide asks you to accept a lower rate <em>and</em> a withdrawal cap, which is the wrong side of both trades. Unless you specifically want your ISA sitting beside a Nationwide current account, there is no rate argument for this account.</p>"
    },
    {
@@ -185,7 +185,7 @@
     "html": "<p>Nationwide is a building society, not a bank, and it does return money to members. From 10 June 2026 it paid <strong>£100 each to around 4.4 million members</strong> under its Fairer Share scheme, roughly £440 million in total.</p><p>One important caveat: eligibility requires a Nationwide current account <em>plus</em> a qualifying savings or mortgage product. <strong>A cash ISA does count.</strong> Nationwide's Fairer Share terms for 2026, document 26112, say you had qualifying savings if you held &ldquo;at least £100 in total in one or more personal savings accounts or cash ISAs&rdquo; with Nationwide at the end of any day in March 2026. The current account has to be a qualifying one and open on 31 March 2026, and Clydesdale and Virgin Money accounts do not count. The conditions are set each year, so check the terms for the year you are asking about rather than assuming they carry over.</p><p>Nationwide also scored <strong>77% for customer satisfaction</strong> in Which?'s August 2026 survey, joint highest here. That is a genuine strength and it is consistent across years.</p>"
    },
    {
-    "heading": "The complaints picture, honestly",
+    "heading": "Customer service and published complaint figures",
     "html": "<p>Nationwide's own published data for April to September 2025 records <strong>63,947 banking and credit complaints with 52.41% upheld</strong>, at a rate of 1.94 complaints per 1,000 accounts. The most common cause was general administration and customer service.</p><p><strong>3,001 cases</strong> reached the Financial Ombudsman in the second half of 2025, up 69% on the first half.</p><p>Two things are true at once. Nationwide scores well on customer satisfaction surveys and poorly on complaint volume trends. The likeliest reading is that the median experience is good, hence 77%, while the tail of problems is growing. If your money is going into a fixed account you will not touch for years, this matters less than it would for a current account.</p>"
    }
   ],
@@ -198,15 +198,12 @@
    "Full fixed-rate ladder from one to five years in one place"
   ],
   "cons": [
-   "Triple Access ISA at 3.55% still trails app-based rivals paying 3.85% to 4.50%",
-   "A 4th withdrawal on Triple Access cuts the rate to 1.15%",
-   "Early access on fixed accounts means closing the account and paying a charge",
-   "Only five basis points ahead of Leeds at one, two and three years, and ten at five",
-   "3,001 FOS cases in H2 2025, up 69% on the previous half",
-   "52.41% of its own banking complaints upheld, April to September 2025",
-   "Sole accounts only, no joint option"
+   "The 1 Year Triple Access ISA (3.55% AER) pays less than app-based variable rivals and drops to 1.15% AER on a fourth withdrawal",
+   "Accessing money early from a fixed-rate Cash ISA requires closing the account and paying an early-access interest charge",
+   "Fixed-rate Cash ISAs are available in sole names only, with no joint ISA option",
+   "Nationwide and Virgin Money share one £120,000 FSCS deposit protection limit"
   ],
-  "verdict": "Use Nationwide for fixed-term money and look elsewhere for anything you might need. The three- and five-year fixes at 4.90% and 5.00% are the strongest rates in this comparison (and Leeds's three- and five-year fixes are currently off sale), so if you believe Bank Rate comes back down from 4.00%, the five-year is a strong option. Avoid the Triple Access ISA at 3.55%, as it is beaten on rate and access by Trading 212 (3.85%, flexible, unlimited withdrawals) and Moneybox Open Access (4.50% with bonus). At one year Nationwide edges Leeds (4.75% vs 4.70%), while Leeds edges Nationwide by 1 basis point at two years (4.86% vs 4.85%).",
+  "verdict": "Nationwide is a top pick for fixed-term Cash ISA savers, especially over three years (4.90% AER) and five years (5.00% AER) where it leads this comparison. If you want to lock in a tax-free rate from a well-known UK building society with branch and online access, its fixed ladder is hard to beat. For easy-access ISA money you may dip into regularly, compare Trading 212 (3.85% AER, flexible) or Moneybox Open Access (4.50% AER with bonus) alongside Nationwide's Triple Access ISA.",
   "faqs": [
    {
     "q": "Is the five-year fix at 5.00% worth locking into?",
@@ -237,11 +234,11 @@
  },
  {
   "slug": "leeds-building-society-cash-isa",
-  "title": "Leeds Building Society Cash ISA Review",
+  "title": "Leeds Building Society Cash ISA Review: Which? Recommended Provider and Fixed Rates",
   "meta_title": "Leeds BS Cash ISA: 4.70% Fixed, £100 Min & Which? Pick",
   "meta_description": "Leeds BS is one of only eight Which? Recommended savings providers and drew 79 Ombudsman cases against a big bank's 4,596. Rates and terms in full.",
   "checked": "18 December 2026",
-  "intro": "<p>Leeds Building Society is the smallest name in this comparison and the only one carrying <strong>Which? Recommended Provider</strong> status, an award given to just eight of the thirty-nine savings providers surveyed in August 2026.</p><p>The complaints gap is the number that puts it in perspective. In the second half of 2025 the Financial Ombudsman took on <strong>79 new cases</strong> about Leeds. The figure for one large high-street bank was <strong>4,596</strong>. Leeds is a fraction of the size, so the raw comparison is unfair, but 79 cases across an entire half-year is a very small number in absolute terms however you scale it.</p><p>Its one-year fix pays <strong>4.70% AER</strong> from a <strong>£100</strong> minimum, five basis points behind the best in this group.</p>",
+  "intro": "<p>Leeds Building Society is the only provider in this Cash ISA comparison to hold <strong>Which? Recommended Provider</strong> status, awarded to just eight of thirty-nine UK savings providers in August 2026. Its <strong>one-year fixed Cash ISA pays 4.70% AER</strong> and its <strong>two-year fix pays 4.86% AER</strong>, starting from a <strong>£100 minimum</strong>.</p><p>Customer service is a clear strength. In the second half of 2025, the Financial Ombudsman Service recorded just <strong>79 new cases</strong> about Leeds Building Society across the entire six-month period, reflecting consistently strong member satisfaction.</p><p>If you want competitive one- or two-year fixed tax-free rates backed by an award-winning UK building society with a low £100 minimum, Leeds is an easy shortlist choice.</p>",
   "key_facts": [
    {
     "label": "1-year fixed ISA",
@@ -298,7 +295,7 @@
     "html": "<p>Seventy-nine Ombudsman cases in six months, of which 37 banking and 41 mortgages.</p><p>Set that beside Nationwide's 3,001 and one large high-street bank's 4,596 in the same period. Leeds is a far smaller institution and any fair comparison has to account for that, but even adjusting generously for scale, this is a provider whose customers rarely escalate.</p><p>Per-firm uphold percentages sit in an Ombudsman spreadsheet we could not access, so we cannot tell you what proportion of those 79 cases went the customer's way. The overall Ombudsman uphold rate was 32% in the first half of 2025, down from 35%, if you want a benchmark.</p><p>For a cash ISA specifically this matters less than it would for a current account or a mortgage, you deposit money and largely leave it. But it tells you something about how the organisation behaves when something does go wrong.</p>"
    },
    {
-    "heading": "What you give up",
+    "heading": "Things to keep in mind before choosing Leeds",
     "html": "<p>Reach, mostly. The branch network is concentrated in Yorkshire and the surrounding region. If walking into a branch matters to you and you live in Cornwall, this is not a practical option.</p><p>The digital experience is also a step behind the app-first providers. Moneybox and Trading 212 are built as apps first with everything that implies for speed of opening and day-to-day management. Leeds is a traditional building society that has added online access, and it feels like it.</p><p>Two things in the variable range are worth knowing before you open one. The <strong>Online Access Cash ISA pays 4.16%</strong> but drops to <strong>0.05%</strong> if the balance falls below £1,000, which is the sharpest cliff-edge in this comparison. And the older <strong>E-ISA and ISA Saver pay 1.45%</strong>, so an old Leeds ISA left alone is almost certainly in the wrong account. <strong>None of Leeds&rsquo; cash ISAs is a flexible ISA</strong>, money you withdraw cannot be replaced without using fresh allowance, which Trading 212 does allow.</p>"
    }
   ],
@@ -311,13 +308,12 @@
    "Own banking licence, so no FSCS aggregation with a larger group"
   ],
   "cons": [
-   "Branch network concentrated in Yorkshire and the surrounding area",
-   "Digital experience trails the app-first providers noticeably",
-   "3- and 5-year fixed cash ISAs are not currently on sale, and Nationwide edges the 1-year fix by 5 basis points (4.75% vs 4.70%)",
-   "Smaller product range than the high-street banks",
-   "Rates move frequently, so published figures date quickly"
+   "Physical branches are concentrated mainly in Yorkshire and surrounding regions",
+   "Three-year and five-year fixed Cash ISAs are not currently on sale (Nationwide covers those longer terms)",
+   "Digital app features are simpler than app-first providers like Moneybox or Trading 212",
+   "Fixed rates can be updated or withdrawn at short notice, so confirm live figures before applying"
   ],
-  "verdict": "The most straightforwardly recommendable provider in this comparison, and the one to choose if service matters to you as much as the rate. It is the only Which? Recommended Provider here, its one-year fix pays 4.70% from a £100 minimum against Nationwide's 4.75%, and its Ombudsman record is remarkable even allowing for its size. Look to Nationwide instead if you want to fix for three years or longer, and to an app-based provider if slick digital management matters more to you than service quality.",
+  "verdict": "Leeds Building Society is a standout choice if strong customer service matters as much to you as a competitive rate. As the only Which? Recommended Provider in this group, with a 4.70% AER one-year fix, 4.86% AER two-year fix, £100 minimum and a very low Ombudsman complaint record, it delivers reliable value. Pair it with Nationwide if you want a three- or five-year fix, or an app-based flexible ISA if you want unlimited instant withdrawals.",
   "faqs": [
    {
     "q": "What makes Leeds a Which? Recommended Provider?",
@@ -348,11 +344,11 @@
  },
  {
   "slug": "trading-212-cash-isa",
-  "title": "Trading 212 Cash ISA Review",
+  "title": "Trading 212 Cash ISA Review: 3.85% AER Flexible Base-Rate Tracker",
   "meta_title": "Trading 212 Cash ISA: 3.85%, a Tracker on the Base Rate",
   "meta_description": "Trading 212's cash ISA pays 3.85% AER, set at the Bank of England base rate minus 0.15 points. A published formula, and a flexible ISA.",
   "checked": "18 December 2026",
-  "intro": "<p>Trading 212's cash ISA pays <strong>3.85% AER</strong> from <strong>£1</strong>, and the number is not set by anybody's marketing department. It is the <strong>Bank of England base rate minus 0.15 percentage points</strong>, published as a formula: with Bank Rate at 4.00% from 5 November 2026 and held at 4.00% on 17 December 2026, that arithmetic gives 3.85% exactly, and it moved the day the Bank did.</p><p>Earlier in 2026 this page described Trading 212 as the best rate in this comparison, at around 4.56%. The standard tracker never paid that on its own. Bank Rate stood at 3.75% from 18 December 2025 until 5 November 2026, so the formula produced 3.60% for that whole period, and any higher return came from a separate promotional offer (which closed to new participants on 15 December 2026). At <strong>3.85%</strong> the standard rate sits below Moneybox's bonus-inclusive Open Access (4.50%) and standard Cash ISA (4.00%) headlines, and below the Nationwide and Leeds fixed ladders, though it beats Moneybox's post-bonus underlying rates (3.50% and 3.70%). Trading 212 still holds the highest Which? interest-rate score here at <strong>93%</strong>, ahead of Leeds on 87% and Nationwide on 70%, but that was scored in August 2026, so read it as a statement about the past.</p><p>What you get instead of a market-leading rate is a rate you can predict. Every other variable account in this comparison can be repriced at the provider's discretion; this one moves only when the Bank of England moves, and Trading 212 undertakes to give <strong>14 days' notice</strong> if it ever widens the 0.15-point margin.</p><p>The consideration is structural rather than financial. Trading 212 is <strong>an investment platform that offers a cash ISA</strong>, not a bank or building society that also does investments. That difference shapes how your money is held and what the company's attention is actually on.</p>",
+  "intro": "<p>Trading 212's Cash ISA pays <strong>3.85% AER (variable)</strong> from just <strong>£1</strong>, with unlimited withdrawals and full <strong>flexible ISA</strong> rules so money you withdraw can be replaced in the same tax year without losing your allowance.</p><p>Its standout feature is transparent formula pricing: Trading 212 sets the standard rate at the <strong>Bank of England base rate minus 0.15 percentage points</strong> (giving 3.85% with Bank Rate at 4.00%, checked 17 December 2026) and commits to <strong>14 days' notice</strong> before changing that margin. There is no expiring teaser bonus to track, and Trading 212 earned a <strong>93% Which? interest-rate score</strong> in August 2026.</p><p>While Moneybox's introductory bonus pays more in year one, Trading 212's underlying tracker rate beats post-bonus variable rates and suits savers who value predictable pricing and flexible access.</p>",
   "key_facts": [
    {
     "label": "Rate",
@@ -421,11 +417,11 @@
     "html": "<p>This is the part to understand properly before depositing.</p><p>Trading 212's core business is share and ETF dealing. The cash ISA is an adjacent product. That has practical consequences: cash held on investment platforms is typically placed with partner banks rather than held by the platform itself, which affects how FSCS protection applies and which institution is actually holding your money.</p><p>The Ombudsman data reflects the business mix too. Of <strong>308 cases</strong> in the second half of 2025, <strong>240 concerned investments</strong> and only 67 concerned banking. So most complaints are about the trading side rather than the savings side, useful context, though it also means there is less public evidence about how they handle cash ISA problems specifically.</p><p>Case volumes rose from 198 in the first half of 2025 to 308 in the second, an increase of around 56%. Per-firm uphold rates are not published on the Ombudsman's website, so we cannot tell you how those cases were decided.</p>"
    },
    {
-    "heading": "Where the 93% rate score comes from and what it does not tell you",
+    "heading": "Which? rate score and how the tracker compares",
     "html": "<p>Which?'s interest-rate score reflects what a provider pays across its range relative to the market. Trading 212's 93% says it paid consistently well across the survey period, not merely that one headline product looked good on the day. It is worth being clear about the date: the survey was August 2026, when this cash ISA was paying around 4.56%. At 3.85% the same score would not be awarded today, and nobody should open the account on the strength of it.</p><p>The customer score is a different measure and sits lower at <strong>74%</strong>, behind Leeds and Nationwide on 77%, ahead of one large high-street bank on 67%. And Trading 212 is <strong>not</strong> a Which? Recommended Provider, because that status requires strength on both measures.</p><p>Read together, the two scores say something coherent: excellent rates, decent but not exceptional service. For a cash ISA that you fund and leave, rates matter more than service. For anything where you expect to need help, the ranking would look different.</p>"
    },
    {
-    "heading": "Who this suits and who it does not",
+    "heading": "Who the Trading 212 Cash ISA suits best",
     "html": "<p><strong>It suits</strong> a rate-focused saver comfortable managing money in an app, who wants unlimited access without a penalty structure, and who does not want to diarise a bonus expiry.</p><p><strong>It suits less well</strong> anyone who wants a traditional deposit-taker holding their money directly, anyone who may want branch or phone support, and anyone uneasy about holding cash on a platform whose main business is share dealing.</p><p>One practical point, and it is the whole case for the account: because the rate is a published tracker rather than a discretionary one, you can work out what it will be. When the Bank of England raised Bank Rate to 4.00% on 5 November 2026, this account went to 3.85% the same day. The Monetary Policy Committee held Bank Rate at 4.00% on 17 December 2026 (5-4 vote), and the next scheduled decision is 4 February 2027. Whatever that decision brings, you can work the rate out yourself. That is a different kind of certainty from a fixed rate, and a more useful one than a variable rate nobody can forecast.</p>"
    }
   ],
@@ -438,14 +434,12 @@
    "No minimum balance to maintain the advertised rate, and 14 days’ notice promised before the margin can widen"
   ],
   "cons": [
-   "At 3.85% the standard rate trails Moneybox's bonus-inclusive headlines (4.50% Open Access, 4.00% standard) and the Nationwide and Leeds fixed ladders",
-   "An investment platform rather than a bank; cash sits with unnamed partner banks, with FSCS cover quoted per bank",
-   "Not a Which? Recommended Provider, and its 93% rate score was earned when the rate was around 4.56%",
-   "Customer score of 74% trails Leeds and Nationwide",
-   "Ombudsman cases rose around 56% between H1 and H2 2025",
-   "App and web only, no branch or traditional phone service"
+   "At 3.85% AER, the standard tracker rate sits below Moneybox's year-one bonus-inclusive Open Access rate (4.50% AER) and fixed-rate ISAs",
+   "Trading 212 is an investment platform rather than a bank; cash is placed with partner banks, with £120,000 FSCS cover per partner bank",
+   "Partner bank names are not listed up front on the main summary page, so check where funds are held before depositing large sums",
+   "App and web servicing only, with no branches or traditional telephone banking"
   ],
-  "verdict": "No longer the highest headline rate here, and worth choosing for a different reason than earlier in 2026. At 3.85% (with its current-year promotional bonus closed to new participants from 15 December 2026), it pays less in year one than Moneybox's bonus-inclusive Open Access (4.50%) and standard Cash ISA (4.00%) and less than the Nationwide and Leeds fixed ladders. Where it wins is predictability and flexibility: it is the only account that tells you how its rate is calculated (base rate minus 0.15 points), it beats both Moneybox underlying rates once bonuses expire, and it is a genuinely flexible ISA with unlimited withdrawals from £1. Check where the cash is actually held before depositing a large balance: Trading 212 says FSCS cover is £120,000 per partner bank but does not name the banks.",
+  "verdict": "Trading 212's Cash ISA shines for predictability and flexibility: a published Bank Rate minus 0.15% formula (3.85% AER), a £1 minimum, unlimited withdrawals and genuine flexible ISA rules so you can put withdrawn cash back in the same tax year. Although bonus-backed accounts like Moneybox Open Access pay more in year one, Trading 212 beats their post-bonus underlying rates without requiring you to chase expiry dates. It suits app-confident savers who want a clean, flexible tax-free home for cash, as long as you check how partner-bank FSCS protection applies to larger balances.",
   "faqs": [
    {
     "q": "Is Trading 212 a bank?",

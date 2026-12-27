@@ -380,6 +380,36 @@ for _p in posts + pages:
 if _restamped:
     print(f'dates   {_restamped} rewritten pages restamped to their checked date')
 
+# The checked date records when facts were verified, not every editorial update.
+# Track substantive rewritten content separately, leaving metadata-only and
+# template-only changes on their previous dates. The publisher commits this state
+# with the generated site; preview builds only read it.
+import hashlib
+from zoneinfo import ZoneInfo
+
+_dates_path = os.path.join(HERE, 'content-dates.json')
+with open(_dates_path, encoding='utf-8') as _fh:
+    _previous_dates = json.load(_fh)
+_content_dates = {}
+_today = datetime.now(ZoneInfo('Europe/London')).date().isoformat()
+_content_fields = ('title', 'intro', 'sections', 'key_facts', 'pros', 'cons',
+                   'verdict', 'faqs', 'headline')
+for _s, _rw in sorted(REWRITTEN.items()):
+    _content = {k: _rw.get(k) for k in _content_fields}
+    _digest = hashlib.sha256(json.dumps(
+        _content, sort_keys=True, ensure_ascii=False, separators=(',', ':')
+    ).encode('utf-8')).hexdigest()
+    _previous = _previous_dates.get(_s)
+    if _previous and _previous.get('hash') == _digest:
+        _content_dates[_s] = _previous
+    else:
+        _content_dates[_s] = {'hash': _digest, 'modified': _today}
+
+for _p in posts + pages:
+    _entry = _content_dates.get(_p['slug'])
+    if _entry and _entry['modified'] > (_p['modified'] or ''):
+        _p['modified'] = _entry['modified']
+
 print(f'parsed  {len(posts)} posts  {len(pages)} pages  {len(atts)} attachments  {len(catparent)} categories')
 print(f'icons   {len(caticon)} category icons ({sum(1 for k in TOP_EARLY if k in caticon)}/7 top-level)')
 
@@ -3706,7 +3736,7 @@ for p in posts:
          "datePublished": p['date'],
          # Hastings' visible checked date stays 22 August 2026. Only the
          # Article dateModified moves, which is what the heading patch asked for.
-         "dateModified": ('2026-12-16' if p['slug'] == 'hastings-direct-car-insurance-review'
+         "dateModified": (max('2026-12-16', p['modified']) if p['slug'] == 'hastings-direct-car-insurance-review'
                           else p['modified']),
          "isAccessibleForFree": True,
          "mainEntityOfPage": {"@type": "WebPage", "@id": f"{SITE}/{p['slug']}/"}}]}
@@ -5295,6 +5325,13 @@ for _dir, _, _fs in os.walk(OUT):
             _dash_files += 1
             _dash_n += _raw.count('\u2014') + _raw.count('&mdash;') + _raw.count('&#8212;') + _raw.count('\\u2014')
 print(f'dashes  {_dash_n} em dashes rewritten in {_dash_files} files')
+
+# Save only after a successful production build, so the next build keeps these dates.
+if os.path.realpath(OUT) == os.path.realpath(os.path.join(os.path.dirname(HERE), 'site')):
+    if _content_dates != _previous_dates:
+        with open(_dates_path, 'w', encoding='utf-8') as _fh:
+            json.dump(_content_dates, _fh, indent=1, ensure_ascii=False)
+            _fh.write('\n')
 
 print(f'\nbuilt   {len(urls)} pages')
 print(f'sizes   avg {sum(sizes)/len(sizes)/1024:.1f} KB   max {max(sizes)/1024:.1f} KB   (old site: 157 KB median)')
