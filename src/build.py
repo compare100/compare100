@@ -2803,6 +2803,16 @@ ABOVE_FOLD_ALTERNATIVES['car-insurance-renewal-went-up-uk'] = {
     ],
 }
 
+ABOVE_FOLD_ALTERNATIVES['uk-travel-insurance-providers'] = {
+    'heading': 'Compare live UK travel insurance partners',
+    'note': 'Checked 28 Dec 2026. We may earn a commission from these live UK travel insurance partners at no extra cost to you.',
+    'rows': [
+        ('Coverwise.co.uk', 'Single-trip Europe cover from £3.60 (4 days, ages 20 to 40) and annual multi-trip from £10.95 (ages 26 to 30). All five cover levels include £20,000,000 emergency medical cover, with cancellation from £1,000 to £6,000 and £100, £50 or nil excess.', 'From £3.60 · £20m medical', 'https://www.awin1.com/cread.php?s=262777&v=3622&q=125415&r=1384599', 'coverwise-travel-insurance', 'Check Coverwise'),
+        ('Medical Travel Compared', 'Compare UK travel insurance quotes, including pre-existing medical conditions.', 'Medical & standard', 'https://www.awin1.com/cread.php?awinmid=23958&awinaffid=1384599', 'medical-travel-compared', 'Compare quotes'),
+        ('Bettersafe.com', 'UK single-trip and annual travel insurance plus car hire excess cover.', 'Travel & hire excess', 'https://www.awin1.com/cread.php?awinmid=16254&awinaffid=1384599&ued=https%3A%2F%2Fwww.bettersafe.com%2F&platform=pl', 'bettersafe-awin', 'Check Bettersafe'),
+    ],
+}
+
 def render_alt_jump(key):
     # One-line jump link above the intro, only for pages whose box sits below a long intro.
     cfg = ABOVE_FOLD_ALTERNATIVES.get(key)
@@ -4521,6 +4531,11 @@ HUB_META = {
         'Compare UK energy tariffs, dual fuel, gas, electricity and broadband from 34 '
         'providers side by side. Find the right deal before you switch.',
     ),
+    '/category/insurance/uk-travel-insurance-providers/': (
+        'Compare UK Travel Insurance: 7 Providers Side by Side',
+        'Compare UK single-trip Europe cover from £3.60 and annual policies from £10.95. '
+        'Check emergency medical limits up to £20m, excesses and cancellation cover side by side.',
+    ),
 }
 
 # Written hub intros that can carry an internal link. The WordPress category
@@ -4528,6 +4543,11 @@ HUB_META = {
 # has to live here rather than in the export. Only hubs named in the 20 December
 # 2026 indexing pass are overridden; every other hub keeps the escaped intro.
 HUB_INTRO_HTML = {
+    'uk-travel-insurance-providers': (
+        'Compare UK single-trip and annual multi-trip travel insurance side by side, '
+        'including Europe cover from £3.60 with £20m emergency medical limits, cancellation '
+        'tiers and excess options.'
+    ),
     # Positive-tone hub intros (25 Dec 2026). The WordPress category descriptions
     # are escaped on render, so these carry the same copy, reworded to lead with
     # what the reader gains. Plain text only, so the hub layout is unchanged.
