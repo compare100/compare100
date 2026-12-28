@@ -4796,6 +4796,198 @@ NEUTRAL_TOP_MOBILE = {
         '<p class="nfad">Checked 20 December 2026. Ad: we may earn a commission if you buy through this link, at no extra cost to you.</p>'
         '</section>'),
 }
+# ---- Live UK mobile deals table for /compare-uk-mobile-deals/ (28 Dec 2026).
+# Pay Monthly phones, SIM Only and SIM-Free, built from the Carphone Warehouse Awin
+# Enhanced Telco Feed (feed 11655, in-stock rows only). parse_awin_simfree.py writes
+# src/static/data/mobile-deals.json, which the build copies to /data/mobile-deals.json
+# and the page lazy-loads. Placed directly below the neutral top block so that block
+# stays above the fold. Every aw_deep_link is kept byte-for-byte.
+def _mobile_deals_section():
+    path = os.path.join(HERE, 'static', 'data', 'mobile-deals.json')
+    if not os.path.isfile(path):
+        return ''
+    doc = json.load(open(path, encoding='utf-8'))
+    deals = doc.get('deals') or []
+    if not deals:
+        return ''
+    counts = {k: sum(1 for d in deals if d['k'] == k) for k in ('paym', 'simonly', 'simfree')}
+    checked = doc.get('checked', '')
+    try:
+        _y, _m, _dd = checked.split('-')
+        checked_h = f'{int(_dd)} ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][int(_m) - 1] + f' {_y}'
+    except Exception:
+        checked_h = '28 Dec 2026'
+
+    def _gbp(v):
+        v = float(v)
+        return '£{:,.0f}'.format(v) if v == int(v) else '£{:,.2f}'.format(v)
+
+    def _card(d):
+        bits = []
+        if d['k'] == 'paym':
+            bits = [html.escape(d['w']), html.escape(d['d']) + ' data', f"{d['n']} months", 'New' if d['c'] == 'New' else 'Pre-owned']
+            price = (f'<span><b>{_gbp(d["u"])}</b> upfront</span><span><b>{_gbp(d["m"])}</b> a month</span>'
+                     f'<span><b>{_gbp(d["x"])}</b> total cost</span>')
+        elif d['k'] == 'simonly':
+            bits = [html.escape(d['d']) + ' data', '1 month rolling' if d['n'] == 1 else f"{d['n']} months"]
+            price = f'<span><b>{_gbp(d["m"])}</b> a month</span><span><b>{_gbp(d["x"])}</b> total cost</span>'
+        else:
+            bits = [html.escape(d['b']), 'New' if d['c'] == 'New' else 'Pre-owned', 'No contract']
+            price = f'<span><b>{_gbp(d["u"])}</b></span>'
+        gift = f'<span class="mdtg">Includes {html.escape(d["g"])}</span>' if d.get('g') else ''
+        return ('<li class="mdtrow"><div class="mdtmain"><span class="mdtt">' + html.escape(d['t']) + '</span>'
+                '<span class="mdtmeta">' + ' &middot; '.join(b for b in bits if b) + '</span>' + gift + '</div>'
+                '<div class="mdtprice">' + price + '</div>'
+                '<a class="mdtl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
+                'target="_blank" data-partner="carphone-warehouse-mobile-deals">View deal</a></li>')
+
+    first = [d for d in deals if d['k'] == 'paym'][:20]
+    static_rows = ''.join(_card(d) for d in first)
+    css = (
+        '<style>'
+        '.mdt{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;margin:0 0 16px;color:var(--ink)}'
+        '.mdt h2{margin:0 0 4px;font-size:20px;line-height:1.25;color:var(--ink)}'
+        '.mdt .mdti{margin:0 0 10px;font-size:14px;line-height:1.4;color:var(--mut)}'
+        '.mdt .mdttabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 8px}'
+        '.mdt .mdttab{font:inherit;font-weight:700;font-size:13.5px;line-height:1.2;padding:9px 4px;border:2px solid var(--brand);border-radius:8px;background:#fff;color:var(--brand);cursor:pointer}'
+        '.mdt .mdttab[aria-selected="true"]{background:var(--brand);color:#fff}'
+        '.mdt .mdttab small{display:block;font-weight:400;font-size:11.5px;margin-top:2px}'
+        '.mdt .mdtc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;margin:0 0 8px}'
+        '.mdt .mdtc label{display:block;font-size:12px;font-weight:700;color:var(--ink);margin:0 0 3px}'
+        '.mdt .mdtc input,.mdt .mdtc select{width:100%;box-sizing:border-box;font:inherit;font-size:14px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}'
+        '.mdt .mdtc input:focus,.mdt .mdtc select:focus,.mdt .mdttab:focus{outline:2px solid var(--ink);outline-offset:1px}'
+        '.mdt .mdtn{margin:0 0 6px;font-size:13px;color:var(--mut)}'
+        '.mdt ol.mdtlist{list-style:none;margin:0;padding:0}'
+        '.mdt .mdtrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;border-bottom:1px solid var(--line);padding:9px 2px;align-items:center}'
+        '.mdt .mdtmain{min-width:0}'
+        '.mdt .mdtt{display:block;font-weight:600;font-size:14px;line-height:1.3}'
+        '.mdt .mdtmeta{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}'
+        '.mdt .mdtg{display:block;font-size:12px;color:var(--mut);margin-top:2px}'
+        '.mdt .mdtprice{grid-column:1;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--mut)}'
+        '.mdt .mdtprice b{color:var(--ink);font-size:14px}'
+        '.mdt a.mdtl{grid-column:2;grid-row:1/span 2;display:inline-block;background:var(--brand);color:#fff!important;font-weight:700;font-size:13px;padding:8px 11px;border-radius:6px;text-decoration:none;white-space:nowrap}'
+        '.mdt .mdtm{display:block;width:100%;margin:10px 0 0;padding:10px;font:inherit;font-weight:700;font-size:15px;color:var(--brand);background:#fff;border:2px solid var(--brand);border-radius:8px;cursor:pointer}'
+        '.mdt .mdte{margin:8px 0 0;font-size:14px;color:var(--mut)}'
+        '.mdt .mdtad{margin:8px 0 0;font-size:11.5px;line-height:1.3;color:var(--mut)}'
+        '@media(max-width:480px){.mdt{padding:10px 8px}}'
+        '@media(min-width:640px){.mdt .mdtc{grid-template-columns:repeat(3,minmax(0,1fr))}.mdt .mdtrow{grid-template-columns:minmax(0,1fr) auto auto}.mdt .mdtprice{grid-column:2;grid-row:1;flex-direction:column;gap:1px;text-align:right}.mdt a.mdtl{grid-column:3;grid-row:1}}'
+        '</style>')
+
+    def _tab(k, label):
+        sel = 'true' if k == 'paym' else 'false'
+        return (f'<button type="button" class="mdttab" role="tab" id="mdt-tab-{k}" data-k="{k}" aria-selected="{sel}" '
+                f'aria-controls="mdt-panel">{label}<small>{counts[k]:,} deals</small></button>')
+
+    tabs = ('<div class="mdttabs" id="mdt-tabs" role="tablist" aria-label="Deal type" hidden>'
+            + _tab('paym', 'Pay Monthly phones') + _tab('simonly', 'SIM Only') + _tab('simfree', 'SIM-Free')
+            + '</div>')
+    controls = (
+        '<div class="mdtc" id="mdt-controls" hidden>'
+        '<div><label for="mdt-q">Search</label><input type="search" id="mdt-q" placeholder="e.g. iPhone 256GB" autocomplete="off"></div>'
+        '<div id="mdt-brand-wrap"><label for="mdt-brand">Brand</label><select id="mdt-brand"><option value="">All brands</option></select></div>'
+        '<div id="mdt-net-wrap"><label for="mdt-net">Network</label><select id="mdt-net"><option value="">All networks</option></select></div>'
+        '<div id="mdt-cond-wrap"><label for="mdt-cond">Condition</label><select id="mdt-cond"><option value="">All</option><option value="New">New</option><option value="Used">Used / refurbished</option></select></div>'
+        '<div id="mdt-data-wrap"><label for="mdt-data">Min data</label><select id="mdt-data"><option value="">Any data</option><option value="10">10GB+</option><option value="25">25GB+</option><option value="50">50GB+</option><option value="100">100GB+</option><option value="unlimited">Unlimited</option></select></div>'
+        '<div><label for="mdt-sort">Sort</label><select id="mdt-sort"><option value="xa">Lowest total cost</option><option value="xd">Highest total cost</option><option value="ma">Lowest monthly cost</option><option value="md">Highest monthly cost</option></select></div>'
+        '</div>')
+    js = r'''<script>(function(){
+var root=document.getElementById("mobile-deals-table");if(!root||!window.fetch)return;
+var loaded=false,D=[],tab="paym",shown=20,STEP=20;
+var list=document.getElementById("mdt-list"),more=document.getElementById("mdt-more"),cnt=document.getElementById("mdt-count"),empty=document.getElementById("mdt-empty");
+var q=document.getElementById("mdt-q"),br=document.getElementById("mdt-brand"),nw=document.getElementById("mdt-net"),co=document.getElementById("mdt-cond"),da=document.getElementById("mdt-data"),so=document.getElementById("mdt-sort");
+function gbp(v){v=Number(v);return "\u00a3"+(v===Math.round(v)?Math.round(v).toLocaleString("en-GB"):v.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2}));}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+function dataGb(d){if(!d)return -1;if(d==="Unlimited")return 1e9;var m=/^([\d.]+)GB$/.exec(d);return m?parseFloat(m[1]):-1;}
+function fill(sel,vals,all){var cur=sel.value;sel.textContent="";var o=document.createElement("option");o.value="";o.textContent=all;sel.appendChild(o);vals.forEach(function(v){var x=document.createElement("option");x.value=v;x.textContent=v;sel.appendChild(x);});sel.value=vals.indexOf(cur)>=0?cur:"";}
+function uniq(a){var s={};a.forEach(function(v){if(v)s[v]=1;});return Object.keys(s).sort();}
+function setupTab(){
+ var rows=D.filter(function(d){return d.k===tab;});
+ fill(br,uniq(rows.map(function(d){return d.b;})),"All brands");
+ fill(nw,uniq(rows.map(function(d){return d.w;})),"All networks");
+ document.getElementById("mdt-brand-wrap").hidden=(tab==="simonly");
+ document.getElementById("mdt-net-wrap").hidden=(tab==="simfree");
+ document.getElementById("mdt-cond-wrap").hidden=(tab==="simonly");
+ document.getElementById("mdt-data-wrap").hidden=(tab==="simfree");
+ var opts=tab==="simfree"?[["xa","Lowest price"],["xd","Highest price"]]:[["xa","Lowest total cost"],["xd","Highest total cost"],["ma","Lowest monthly cost"],["md","Highest monthly cost"]];
+ var cur=so.value;so.textContent="";opts.forEach(function(p){var o=document.createElement("option");o.value=p[0];o.textContent=p[1];so.appendChild(o);});
+ so.value=(cur==="xd"||cur==="xa")?cur:"xa";
+ q.placeholder=tab==="simonly"?"e.g. Unlimited":"e.g. iPhone 256GB";
+ var tabs=root.querySelectorAll(".mdttab");for(var i=0;i<tabs.length;i++){tabs[i].setAttribute("aria-selected",tabs[i].getAttribute("data-k")===tab?"true":"false");}
+}
+function filtered(){
+ var s=(q.value||"").toLowerCase().trim(),words=s?s.split(/\s+/):[],b=br.value,n=nw.value,c=co.value,dv=da.value;
+ var r=D.filter(function(d){
+  if(d.k!==tab)return false;
+  if(tab!=="simonly"&&b&&d.b!==b)return false;
+  if(tab!=="simfree"&&n&&d.w!==n)return false;
+  if(tab!=="simonly"&&c&&d.c!==c)return false;
+  if(tab!=="simfree"&&dv){var g=dataGb(d.d);if(dv==="unlimited"){if(d.d!=="Unlimited")return false;}else if(g<parseFloat(dv))return false;}
+  if(words.length){var t=(d.t+" "+d.b+" "+d.w+" "+d.d+" "+(d.c==="New"?"new":"pre-owned used refurbished")).toLowerCase();for(var i=0;i<words.length;i++){if(t.indexOf(words[i])<0)return false;}}
+  return true;});
+ var key=so.value.charAt(0)==="m"?"m":"x",dir=so.value.charAt(1)==="d"?-1:1;
+ r.sort(function(a,b){return (a[key]-b[key])*dir||(a.x-b.x)||a.t.localeCompare(b.t);});
+ return r;}
+function card(d){
+ var li=el("li","mdtrow"),main=el("div","mdtmain");main.appendChild(el("span","mdtt",d.t));
+ var bits=[];
+ if(d.k==="paym"){bits=[d.w,d.d+" data",d.n+" months",d.c==="New"?"New":"Pre-owned"];}
+ else if(d.k==="simonly"){bits=[d.d+" data",d.n===1?"1 month rolling":d.n+" months"];}
+ else{bits=[d.b,d.c==="New"?"New":"Pre-owned","No contract"];}
+ main.appendChild(el("span","mdtmeta",bits.filter(Boolean).join(" \u00b7 ")));
+ if(d.g)main.appendChild(el("span","mdtg","Includes "+d.g));
+ li.appendChild(main);
+ var p=el("div","mdtprice");
+ function part(v,label){var s=document.createElement("span");s.appendChild(el("b","",gbp(v)));if(label)s.appendChild(document.createTextNode(" "+label));p.appendChild(s);}
+ if(d.k==="paym"){part(d.u,"upfront");part(d.m,"a month");part(d.x,"total cost");}
+ else if(d.k==="simonly"){part(d.m,"a month");part(d.x,"total cost");}
+ else{part(d.u,"");}
+ li.appendChild(p);
+ var a=el("a","mdtl","View deal");a.setAttribute("href",d.l);a.setAttribute("rel","sponsored noopener noreferrer");a.setAttribute("target","_blank");a.setAttribute("data-partner","carphone-warehouse-mobile-deals");a.setAttribute("aria-label","View deal: "+d.t);
+ li.appendChild(a);return li;}
+function render(){
+ var r=filtered(),n=Math.min(shown,r.length);list.textContent="";
+ for(var i=0;i<n;i++)list.appendChild(card(r[i]));
+ var label=tab==="paym"?"Pay Monthly phone deals":tab==="simonly"?"SIM Only deals":"SIM-free phones";
+ cnt.textContent=r.length?"Showing "+n+" of "+r.length.toLocaleString("en-GB")+" "+label:"";
+ empty.hidden=r.length>0;
+ if(r.length>n){more.hidden=false;more.textContent=(r.length-n)<=STEP?"Show all "+r.length.toLocaleString("en-GB"):"Show "+STEP+" more";}else{more.hidden=true;}}
+function reset(){shown=STEP;render();}
+function load(){
+ if(loaded)return;loaded=true;
+ fetch("/data/mobile-deals.json",{credentials:"omit"}).then(function(r){if(!r.ok)throw new Error("load");return r.json();}).then(function(j){
+  D=j.deals||[];if(!D.length)return;
+  setupTab();render();
+  document.getElementById("mdt-tabs").hidden=false;document.getElementById("mdt-controls").hidden=false;
+ }).catch(function(){loaded=false;});}
+var tabs=root.querySelectorAll(".mdttab");
+for(var i=0;i<tabs.length;i++){(function(b){b.addEventListener("click",function(){tab=b.getAttribute("data-k");shown=STEP;q.value="";co.value="";da.value="";setupTab();render();});})(tabs[i]);}
+[q].forEach(function(x){x.addEventListener("input",reset);});
+[br,nw,co,da,so].forEach(function(x){x.addEventListener("change",reset);});
+more.addEventListener("click",function(){shown+=STEP;render();});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;})){io.disconnect();load();}},{rootMargin:"600px 0px"});io.observe(root);}
+else{load();}
+root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
+})();</script>'''
+    return (
+        css
+        + '<section class="mdt" id="mobile-deals-table" aria-labelledby="mdt-h">'
+        + '<h2 id="mdt-h">Live UK Mobile Deals: Pay Monthly, SIM Only and SIM-Free</h2>'
+        + '<p class="mdti">Compare ' + f'{counts["paym"]:,}' + ' Pay Monthly phone deals, ' + str(counts['simonly'])
+        + ' SIM Only plans and ' + str(counts['simfree']) + ' SIM-free phones, all in stock. '
+        + 'Pick a tab, then filter by brand, network, data or condition and sort by total cost or monthly cost.</p>'
+        + tabs + controls
+        + '<p class="mdtn" id="mdt-count" aria-live="polite">Showing ' + str(len(first)) + ' of ' + f'{counts["paym"]:,}' + ' Pay Monthly phone deals</p>'
+        + '<div id="mdt-panel" role="tabpanel"><ol class="mdtlist" id="mdt-list">' + static_rows + '</ol></div>'
+        + '<p class="mdte" id="mdt-empty" hidden>No deals match those filters. Try clearing the search or choosing another option.</p>'
+        + '<noscript><p class="mdte">Turn on JavaScript to filter, sort and see every deal. The Pay Monthly deals above are the lowest total cost options.</p></noscript>'
+        + '<button type="button" class="mdtm" id="mdt-more" hidden>Show 20 more</button>'
+        + '<p class="mdtad">Ad. Info only, not advice. Prices checked against Carphone Warehouse\'s Awin feed on ' + checked_h + '.</p>'
+        + js
+        + '</section>')
+
+
+MOBILE_DEALS_SECTION = _mobile_deals_section()
+
 # ---- top-level category hubs
 for parent in TOP:
     cr = [('Home', '/'), (NAVNAME[parent], '')]
@@ -4816,6 +5008,7 @@ for parent in TOP:
     _su = section_url(parent)
     _hx, _hf = hub_extra(_su)
     body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>' + NEUTRAL_TOP_MOBILE.get(parent, '')
+            + (MOBILE_DEALS_SECTION if parent == 'mobile-phones' else '')
             + f'<div class="hubhead">{cat_icon(parent, 64, eager=True)}<h1>Compare UK {NAVNAME[parent]} Deals</h1></div>'
             f'<div class="hub-intro">Browse every {NAVNAME[parent].lower()} category on Compare100 and compare UK providers side by side.</div>'
             + blocks + _hx + '</main>' + sidebar(parent) + '</div>')
