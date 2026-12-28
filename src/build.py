@@ -3295,6 +3295,480 @@ calc();
 </section>"""
 
 
+# Interactive calculator for /uk-personal-loan-calculator/ only.
+PERSONAL_LOAN_CALC = r"""<section class="plc" id="plc-calc" aria-labelledby="plc-title">
+<style>
+.plc{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;background:var(--bg);padding:14px;margin:8px 0 26px;min-width:0}
+.plc [hidden],.plc-cta[hidden]{display:none!important}
+.plc h2{font-size:20px;margin:0 0 8px;line-height:1.3}
+.plc h3{font-size:17px;margin:22px 0 8px;line-height:1.3}
+.plc p{margin:0 0 12px}
+.plc .plc-note{font-size:13.5px;color:var(--mut);line-height:1.5}
+.plc-controls{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.plc-field{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;min-width:0}
+.plc-field label,.plc-label{display:block;font-size:14px;font-weight:650;color:var(--ink);margin:0 0 6px}
+.plc input[type=number],.plc select{width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:var(--ink);font-size:16px;line-height:1.4;font-family:inherit;min-height:44px}
+.plc input[type=range]{display:block;width:100%;margin:12px 0 2px;accent-color:var(--brand);min-height:28px}
+.plc input[aria-invalid=true]{border-color:#b91c1c}
+.plc-chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 0}
+.plc-chip{border:1px solid #cbd5e1;background:#fff;color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:650;cursor:pointer;font-family:inherit;min-height:38px;line-height:1.3}
+.plc-chip:hover,.plc-chip[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.plc :focus-visible,.plc-cta :focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.plc .plc-check{display:flex;align-items:flex-start;gap:8px;font-weight:400;margin:10px 0 0;font-size:13.5px;line-height:1.4}
+.plc-check input{margin-top:3px;accent-color:var(--brand)}
+.plc-presets{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;margin:0 0 16px}
+.plc-results{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 10px}
+.plc-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.plc-card span{font-size:13.5px;color:var(--mut)}
+.plc-card strong{font-size:21px;color:var(--ink);font-variant-numeric:tabular-nums}
+.plc-card.main{background:#eff6ff;border-color:var(--brand)}
+.plc-card.main strong{color:#1e3a8a;font-size:25px}
+.plc-bar{display:flex;height:12px;border-radius:999px;overflow:hidden;background:#f59e0b;margin:12px 0 5px}
+.plc-bar i{display:block;background:var(--brand);height:100%}
+.plc-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin-bottom:16px}
+.plc-legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;background:var(--brand)}
+.plc-legend b.int{background:#f59e0b}
+.plc-cliff{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:8px;padding:14px;margin:0 0 16px}
+.plc-cliff.near{background:#fff8e6;border-color:#f2dfae;border-left-color:#d97706}
+.plc .plc-cliff h3{margin:0 0 8px}
+.plc-cliff table{background:#fff}
+.plc .plc-error{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:8px;padding:10px 12px;font-size:14px}
+.plc table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;margin:8px 0 12px;font-variant-numeric:tabular-nums}
+.plc th,.plc td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top;line-height:1.4}
+.plc thead th{background:#eef2f7;font-size:12.5px;color:var(--ink)}
+.plc tbody th{font-weight:650}
+.plc .plc-sub{display:block;font-size:12.5px;font-weight:400;color:var(--mut);margin-top:3px}
+.plc tr.plc-best td,.plc tr.plc-best th{background:#f0fdf4}
+.plc .plc-besttag{display:block;color:#166534;font-size:12px;font-weight:650;margin-top:3px}
+.plc details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 13px;margin:10px 0}
+.plc summary{cursor:pointer;font-weight:650;font-size:15px}
+.plc details[open] summary{margin-bottom:8px}
+.plc-cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:12px 14px;margin:0 0 18px}
+.plc-cta .plc-cta-row{display:flex;flex-direction:column;gap:9px;align-items:stretch}
+.plc-cta .plc-cta-title{font-size:16px;font-weight:700;color:#1e3a8a;line-height:1.35;margin:0 0 3px}
+.plc-cta p{font-size:13.5px;line-height:1.45;margin:0 0 4px;color:var(--ink)}
+.plc-cta a.plc-btn{display:block;text-align:center;background:var(--brand);color:#fff;font-weight:700;padding:10px 16px;border-radius:7px;font-size:15px;text-decoration:none;line-height:1.4}
+.plc-cta a.plc-btn:hover{background:#1739a8}
+.plc-cta .plc-legal{font-size:12px;line-height:1.45;color:#475569;margin:9px 0 0}
+.plc-cta.after{margin:0 0 26px}
+article .plc-meta{margin-bottom:12px;padding-bottom:10px}
+@media(min-width:600px){
+.plc{padding:18px}
+.plc-controls{grid-template-columns:1fr 1fr}
+.plc-controls .plc-wide{grid-column:1 / -1}
+.plc-results{grid-template-columns:repeat(3,1fr)}
+.plc-card{display:block}
+.plc-card span{display:block;margin-bottom:4px}
+.plc-cta .plc-cta-row{flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
+.plc-cta a.plc-btn{white-space:nowrap}
+}
+@media(max-width:599px){
+.plc table.plc-stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.plc table.plc-stack,.plc table.plc-stack tbody,.plc table.plc-stack tr,.plc table.plc-stack th,.plc table.plc-stack td{display:block;width:100%}
+.plc table.plc-stack tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;overflow:hidden;background:#fff}
+.plc table.plc-stack th,.plc table.plc-stack td{border:0;border-bottom:1px solid #f0f2f5}
+.plc table.plc-stack td{display:flex;justify-content:space-between;gap:12px;text-align:right}
+.plc table.plc-stack td:before{content:attr(data-label);font-weight:600;color:var(--mut);text-align:left;flex:0 0 40%}
+.plc table.plc-stack td.plc-full{display:block;text-align:left}
+.plc table.plc-stack td.plc-full:before{display:none}
+}
+.plc-static th{width:auto!important}
+@media(max-width:599px){.plc-static{font-size:13px}.plc-static th,.plc-static td{padding:6px 5px}}
+</style>
+<h2 id="plc-title">Calculate your personal loan repayments</h2>
+<p class="plc-note">Choose an amount, a term and an APR. Results update as you type, entirely in your browser, with no credit check.</p>
+<div class="plc-controls">
+<div class="plc-field plc-wide">
+<label for="plc-amount">Loan amount (£1,000 to £25,000)</label>
+<input type="number" id="plc-amount" min="1000" max="25000" step="1" value="7499" inputmode="numeric">
+<input type="range" id="plc-amount-range" min="1000" max="25000" step="1" value="7499" aria-label="Loan amount slider">
+<div class="plc-chips" role="group" aria-label="Quick loan amounts">
+<button type="button" class="plc-chip" data-amount="3000" aria-pressed="false">£3,000</button>
+<button type="button" class="plc-chip" data-amount="5000" aria-pressed="false">£5,000</button>
+<button type="button" class="plc-chip" data-amount="7500" aria-pressed="false">£7,500</button>
+<button type="button" class="plc-chip" data-amount="10000" aria-pressed="false">£10,000</button>
+<button type="button" class="plc-chip" data-amount="15000" aria-pressed="false">£15,000</button>
+</div>
+</div>
+<div class="plc-field">
+<label for="plc-term">Repayment term</label>
+<select id="plc-term">
+<option value="1">1 year (12 months)</option>
+<option value="2">2 years (24 months)</option>
+<option value="3">3 years (36 months)</option>
+<option value="4">4 years (48 months)</option>
+<option value="5" selected>5 years (60 months)</option>
+<option value="6">6 years (72 months)</option>
+<option value="7">7 years (84 months)</option>
+</select>
+<input type="range" id="plc-term-range" min="1" max="7" step="1" value="5" aria-label="Repayment term slider">
+</div>
+<div class="plc-field">
+<label for="plc-apr">Representative APR (%)</label>
+<input type="number" id="plc-apr" min="0" max="100" step="0.01" value="7.5" inputmode="decimal">
+<input type="range" id="plc-apr-range" min="0" max="40" step="0.01" value="7.5" aria-label="Representative APR slider">
+</div>
+</div>
+<div class="plc-presets" role="group" aria-label="Lender APR presets">
+<span class="plc-label">Use a lender's published APR</span>
+<div class="plc-chips">
+<button type="button" class="plc-chip" data-lender="santander" aria-pressed="false">Santander (for my amount)</button>
+<button type="button" class="plc-chip" data-apr="7.05" aria-pressed="false">Barclays 7.05%</button>
+<button type="button" class="plc-chip" data-apr="7.3" aria-pressed="false">NatWest 7.3%</button>
+<button type="button" class="plc-chip" data-apr="6.2" aria-pressed="false">Tesco Bank Clubcard 6.2%</button>
+<button type="button" class="plc-chip" data-apr="6.6" aria-pressed="false">Tesco Bank 6.6%</button>
+</div>
+<label class="plc-check"><input type="checkbox" id="plc-follow" checked> Match this APR to Santander's published rate whenever I change the loan amount</label>
+</div>
+<p class="plc-error" id="plc-error" role="alert" hidden></p>
+<noscript><p class="plc-error">Turn on JavaScript to use the interactive calculator. The worked examples further down this page show the same calculations.</p></noscript>
+<div id="plc-output">
+<div class="plc-results" aria-live="polite" aria-atomic="true">
+<div class="plc-card main"><span>Monthly repayment</span><strong id="plc-monthly">£149.39</strong></div>
+<div class="plc-card"><span>Total repayable</span><strong id="plc-total">£8,963.35</strong></div>
+<div class="plc-card"><span>Total interest cost</span><strong id="plc-interest">£1,464.35</strong></div>
+</div>
+<div class="plc-bar" aria-hidden="true"><i id="plc-bar" style="width:84%"></i></div>
+<div class="plc-legend"><span><b></b>Amount borrowed</span><span><b class="int"></b>Interest</span></div>
+<p class="plc-note" id="plc-summary"></p>
+
+<div class="plc-cliff" id="plc-cliff" aria-live="polite">
+<h3>UK Rate-Tier Cliff Alert</h3>
+<div id="plc-cliff-body"></div>
+<button type="button" class="plc-chip" id="plc-step" hidden></button>
+</div>
+
+<h3 id="plc-compare-title">Compare UK personal loans for your amount and term</h3>
+<p class="plc-note" id="plc-compare-lead"></p>
+<table class="plc-stack" aria-labelledby="plc-compare-title">
+<thead><tr><th scope="col">Lender</th><th scope="col">APR</th><th scope="col">Monthly repayment</th><th scope="col">Total repayable</th><th scope="col">Total interest</th></tr></thead>
+<tbody id="plc-compare"></tbody>
+</table>
+<p class="plc-note">Only published rates for the selected amount and term are calculated here. Your own quote may be higher. Santander, Barclays and NatWest figures were checked on 22 December 2026; Tesco Bank figures were last recorded on 8 November 2026.</p>
+
+<details id="plc-terms-details" open>
+<summary>Compare every term from 1 to 7 years</summary>
+<p class="plc-note">These rows keep your chosen amount and APR fixed so you can see what a longer term does to the monthly payment and the total interest.</p>
+<table class="plc-stack">
+<thead><tr><th scope="col">Term</th><th scope="col">Monthly repayment</th><th scope="col">Total repayable</th><th scope="col">Total interest</th></tr></thead>
+<tbody id="plc-terms"></tbody>
+</table>
+</details>
+<details>
+<summary>Year by year repayment schedule</summary>
+<table class="plc-stack">
+<thead><tr><th scope="col">Year</th><th scope="col">Capital repaid</th><th scope="col">Interest paid</th><th scope="col">Balance at year end</th></tr></thead>
+<tbody id="plc-schedule"></tbody>
+</table>
+<button type="button" class="plc-chip" id="plc-csv">Download monthly schedule (CSV)</button>
+</details>
+</div>
+<script>
+var PLCCore=(function(){
+function loan(p,apr,years){
+ var n=years*12;
+ var r=apr===0?0:Math.pow(1+apr/100,1/12)-1;
+ var m=apr===0?p/n:p*r/(1-Math.pow(1+r,-n));
+ var total=m*n;
+ return {principal:p,apr:apr,years:years,n:n,r:r,monthly:m,total:total,interest:total-p};
+}
+function pennies(x){
+ return Math.sign(x)*Math.floor(Math.abs(x)*100+0.5+1e-8);
+}
+function money(x){
+ var c=pennies(x),a=Math.abs(c);
+ var whole=String(Math.floor(a/100)).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+ return (c<0?'-':'')+'£'+whole+'.'+String(a%100).padStart(2,'0');
+}
+function pounds(x){
+ return '£'+String(x).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+}
+function santander(p){
+ if(p<1000||p>25000)return null;
+ if(p<3000)return 10.6;
+ if(p<5000)return 8.1;
+ if(p<7500)return 7.5;
+ return 6.8;
+}
+function lenders(p,y){
+ var out=[];
+ function add(id,name,url,apr,note){
+  out.push({id:id,name:name,url:url,apr:apr,note:note,loan:apr===null?null:loan(p,apr,y)});
+ }
+ if(y<=5)add('santander','Santander','/santander-personal-loan/',santander(p),'Published rate for this amount. Maximum APR 29.9%.');
+ else add('santander','Santander','/santander-personal-loan/',null,'Santander personal loans run for 1 to 5 years.');
+
+ if(y<2||y>5)add('barclays','Barclays','/barclays-personal-loan/',null,'Barclays personal loans run for 2 to 5 years.');
+ else if(p>=7500&&p<=15000)add('barclays','Barclays','/barclays-personal-loan/',7.05,'Representative APR. For existing Barclays current account or Barclaycard customers.');
+ else add('barclays','Barclays','/barclays-personal-loan/',null,'7.05% APR representative is published for £7,500 to £15,000. No published rate recorded for this amount.');
+
+ if(p>=7500&&p<=19950)add('natwest','NatWest','/natwest-personal-loan/',7.3,'Representative APR. Holiday loans are limited to 5 years.');
+ else if(p<7500&&y>5)add('natwest','NatWest','/natwest-personal-loan/',null,'NatWest terms are usually 1 to 5 years below £7,500; home improvements can run longer.');
+ else add('natwest','NatWest','/natwest-personal-loan/',null,'7.3% APR representative applies to £7,500 to £19,950. Outside that band NatWest publishes only its 29.9% maximum.');
+
+ if(p<3000){
+  add('tesco-club','Tesco Bank (Clubcard)','/tesco-bank-personal-loan/',null,'Tesco Bank personal loans start at £3,000.');
+  add('tesco','Tesco Bank (general)','/tesco-bank-personal-loan/',null,'Tesco Bank personal loans start at £3,000.');
+ }else if(p>=7500&&y<=5){
+  add('tesco-club','Tesco Bank (Clubcard)','/tesco-bank-personal-loan/',6.2,'Representative APR for eligible Clubcard members.');
+  add('tesco','Tesco Bank (general)','/tesco-bank-personal-loan/',6.6,'General representative APR, shown here as an illustration. Maximum APR 34.5%.');
+ }else{
+  add('tesco-club','Tesco Bank (Clubcard)','/tesco-bank-personal-loan/',null,'6.2% APR representative applies to eligible Clubcard members borrowing £7,500 to £25,000 over 1 to 5 years.');
+  add('tesco','Tesco Bank (general)','/tesco-bank-personal-loan/',null,'General representative APR is 6.6%. No specific rate recorded for this amount and term.');
+ }
+ return out;
+}
+function cliff(p,y){
+ var tiers=[{at:3000,from:2500},{at:5000,from:4500},{at:7500,from:7000}];
+ var next=null;
+ for(var i=0;i<tiers.length;i++){if(p<tiers[i].at){next=tiers[i];break;}}
+ if(!next)return null;
+ var current=loan(p,santander(p),y);
+ var upper=loan(next.at,santander(next.at),y);
+ var lowerFactor=loan(1,current.apr,y).total;
+ var breakEven=Math.floor(upper.total/lowerFactor)+1;
+ while(breakEven>1000&&pennies(loan(breakEven-1,current.apr,y).total-upper.total)>0)breakEven--;
+ while(breakEven<next.at&&pennies(loan(breakEven,current.apr,y).total-upper.total)<=0)breakEven++;
+ var totalSaving=current.total-upper.total;
+ return {
+  at:next.at,current:current,upper:upper,extra:next.at-p,
+  totalSaving:totalSaving,
+  interestSaving:current.interest-upper.interest,
+  monthlySaving:current.monthly-upper.monthly,
+  breakEven:breakEven,
+  near:p>=next.from||pennies(totalSaving)>0
+ };
+}
+function schedule(l){
+ var balance=l.principal,rows=[];
+ for(var i=1;i<=l.n;i++){
+  var interest=balance*l.r;
+  var payment=l.monthly;
+  var capital=payment-interest;
+  balance-=capital;
+  if(i===l.n){capital+=balance;payment+=balance;balance=0;}
+  rows.push({month:i,payment:payment,capital:capital,interest:interest,balance:balance});
+ }
+ return rows;
+}
+return {loan:loan,pennies:pennies,money:money,pounds:pounds,santander:santander,lenders:lenders,cliff:cliff,schedule:schedule};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=PLCCore;
+(function(){
+var C=PLCCore;
+function $(id){return document.getElementById(id);}
+var root=$('plc-calc');
+if(!root)return;
+var amount=$('plc-amount'),amountR=$('plc-amount-range'),term=$('plc-term'),termR=$('plc-term-range'),apr=$('plc-apr'),aprR=$('plc-apr-range'),follow=$('plc-follow');
+var current=null,stepTo=null;
+
+function el(tag,text,cls){
+ var e=document.createElement(tag);
+ if(text!==undefined&&text!==null)e.textContent=text;
+ if(cls)e.className=cls;
+ return e;
+}
+function clear(e){while(e.firstChild)e.removeChild(e.firstChild);}
+function row(head,values,labels,cls){
+ var tr=el('tr',null,cls||'');
+ var th=el('th');th.scope='row';
+ if(head&&head.nodeType)th.appendChild(head);else th.textContent=head;
+ tr.appendChild(th);
+ values.forEach(function(v,i){
+  var td=el('td',v);td.setAttribute('data-label',labels[i]);tr.appendChild(td);
+ });
+ return tr;
+}
+function num(input){
+ var v=input.value.trim();
+ return v===''?NaN:Number(v);
+}
+function yrs(y){return y+(y===1?' year':' years');}
+function pct(x){return String(Number(x.toFixed(2)))+'%';}
+function setApr(v){
+ apr.value=String(v);
+ syncAprRange(v);
+}
+function syncAprRange(v){
+ if(!Number.isFinite(v))return;
+ aprR.max=String(Math.max(40,Math.ceil(v)));
+ aprR.value=String(Math.max(0,Math.min(Number(aprR.max),v)));
+}
+function validAmount(p){return Number.isInteger(p)&&p>=1000&&p<=25000;}
+
+function renderCliff(p,y){
+ var c=C.cliff(p,y),box=$('plc-cliff'),body=$('plc-cliff-body'),btn=$('plc-step');
+ clear(body);box.className='plc-cliff';btn.hidden=true;stepTo=null;
+ if(!c){
+  body.appendChild(el('p','You are at or above £7,500, where Santander publishes its lowest rate in this calculator: 6.8% APR representative. There is no higher, cheaper Santander tier to move into up to £25,000.'));
+  if(p>15000){
+   var limits=[];
+   if(p>15000)limits.push('Barclays publishes 7.05% APR representative only up to £15,000');
+   if(p>19950)limits.push('NatWest publishes 7.3% APR representative only up to £19,950');
+   body.appendChild(el('p',limits.join(', and ')+'.','plc-note'));
+  }
+  return;
+ }
+ if(!c.near){
+  body.appendChild(el('p','You are not close to the next Santander rate tier. The next one starts at '+C.pounds(c.at)+', which is '+C.pounds(c.extra)+' more than you entered.'));
+  body.appendChild(el('p','At Santander, '+C.pounds(c.at)+' at '+pct(c.upper.apr)+' APR would cost '+C.money(c.upper.total)+' in total over '+yrs(y)+', compared with '+C.money(c.current.total)+' for your current amount at '+pct(c.current.apr)+' APR.','plc-note'));
+  if(y>5)body.appendChild(el('p','Santander personal loans run for 1 to 5 years, so this comparison is illustrative only.','plc-note'));
+  return;
+ }
+ box.className='plc-cliff near';
+ var ts=C.pennies(c.totalSaving),is=C.pennies(c.interestSaving),ms=C.pennies(c.monthlySaving);
+ var lead;
+ if(ts>0){
+  lead='Borrowing '+C.pounds(c.extra)+' more would reduce your total repayments by '+C.money(c.totalSaving)+' over '+yrs(y)+' with Santander.';
+ }else if(is>0){
+  lead='Stepping up to '+C.pounds(c.at)+' would save '+C.money(c.interestSaving)+' in interest over '+yrs(y)+' with Santander, but you would still repay '+C.money(-c.totalSaving)+' more overall because you borrowed '+C.pounds(c.extra)+' extra.';
+ }else{
+  lead='Stepping up to '+C.pounds(c.at)+' lowers Santander\'s APR, but over '+yrs(y)+' it would add '+C.money(-c.totalSaving)+' to your total repayments.';
+ }
+ var lp=el('p');lp.appendChild(el('strong',lead));body.appendChild(lp);
+ body.appendChild(el('p','You are just below Santander\'s '+C.pounds(c.at)+' tier. Its published APR falls from '+pct(c.current.apr)+' to '+pct(c.upper.apr)+' on the whole loan.'));
+
+ var table=el('table',null,'plc-stack');
+ var thead=el('thead'),hr=el('tr');
+ ['Santander comparison','Monthly repayment','Total repayable','Total interest'].forEach(function(h){var th=el('th',h);th.scope='col';hr.appendChild(th);});
+ thead.appendChild(hr);table.appendChild(thead);
+ var tb=el('tbody');
+ var labels=['Monthly repayment','Total repayable','Total interest'];
+ tb.appendChild(row(C.pounds(p)+' at '+pct(c.current.apr)+' APR',[C.money(c.current.monthly),C.money(c.current.total),C.money(c.current.interest)],labels));
+ tb.appendChild(row(C.pounds(c.at)+' at '+pct(c.upper.apr)+' APR',[C.money(c.upper.monthly),C.money(c.upper.total),C.money(c.upper.interest)],labels));
+ function diff(v,cents){return cents===0?'No change':C.money(Math.abs(v))+(cents>0?' less':' more');}
+ tb.appendChild(row('Difference',[diff(c.monthlySaving,ms),diff(c.totalSaving,ts),diff(c.interestSaving,is)],labels));
+ table.appendChild(tb);body.appendChild(table);
+
+ if(c.breakEven<c.at){
+  body.appendChild(el('p','Over '+yrs(y)+', moving up to '+C.pounds(c.at)+' reduces the total amount repayable if you would otherwise borrow '+C.pounds(c.breakEven)+' or more.','plc-note'));
+ }
+ if(c.at===7500){
+  var others=[];
+  C.lenders(7500,y).forEach(function(l){
+   if(l.id!=='santander'&&l.loan)others.push(l.name+' '+pct(l.apr)+' APR ('+C.money(l.loan.total)+' total)');
+  });
+  if(others.length)body.appendChild(el('p','£7,500 is also where the other lenders here start publishing their representative rates. For '+yrs(y)+': '+others.join('; ')+'. These lenders do not have a recorded rate for your current amount, so no saving is calculated for them.','plc-note'));
+ }
+ if(y>5)body.appendChild(el('p','Santander personal loans run for 1 to 5 years, so this comparison is illustrative only.','plc-note'));
+ body.appendChild(el('p','This alert always uses Santander\'s published tiers, whatever APR you have entered above. Only borrow more if the extra cost and monthly payment suit your budget.','plc-note'));
+ stepTo=c.at;btn.textContent='Show me '+C.pounds(c.at);btn.hidden=false;
+}
+
+function render(){
+ var p=num(amount),y=num(term),errors=[];
+ if(follow.checked&&validAmount(p))setApr(C.santander(p));
+ var a=num(apr);
+ var okP=validAmount(p),okY=Number.isInteger(y)&&y>=1&&y<=7,okA=Number.isFinite(a)&&a>=0&&a<=100;
+ amount.setAttribute('aria-invalid',String(!okP));
+ apr.setAttribute('aria-invalid',String(!okA));
+ if(!okP)errors.push('Enter a whole loan amount from £1,000 to £25,000.');
+ if(!okY)errors.push('Choose a term from 1 to 7 years.');
+ if(!okA)errors.push('Enter an APR from 0% to 100%.');
+ var err=$('plc-error');
+ if(errors.length){
+  err.textContent=errors.join(' ');err.hidden=false;$('plc-output').hidden=true;current=null;return;
+ }
+ err.hidden=true;$('plc-output').hidden=false;
+ var l=C.loan(p,a,y);current=l;
+ $('plc-monthly').textContent=C.money(l.monthly);
+ $('plc-total').textContent=C.money(l.total);
+ $('plc-interest').textContent=C.money(l.interest);
+ $('plc-bar').style.width=(l.total?100*p/l.total:100).toFixed(2)+'%';
+ $('plc-summary').textContent=C.pounds(p)+' over '+yrs(y)+' ('+l.n+' monthly payments) at '+pct(a)+' APR.';
+
+ Array.prototype.forEach.call(root.querySelectorAll('[data-amount]'),function(b){
+  b.setAttribute('aria-pressed',String(Number(b.getAttribute('data-amount'))===p));
+ });
+ Array.prototype.forEach.call(root.querySelectorAll('[data-apr]'),function(b){
+  b.setAttribute('aria-pressed',String(!follow.checked&&Number(b.getAttribute('data-apr'))===a));
+ });
+ root.querySelector('[data-lender]').setAttribute('aria-pressed',String(follow.checked));
+
+ renderCliff(p,y);
+
+ var list=C.lenders(p,y),best=null;
+ list.forEach(function(x){if(x.loan&&(best===null||C.pennies(x.loan.total)<best))best=C.pennies(x.loan.total);});
+ var comp=$('plc-compare');clear(comp);
+ $('plc-compare-lead').textContent='Estimated repayments for '+C.pounds(p)+' over '+yrs(y)+', using each lender\'s own published rate. Changing the APR above does not change this table.';
+ list.forEach(function(x){
+  var head=el('div');
+  var link=el('a',x.name);link.href=x.url;head.appendChild(link);
+  head.appendChild(el('span',x.note,'plc-sub'));
+  var isBest=x.loan&&C.pennies(x.loan.total)===best;
+  if(isBest)head.appendChild(el('span','Lowest calculated total','plc-besttag'));
+  var vals=x.loan?[pct(x.apr),C.money(x.loan.monthly),C.money(x.loan.total),C.money(x.loan.interest)]:['Not listed','Not listed','Not listed','Not listed'];
+  comp.appendChild(row(head,vals,['APR','Monthly repayment','Total repayable','Total interest'],isBest?'plc-best':''));
+ });
+
+ var terms=$('plc-terms');clear(terms);
+ for(var t=1;t<=7;t++){
+  var q=C.loan(p,a,t);
+  terms.appendChild(row(yrs(t)+(t===y?' (selected)':''),[C.money(q.monthly),C.money(q.total),C.money(q.interest)],['Monthly repayment','Total repayable','Total interest'],t===y?'plc-best':''));
+ }
+
+ var rows=C.schedule(l),sched=$('plc-schedule');clear(sched);
+ for(var k=0;k<y;k++){
+  var cap=0,inte=0;
+  for(var j=0;j<12;j++){cap+=rows[k*12+j].capital;inte+=rows[k*12+j].interest;}
+  sched.appendChild(row('Year '+(k+1),[C.money(cap),C.money(inte),C.money(rows[k*12+11].balance)],['Capital repaid','Interest paid','Balance at year end']));
+ }
+}
+
+function amountChanged(fromRange){
+ if(fromRange)amount.value=amountR.value;
+ else if(validAmount(num(amount)))amountR.value=amount.value;
+ render();
+}
+amount.addEventListener('input',function(){amountChanged(false);});
+amountR.addEventListener('input',function(){amountChanged(true);});
+term.addEventListener('change',function(){termR.value=term.value;render();});
+termR.addEventListener('input',function(){term.value=termR.value;render();});
+apr.addEventListener('input',function(){follow.checked=false;syncAprRange(num(apr));render();});
+aprR.addEventListener('input',function(){follow.checked=false;apr.value=aprR.value;render();});
+follow.addEventListener('change',render);
+Array.prototype.forEach.call(root.querySelectorAll('[data-amount]'),function(b){
+ b.addEventListener('click',function(){amount.value=b.getAttribute('data-amount');amountChanged(false);});
+});
+Array.prototype.forEach.call(root.querySelectorAll('[data-apr]'),function(b){
+ b.addEventListener('click',function(){follow.checked=false;setApr(Number(b.getAttribute('data-apr')));render();});
+});
+root.querySelector('[data-lender]').addEventListener('click',function(){follow.checked=true;render();});
+$('plc-step').addEventListener('click',function(){
+ if(stepTo!==null){amount.value=String(stepTo);amountChanged(false);amount.focus({preventScroll:true});}
+});
+$('plc-csv').addEventListener('click',function(){
+ if(!current)return;
+ var lines=['Month,Payment (GBP),Capital (GBP),Interest (GBP),Balance (GBP)'];
+ C.schedule(current).forEach(function(r){
+  lines.push([r.month,r.payment.toFixed(2),r.capital.toFixed(2),r.interest.toFixed(2),r.balance.toFixed(2)].join(','));
+ });
+ var blob=new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'});
+ var url=URL.createObjectURL(blob),link=document.createElement('a');
+ link.href=url;link.download='compare100-loan-schedule.csv';
+ document.body.appendChild(link);link.click();document.body.removeChild(link);
+ setTimeout(function(){URL.revokeObjectURL(url);},1000);
+});
+render();
+})();
+</script>
+</section>"""
+
+def personal_loan_cta(after=False):
+    href = ABOVE_FOLD_ALTERNATIVES['santander-personal-loan']['rows'][0][3]
+    title = ('Ready to compare personal loan options?' if after
+             else 'Compare personal loans with Loan.co.uk')
+    text = ('Loan.co.uk is a UK credit broker comparing personal and homeowner loan options across multiple lenders.'
+            if after else 'A UK credit broker comparing options across multiple lenders.')
+    return (
+        '<aside class="plc-cta' + (' after' if after else '') + '" aria-label="Loan.co.uk advertisement">'
+        '<div class="plc-cta-row"><div><p class="plc-cta-title">' + title + '</p>'
+        '<p>' + text + ' <strong>Ad:</strong> we may earn a commission at no extra cost to you.</p></div>'
+        '<a class="plc-btn" href="' + href + '" rel="sponsored noopener" target="_blank" '
+        'data-partner="loan-co-uk-personal-loan">Check loans at Loan.co.uk</a></div>'
+        '<p class="plc-legal">' + r"""<strong>Compare100.com is not a financial adviser and is not authorised or regulated by the Financial Conduct Authority.</strong> Everything on this site is general information, not personal advice. We do not know your circumstances and cannot tell you which product to buy. For regulated advice speak to an FCA-authorised adviser; for free impartial guidance, <a href="https://www.moneyhelper.org.uk/" rel="nofollow noopener" target="_blank">MoneyHelper</a> is government-backed.""" + '</p></aside>'
+    )
+
 def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     """Render a page that has rewritten structured content."""
     IS_EDITORIAL = not p.get('pros') and not p.get('cons') and not p.get('verdict', '').strip()
@@ -3304,7 +3778,8 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
     calc = (PRICE_RISES_2027_CALC if p.get('slug') == 'uk-broadband-mobile-price-rises-2027'
             else PRICE_RISE_SWITCH_CALC if p.get('slug') == 'uk-broadband-mobile-price-rise-calculator'
             else CASH_ISA_TAX_CALC if p.get('slug') == 'uk-cash-isa-vs-savings-tax-calculator'
-            else BALANCE_TRANSFER_CALC if p.get('slug') == 'uk-balance-transfer-calculator' else '')
+            else BALANCE_TRANSFER_CALC if p.get('slug') == 'uk-balance-transfer-calculator'
+            else PERSONAL_LOAN_CALC if p.get('slug') == 'uk-personal-loan-calculator' else '')
     secs = ''.join(f'<h2>{esc(s["heading"])}</h2>{s["html"]}' for s in p.get('sections', []))
     pros = ''.join(f'<li>{esc(x)}</li>' for x in p.get('pros', []))
     cons = ''.join(f'<li>{esc(x)}</li>' for x in p.get('cons', []))
@@ -3363,6 +3838,13 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                       'affiliate commission. We do not sell, arrange or advise on financial products, so we '
                       'are not regulated by the Financial Conduct Authority, and nothing here is advice. We '
                       'do not cover the whole of the market.</p>')
+        if p.get('slug') == 'uk-personal-loan-calculator':
+            body = (f'<h1>{esc(p["title"])}</h1>'
+                    '<div class="meta plc-meta">By Compare100 editorial team &middot; '
+                    'Runs in your browser, no credit check &middot; '
+                    '<a href="#how-we-calculate">How we calculate</a></div>'
+                    + p.get('intro', '') + personal_loan_cta() + calc
+                    + personal_loan_cta(after=True) + facts + secs + faq_html)
     else:
         body = (f'<h1>{esc(p["title"])}</h1>'
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
@@ -3780,11 +4262,30 @@ for p in posts:
         art += ('<p>Coming up to renewal? Our <a href="/car-insurance-renewal-went-up-uk/">'
                 'guide to comparing car insurance renewal quotes</a> explains what to check '
                 'before you renew or switch.</p>')
+    if p['slug'] in ('santander-personal-loan', 'barclays-personal-loan',
+                     'natwest-personal-loan', 'tesco-bank-personal-loan') and 'uk-personal-loan-calculator' in REWRITTEN:
+        art += ('<p>See how your repayments change with the amount and term using our '
+                '<a href="/uk-personal-loan-calculator/">UK personal loan calculator</a>.</p>')
     if extra_faqs:
         schema["@graph"].append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(f["q"]),
              "acceptedAnswer": {"@type": "Answer",
                                 "text": plain(f["a"])}} for f in extra_faqs]})
+    if p['slug'] == 'uk-personal-loan-calculator':
+        schema["@graph"].append({
+            "@type": "WebApplication",
+            "name": "UK Personal Loan Calculator",
+            "url": SITE + "/uk-personal-loan-calculator/",
+            "description": plain(p['seo_desc']),
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "inLanguage": "en-GB",
+            "isAccessibleForFree": True,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
+            "publisher": {"@type": "Organization", "@id": SITE + "/#organization",
+                          "name": "Compare100", "url": SITE + "/"}
+        })
     main = (crumbs(cr) + '<div class="layout"><main><article>'
             + art + '</article>' + rel + '</main>'
             + f'<aside>{offer}{sidebar(pc)[7:]}' + '</div>')
@@ -4093,6 +4594,8 @@ for parent in TOP:
         lst = bycat.get(c, [])
         if c == 'uk-car-insurance-providers':
             lst = [x for x in lst if x['slug'] != 'car-insurance-renewal-went-up-uk']
+        if c == 'compare-uk-loans':
+            lst = [x for x in lst if x['slug'] != 'uk-personal-loan-calculator']
         cr = [('Home', '/'), (NAVNAME[parent], section_url(parent)), (catname[c], '')]
         # Always an @graph, so the BreadcrumbList travels with the ItemList. These
         # hubs render a visible trail - Home > Insurance > Car Insurance Deals - but
@@ -4185,6 +4688,10 @@ for parent in TOP:
             _head += ('<p class="hub-intro">Car insurance renewal due? Read our '
                       '<a href="/car-insurance-renewal-went-up-uk/">UK car insurance renewal guide</a> '
                       'to compare quotes and choose your cover for the year ahead.</p>')
+        if c == 'compare-uk-loans' and 'uk-personal-loan-calculator' in REWRITTEN:
+            _head += ('<p class="hub-intro">Planning to borrow? Use our free '
+                      '<a href="/uk-personal-loan-calculator/">UK personal loan calculator</a> '
+                      'to see your monthly repayments and compare lender rate tiers.</p>')
         # Motorbike's expansion sits after the provider table and before the
         # related-categories block. The other hubs sit after that block.
         _before_related = cat_url(c) == '/category/insurance/uk-motorbike-insurance-providers/'
@@ -4235,6 +4742,10 @@ for parent in TOP:
         blocks += (f'<h2 class="cathead">{cat_icon(c, 34)}<a href="{cat_url(c)}">{esc(catname[c])}</a> '
                    f'<span style="font-size:14px;font-weight:400;color:#5b6875">({len(lst)} providers)</span></h2>'
                    f'<div class="grid">{chips}</div>')
+    if parent == 'money' and 'uk-personal-loan-calculator' in REWRITTEN:
+        blocks += ('<p class="hub-intro">Work out what borrowing would cost with our free '
+                   '<a href="/uk-personal-loan-calculator/">UK personal loan calculator</a>, '
+                   'including monthly repayments and lender rate tiers.</p>')
     _su = section_url(parent)
     _hx, _hf = hub_extra(_su)
     body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>'
