@@ -2794,6 +2794,15 @@ ABOVE_FOLD_ALTERNATIVES.update({
     },
 })
 
+ABOVE_FOLD_ALTERNATIVES['car-insurance-renewal-went-up-uk'] = {
+    'heading': 'Compare UK car insurance renewal quotes',
+    'note': 'Checked 28 Dec 2026. We may earn a commission from these live partners at no extra cost to you.',
+    'rows': [
+        ('QuoteZone Car Insurance', 'Compare quotes from 110+ UK car insurers in one short form.', '110+ UK insurers', 'https://www.quotezone.co.uk/SetAffiliate.php?aid=E5W0C8-001&type=car', 'quotezone-car', 'Compare quotes'),
+        ('Admiral Car Insurance', 'Comprehensive, MultiCar and LittleBox telematics UK car cover.', 'MultiCar & telematics', 'https://r.admiral.com/andrewk-3110', 'admiral-car', 'Get a quote'),
+    ],
+}
+
 def render_alt_jump(key):
     # One-line jump link above the intro, only for pages whose box sits below a long intro.
     cfg = ABOVE_FOLD_ALTERNATIVES.get(key)
@@ -3344,6 +3353,16 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
         body = (f'<h1>{esc(p["title"])}</h1>'
                 + _meta_line
                 + p.get('intro','') + calc + facts + secs + faq_html)
+        if p.get('slug') == 'car-insurance-renewal-went-up-uk':
+            body = (f'<h1>{esc(p["title"])}</h1>'
+                    + _meta_line
+                    + disclosure_for(p)
+                    + p.get('intro','') + render_alt_table(p['slug'])
+                    + calc + facts + secs + faq_html
+                    + '<p>Compare100 is an independent UK comparison site, run by one person and paid by '
+                      'affiliate commission. We do not sell, arrange or advise on financial products, so we '
+                      'are not regulated by the Financial Conduct Authority, and nothing here is advice. We '
+                      'do not cover the whole of the market.</p>')
     else:
         body = (f'<h1>{esc(p["title"])}</h1>'
                 f'<div class="meta">Rates and terms checked {checked} &middot; '
@@ -3755,6 +3774,12 @@ for p in posts:
                f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
                f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
                + DISCLOSURE + render_alt_table(p['slug']) + body_html)
+    if p['slug'] in ('admiral-car-insurance-review', 'quotezone-car-insurance-review',
+                     'aviva-car-insurance-review', 'direct-line-car-insurance-review',
+                     'hastings-direct-car-insurance-review') and 'car-insurance-renewal-went-up-uk' in REWRITTEN:
+        art += ('<p>Coming up to renewal? Our <a href="/car-insurance-renewal-went-up-uk/">'
+                'guide to comparing car insurance renewal quotes</a> explains what to check '
+                'before you renew or switch.</p>')
     if extra_faqs:
         schema["@graph"].append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(f["q"]),
@@ -4066,6 +4091,8 @@ HUB_INTRO_HTML = {
 for parent in TOP:
     for c in children[parent]:
         lst = bycat.get(c, [])
+        if c == 'uk-car-insurance-providers':
+            lst = [x for x in lst if x['slug'] != 'car-insurance-renewal-went-up-uk']
         cr = [('Home', '/'), (NAVNAME[parent], section_url(parent)), (catname[c], '')]
         # Always an @graph, so the BreadcrumbList travels with the ItemList. These
         # hubs render a visible trail - Home > Insurance > Car Insurance Deals - but
@@ -4154,6 +4181,10 @@ for parent in TOP:
         _head = (f'<div class="hub-intro">{_g["lead"]}</div>' if _g
                  else f'<div class="hub-intro">{_hi}</div>' if _hi
                  else f'<div class="hub-intro">{esc(intro)}</div>')
+        if c == 'uk-car-insurance-providers' and 'car-insurance-renewal-went-up-uk' in REWRITTEN:
+            _head += ('<p class="hub-intro">Car insurance renewal due? Read our '
+                      '<a href="/car-insurance-renewal-went-up-uk/">UK car insurance renewal guide</a> '
+                      'to compare quotes and choose your cover for the year ahead.</p>')
         # Motorbike's expansion sits after the provider table and before the
         # related-categories block. The other hubs sit after that block.
         _before_related = cat_url(c) == '/category/insurance/uk-motorbike-insurance-providers/'
