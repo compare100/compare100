@@ -4632,6 +4632,393 @@ NEUTRAL_TOP_TRAVEL = {
         '</section>'),
 }
 
+
+# ---- Static indexable deal blocks for mobile & broadband category hubs (28 Dec 2026).
+# Renders deduplicated top deals as real static HTML so Google sees them without JS,
+# with progressive-enhancement filters loading /data/mobile-deals.json on mobile hubs.
+# Every affiliate deep link (Awin aw_deep_link and TradeTracker productURL) is copied
+# byte-for-byte with rel="sponsored noopener noreferrer" target="_blank" and data-partner
+# for /_c click logging. Palette uses site variables only. No third-party images.
+def _fmt_feed_date(iso_date):
+    try:
+        _y, _m, _dd = (iso_date or '').split('-')
+        return f'{int(_dd)} ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][int(_m) - 1] + f' {_y}'
+    except Exception:
+        return iso_date or '28 Dec 2026'
+
+
+def _fmt_gbp(v):
+    v = float(v)
+    return '£{:,.0f}'.format(v) if v == int(v) else '£{:,.2f}'.format(v)
+
+
+def _handset_dedupe_key(title):
+    t = (title or '').strip()
+    base = re.sub(r'\s*\([^)]*\)\s*$', '', t).strip().lower()
+    stor_m = re.search(r'\b(\d+\s*(?:GB|TB))\b', t, re.I)
+    stor = stor_m.group(1).replace(' ', '').upper() if stor_m else ''
+    grade_m = re.search(r'Pre-Owned(?:\s+Grade\s+[A-Z]\+?)?', t, re.I)
+    grade = grade_m.group(0).lower() if grade_m else ''
+    return (base, stor, grade)
+
+
+def _cond_badge(deal):
+    if deal.get('c') == 'New':
+        return 'New'
+    m = re.search(r'Grade\s+[A-Z]\+?', deal.get('t', ''))
+    return f'Pre-owned ({m.group(0)})' if m else 'Pre-owned'
+
+
+def _deal_itemlist_schema(name, deal_names):
+    if not deal_names:
+        return None
+    return {
+        "@type": "ItemList",
+        "name": name,
+        "numberOfItems": len(deal_names),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": n}
+            for i, n in enumerate(deal_names)
+        ],
+    }
+
+
+def _category_deals_blocks():
+    out = {}
+    data_dir = os.path.join(HERE, 'static', 'data')
+    mob_path = os.path.join(data_dir, 'mobile-deals.json')
+    payg_path = os.path.join(data_dir, 'payg-deals.json')
+    bb_path = os.path.join(data_dir, 'broadband-deals.json')
+
+    css = (
+        '<style>'
+        '.chd{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;margin:14px 0 18px;color:var(--ink)}'
+        '.chd h2{margin:0 0 4px;font-size:20px;line-height:1.25;color:var(--ink)}'
+        '.chd .chdi{margin:0 0 10px;font-size:14px;line-height:1.45;color:var(--mut)}'
+        '.chd .chdc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;margin:0 0 10px}'
+        '.chd .chdc label{display:block;font-size:12px;font-weight:700;color:var(--ink);margin:0 0 3px}'
+        '.chd .chdc select,.chd .chdc input{width:100%;box-sizing:border-box;font:inherit;font-size:14px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}'
+        '.chd .chdsearch{grid-column:1/-1}'
+        '.chd .chdn{font-size:13px;color:var(--mut);margin:0 0 8px}'
+        '.chd .chdlist{list-style:none;margin:0;padding:0;display:grid;gap:8px}'
+        '.chd .chdrow{border:1px solid var(--line);border-radius:8px;padding:10px;display:grid;gap:6px;background:#fff}'
+        '.chd .chdmain{min-width:0}'
+        '.chd .chdt{display:block;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink)}'
+        '.chd .chdmeta{display:block;font-size:13px;color:var(--mut);margin-top:2px}'
+        '.chd .chdg{display:inline-block;margin-top:4px;font-size:12px;color:var(--brand);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:2px 6px}'
+        '.chd .chdprice{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--ink)}'
+        '.chd .chdprice b{font-size:15px}'
+        '.chd .chdl{display:block;text-align:center;background:var(--brand);color:#fff!important;font-weight:700;font-size:14.5px;padding:9px 12px;border-radius:7px;text-decoration:none}'
+        '.chd .chdm{display:block;width:100%;margin:10px 0 0;padding:10px;font:inherit;font-weight:700;font-size:14px;color:var(--brand);background:#fff;border:2px solid var(--brand);border-radius:8px;cursor:pointer}'
+        '.chd .chde{margin:8px 0 0;font-size:14px;color:var(--mut)}'
+        '.chd .chdad{margin:10px 0 0;font-size:12px;line-height:1.4;color:var(--mut)}'
+        '.chd .chdmorelink{margin:8px 0 0;font-size:13.5px;color:var(--ink)}'
+        '.chd .chdmorelink a{color:var(--brand);font-weight:700}'
+        '.chd table.chdtbl{width:100%;border-collapse:collapse;margin:8px 0 0;font-size:14px}'
+        '.chd table.chdtbl th{background:var(--bg);border-bottom:2px solid var(--line);padding:8px;text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.2px;color:var(--mut)}'
+        '.chd table.chdtbl td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:middle}'
+        '.chd table.chdtbl td.chdpx{white-space:nowrap;font-weight:700;font-size:15px;color:var(--ink)}'
+        '.chd table.chdtbl .chdl{display:inline-block;padding:7px 12px;font-size:13.5px;white-space:nowrap}'
+        '@media(min-width:640px){'
+        '.chd .chdc{grid-template-columns:repeat(3,minmax(0,1fr))}'
+        '.chd .chdrow{grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px}'
+        '.chd .chdprice{flex-direction:column;gap:2px;text-align:right}'
+        '.chd .chdl{padding:9px 14px;white-space:nowrap}'
+        '}'
+        '@media(max-width:639px){'
+        '.chd table.chdtbl thead{display:none}'
+        '.chd table.chdtbl,.chd table.chdtbl tbody,.chd table.chdtbl tr,.chd table.chdtbl td{display:block;width:100%;box-sizing:border-box}'
+        '.chd table.chdtbl tr{border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:8px;background:#fff}'
+        '.chd table.chdtbl td{border:0;padding:3px 0}'
+        '.chd table.chdtbl .chdl{display:block;margin-top:6px}'
+        '}'
+        '</style>'
+    )
+
+    def _card(d, partner):
+        if d['k'] == 'paym':
+            bits = [html.escape(d['w']), html.escape(d['d']) + ' data', f"{d['n']} months", _cond_badge(d)]
+            price = (f'<span><b>{_fmt_gbp(d["u"])}</b> upfront</span>'
+                     f'<span><b>{_fmt_gbp(d["m"])}</b> a month</span>'
+                     f'<span><b>{_fmt_gbp(d["x"])}</b> total cost</span>')
+        elif d['k'] == 'simonly':
+            bits = [html.escape(d['w']), html.escape(d['d']) + ' data', '1 month rolling' if d['n'] == 1 else f"{d['n']} months"]
+            price = f'<span><b>{_fmt_gbp(d["m"])}</b> a month</span><span><b>{_fmt_gbp(d["x"])}</b> total cost</span>'
+        else:
+            bits = [html.escape(d['b']), _cond_badge(d), 'No contract']
+            price = f'<span><b>{_fmt_gbp(d["u"])}</b></span>'
+        gift = f'<span class="chdg">Includes {html.escape(d["g"])}</span>' if d.get('g') else ''
+        return ('<li class="chdrow"><div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
+                '<span class="chdmeta">' + ' &middot; '.join(b for b in bits if b) + '</span>' + gift + '</div>'
+                '<div class="chdprice">' + price + '</div>'
+                '<a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
+                'target="_blank" data-partner="' + html.escape(partner, quote=True) + '">View deal</a></li>')
+
+    def _filter_js(sec_id, kind, partner, default_sort):
+        tpl = r'''<script>(function(){
+var root=document.getElementById(__SEC__);if(!root)return;
+var K=__KIND__,P=__PARTNER__,DS=__SORT__,STEP=20,shown=20,D=null,loaded=false;
+var list=root.querySelector(".chdlist"),cnt=root.querySelector(".chdn"),emp=root.querySelector(".chde"),more=root.querySelector(".chdm"),ctrl=root.querySelector(".chdc");
+var q=root.querySelector("[data-f=q]"),br=root.querySelector("[data-f=b]"),nw=root.querySelector("[data-f=w]"),co=root.querySelector("[data-f=c]"),da=root.querySelector("[data-f=d]"),tm=root.querySelector("[data-f=n]"),so=root.querySelector("[data-f=s]");
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function gbp(v){v=+v;var r=Math.round(v*100)/100;return "£"+(r===Math.floor(r)?r.toLocaleString("en-GB"):r.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2}));}
+function dnum(s){if(!s)return 0;if(s==="Unlimited")return 999999;var m=parseFloat(s);return isNaN(m)?0:m;}
+function cbadge(d){if(d.c==="New")return "New";var m=(d.t||"").match(/Grade\s+[A-Z]\+?/);return m?"Pre-owned ("+m[0]+")":"Pre-owned";}
+function fill(sel,vals,all){if(!sel)return;var h='<option value="">'+esc(all)+'</option>';vals.forEach(function(v){h+='<option value="'+esc(v)+'">'+esc(v)+'</option>';});sel.innerHTML=h;}
+function card(d){var bits=[],pr="";
+if(d.k==="paym"){bits=[esc(d.w),esc(d.d)+" data",d.n+" months",esc(cbadge(d))];pr='<span><b>'+gbp(d.u)+'</b> upfront</span><span><b>'+gbp(d.m)+'</b> a month</span><span><b>'+gbp(d.x)+'</b> total cost</span>';}
+else if(d.k==="simonly"){bits=[esc(d.w),esc(d.d)+" data",d.n===1?"1 month rolling":d.n+" months"];pr='<span><b>'+gbp(d.m)+'</b> a month</span><span><b>'+gbp(d.x)+'</b> total cost</span>';}
+else{bits=[esc(d.b),esc(cbadge(d)),"No contract"];pr='<span><b>'+gbp(d.u)+'</b></span>';}
+var g=d.g?'<span class="chdg">Includes '+esc(d.g)+'</span>':"";
+var lnk='<'+'a class="chdl" href="'+esc(d.l)+'" rel="sponsored noopener noreferrer" target="_blank" data-partner="'+esc(P)+'">View deal</'+'a>';
+return '<li class="chdrow"><div class="chdmain"><span class="chdt">'+esc(d.t)+'</span><span class="chdmeta">'+bits.filter(Boolean).join(" &middot; ")+'</span>'+g+'</div><div class="chdprice">'+pr+'</div>'+lnk+'</li>';}
+function setup(){
+var sub=D.filter(function(d){return d.k===K;});
+if(br){var bs={};sub.forEach(function(d){if(d.b)bs[d.b]=1;});fill(br,Object.keys(bs).sort(),"All brands");}
+if(nw){var ns={};sub.forEach(function(d){if(d.w)ns[d.w]=1;});fill(nw,Object.keys(ns).sort(),"All networks");}
+if(da){var ds={};sub.forEach(function(d){if(d.d)ds[d.d]=1;});fill(da,Object.keys(ds).sort(function(a,b){return dnum(a)-dnum(b);}),"All data");}
+if(tm){var ts={};sub.forEach(function(d){if(d.n)ts[String(d.n)]=1;});var tv=Object.keys(ts).sort(function(a,b){return (+a)-(+b);});var h='<option value="">All lengths</option>';tv.forEach(function(v){h+='<option value="'+v+'">'+(v==="1"?"1 month rolling":v+" months")+'</option>';});tm.innerHTML=h;}
+}
+function render(){if(!D)return;
+var qt=(q&&q.value||"").trim().toLowerCase(),bv=br?br.value:"",wv=nw?nw.value:"",cv=co?co.value:"",dv=da?da.value:"",tv=tm?tm.value:"",sv=so?so.value:DS;
+var rows=D.filter(function(d){if(d.k!==K)return false;if(bv&&d.b!==bv)return false;if(wv&&d.w!==wv)return false;if(cv&&d.c!==cv)return false;if(dv&&d.d!==dv)return false;if(tv&&String(d.n)!==tv)return false;if(qt&&(d.t+" "+d.b+" "+d.w+" "+d.d+" "+(d.g||"")).toLowerCase().indexOf(qt)===-1)return false;return true;});
+rows.sort(function(a,b){if(sv==="m")return(a.m-b.m)||(a.x-b.x);if(sv==="u")return(a.u-b.u)||(a.x-b.x);if(sv==="xh")return(b.x-a.x);return(a.x-b.x)||(a.m-b.m);});
+var vis=rows.slice(0,shown);
+list.innerHTML=vis.map(card).join("");
+cnt.textContent=rows.length?("Showing "+vis.length.toLocaleString("en-GB")+" of "+rows.length.toLocaleString("en-GB")+" deals"):"No deals match those filters";
+emp.hidden=rows.length>0;more.hidden=vis.length>=rows.length;
+if(!more.hidden){var rem=rows.length-vis.length;more.textContent="Show "+Math.min(STEP,rem)+" more ("+rem.toLocaleString("en-GB")+" left)";}}
+function reset(){shown=STEP;render();}
+function load(){if(loaded)return;loaded=true;fetch("/data/mobile-deals.json",{credentials:"omit"}).then(function(r){if(!r.ok)throw new Error("load");return r.json();}).then(function(j){D=j.deals||[];if(!D.length)return;setup();ctrl.hidden=false;render();}).catch(function(){loaded=false;});}
+if(q)q.addEventListener("input",reset);
+[br,nw,co,da,tm,so].forEach(function(el){if(el)el.addEventListener("change",reset);});
+more.addEventListener("click",function(){shown+=STEP;render();});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;})){io.disconnect();load();}},{rootMargin:"600px 0px"});io.observe(root);}else{load();}
+root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
+})();</script>'''
+        return (tpl.replace('__SEC__', json.dumps(sec_id))
+                   .replace('__KIND__', json.dumps(kind))
+                   .replace('__PARTNER__', json.dumps(partner))
+                   .replace('__SORT__', json.dumps(default_sort)))
+
+
+    mob_doc = json.load(open(mob_path, encoding='utf-8')) if os.path.isfile(mob_path) else None
+    mob_deals = mob_doc.get('deals', []) if mob_doc else []
+    mob_checked_h = _fmt_feed_date(mob_doc.get('checked', '')) if mob_doc else '28 Dec 2026'
+
+    payg_doc = json.load(open(payg_path, encoding='utf-8')) if os.path.isfile(payg_path) else None
+    payg_deals = payg_doc.get('deals', []) if payg_doc else []
+    payg_checked_h = _fmt_feed_date(payg_doc.get('checked', '')) if payg_doc else '28 Dec 2026'
+
+    bb_doc = json.load(open(bb_path, encoding='utf-8')) if os.path.isfile(bb_path) else None
+    bb_deals = bb_doc.get('deals', []) if bb_doc else []
+    bb_checked_h = _fmt_feed_date(bb_doc.get('checked', '')) if bb_doc else '28 Dec 2026'
+
+    # 1. /category/mobile-phones/new-phone-contract/ (PAYM phone contracts; no upgrade flag in feed 11655)
+    paym_all = [d for d in mob_deals if d['k'] == 'paym']
+    if paym_all:
+        seen_p, paym_top = set(), []
+        for d in sorted(paym_all, key=lambda x: (x['x'], x['m'], x['u'], x['t'])):
+            key = (_handset_dedupe_key(d['t']), d['w'], d['d'])
+            if key in seen_p:
+                continue
+            seen_p.add(key)
+            paym_top.append(d)
+            if len(paym_top) >= 50:
+                break
+        controls = (
+            '<div class="chdc" hidden>'
+            '<div class="chdsearch"><label for="chd-p-q">Search handset or tariff</label>'
+            '<input id="chd-p-q" data-f="q" type="search" placeholder="e.g. iPhone, Galaxy, Pixel, Unlimited"></div>'
+            '<div><label for="chd-p-b">Brand</label><select id="chd-p-b" data-f="b"></select></div>'
+            '<div><label for="chd-p-w">Network</label><select id="chd-p-w" data-f="w"></select></div>'
+            '<div><label for="chd-p-d">Data</label><select id="chd-p-d" data-f="d"></select></div>'
+            '<div><label for="chd-p-c">Condition</label><select id="chd-p-c" data-f="c">'
+            '<option value="">All</option><option value="New">New</option><option value="Used">Pre-owned</option></select></div>'
+            '<div><label for="chd-p-s">Sort by</label><select id="chd-p-s" data-f="s">'
+            '<option value="x">Lowest total cost</option><option value="m">Lowest monthly cost</option><option value="u">Lowest upfront cost</option></select></div>'
+            '</div>'
+        )
+        sec = (
+            css
+            + '<section class="chd" id="phone-contract-deals" aria-labelledby="chd-paym-h">'
+            + '<h2 id="chd-paym-h">Live UK Pay Monthly Phone Contract Deals</h2>'
+            + f'<p class="chdi">Showing the {len(paym_top)} lowest total-cost phone contracts from {len(paym_all):,} in-stock Carphone Warehouse Pay Monthly deals, deduplicated by handset, storage, network and data tier. Filter below by brand, network, data or condition.</p>'
+            + controls
+            + f'<p class="chdn" aria-live="polite">Showing {len(paym_top)} of {len(paym_all):,} Pay Monthly phone contracts</p>'
+            + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-phone-contracts') for d in paym_top) + '</ol>'
+            + '<p class="chde" hidden>No phone contracts match those filters. Try clearing the search or choosing another option.</p>'
+            + '<button type="button" class="chdm" hidden>Show 20 more</button>'
+            + '<p class="chdmorelink">Want SIM Only or SIM-free options too? <a href="/compare-uk-mobile-deals/#mobile-deals-table">Open the full UK mobile deals table</a>.</p>'
+            + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
+            + _filter_js('phone-contract-deals', 'paym', 'carphone-warehouse-phone-contracts', 'x')
+            + '</section>'
+        )
+        schema = _deal_itemlist_schema(
+            'UK Pay Monthly Phone Contract Deals',
+            [f"{d['t']} on {d['w']} ({d['d']}, {d['n']}m) - {_fmt_gbp(d['m'])}/mo" for d in paym_top],
+        )
+        out['/category/mobile-phones/new-phone-contract/'] = (sec, schema)
+
+    # 2. /category/mobile-phones/sim-only/ (SIM Only from feed 11655 + 1pMobile PAYG from TradeTracker 2372376)
+    sim_all = [d for d in mob_deals if d['k'] == 'simonly']
+    sim_blocks = ''
+    sim_schema_names = []
+    if sim_all:
+        sim_top = sorted(sim_all, key=lambda x: (x['x'], x['m'], x['t']))[:60]
+        controls = (
+            '<div class="chdc" hidden>'
+            '<div class="chdsearch"><label for="chd-s-q">Search SIM plan</label>'
+            '<input id="chd-s-q" data-f="q" type="search" placeholder="e.g. Vodafone, iD Mobile, Unlimited, 60GB"></div>'
+            '<div><label for="chd-s-w">Network</label><select id="chd-s-w" data-f="w"></select></div>'
+            '<div><label for="chd-s-d">Data</label><select id="chd-s-d" data-f="d"></select></div>'
+            '<div><label for="chd-s-n">Contract length</label><select id="chd-s-n" data-f="n"></select></div>'
+            '<div><label for="chd-s-s">Sort by</label><select id="chd-s-s" data-f="s">'
+            '<option value="x">Lowest total cost</option><option value="m">Lowest monthly cost</option></select></div>'
+            '</div>'
+        )
+        sim_blocks += (
+            css
+            + '<section class="chd" id="sim-only-deals" aria-labelledby="chd-sim-h">'
+            + '<h2 id="chd-sim-h">Live UK SIM Only Deals</h2>'
+            + f'<p class="chdi">Showing {len(sim_top)} of {len(sim_all)} in-stock Carphone Warehouse SIM Only plans ordered by total contract cost. Filter by network, data allowance or contract length.</p>'
+            + controls
+            + f'<p class="chdn" aria-live="polite">Showing {len(sim_top)} of {len(sim_all)} SIM Only plans</p>'
+            + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-sim-only') for d in sim_top) + '</ol>'
+            + '<p class="chde" hidden>No SIM Only deals match those filters. Try clearing the search or choosing another option.</p>'
+            + '<button type="button" class="chdm" hidden>Show 20 more</button>'
+            + '<p class="chdmorelink">Compare alongside phone contracts and SIM-free handsets on <a href="/compare-uk-mobile-deals/#mobile-deals-table">the full UK mobile deals table</a>.</p>'
+            + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
+            + _filter_js('sim-only-deals', 'simonly', 'carphone-warehouse-sim-only', 'x')
+            + '</section>'
+        )
+        sim_schema_names.extend(f"{d['t']} ({d['d']}, {d['n']}m) - {_fmt_gbp(d['m'])}/mo" for d in sim_top)
+
+    if payg_deals:
+        payg_rows = ''
+        for d in payg_deals:
+            payg_rows += (
+                '<li class="chdrow"><div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
+                '<span class="chdmeta">' + html.escape(d['b']) + ' &middot; ' + html.escape(d['d']) + ' &middot; ' + html.escape(d['desc']) + '</span></div>'
+                '<div class="chdprice"><span><b>' + _fmt_gbp(d['p']) + '</b></span></div>'
+                '<a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
+                'target="_blank" data-partner="1pmobile-payg-sims">View deal</a></li>'
+            )
+            sim_schema_names.append(f"{d['b']} {d['t']} - {_fmt_gbp(d['p'])}")
+        sim_blocks += (
+            (css if not sim_blocks else '')
+            + '<section class="chd" id="payg-sim-deals" aria-labelledby="chd-payg-h">'
+            + '<h2 id="chd-payg-h">Pay As You Go (PAYG) SIM Deals from 1pMobile</h2>'
+            + f'<p class="chdi">All {len(payg_deals)} current 1pMobile prepay and Pay As You Go SIM cards, ordered from lowest price upwards.</p>'
+            + '<ol class="chdlist">' + payg_rows + '</ol>'
+            + f'<p class="chdad">Ad. Info only, not advice. Prices checked against 1pMobile&rsquo;s TradeTracker feed on {payg_checked_h}.</p>'
+            + '</section>'
+        )
+
+    if sim_blocks:
+        out['/category/mobile-phones/sim-only/'] = (
+            sim_blocks,
+            _deal_itemlist_schema('UK SIM Only and Pay As You Go SIM Deals', sim_schema_names),
+        )
+
+    # 3. /category/mobile-phones/just-phones/ (SIM-free phones + Pre-owned / Refurbished section from feed 11655)
+    sf_all = [d for d in mob_deals if d['k'] == 'simfree']
+    if sf_all:
+        seen_sf, sf_top = set(), []
+        for d in sorted(sf_all, key=lambda x: (x['u'], x['t'])):
+            key = (_handset_dedupe_key(d['t']), d['c'])
+            if key in seen_sf:
+                continue
+            seen_sf.add(key)
+            sf_top.append(d)
+            if len(sf_top) >= 50:
+                break
+        controls = (
+            '<div class="chdc" hidden>'
+            '<div class="chdsearch"><label for="chd-f-q">Search handset</label>'
+            '<input id="chd-f-q" data-f="q" type="search" placeholder="e.g. iPhone, Galaxy, Pixel, Pre-Owned"></div>'
+            '<div><label for="chd-f-b">Brand</label><select id="chd-f-b" data-f="b"></select></div>'
+            '<div><label for="chd-f-c">Condition</label><select id="chd-f-c" data-f="c">'
+            '<option value="">All conditions</option><option value="New">New</option><option value="Used">Pre-owned</option></select></div>'
+            '<div><label for="chd-f-s">Sort by</label><select id="chd-f-s" data-f="s">'
+            '<option value="x">Lowest price</option><option value="xh">Highest price</option></select></div>'
+            '</div>'
+        )
+        sf_used_all = [d for d in sf_all if d['c'] != 'New']
+        seen_u, sf_used_top = set(), []
+        for d in sorted(sf_used_all, key=lambda x: (x['u'], x['t'])):
+            key = _handset_dedupe_key(d['t'])
+            if key in seen_u:
+                continue
+            seen_u.add(key)
+            sf_used_top.append(d)
+            if len(sf_used_top) >= 30:
+                break
+
+        sf_html = (
+            css
+            + '<section class="chd" id="sim-free-phone-deals" aria-labelledby="chd-sf-h">'
+            + '<h2 id="chd-sf-h">Live UK SIM-Free Phone Deals (New and Pre-Owned)</h2>'
+            + f'<p class="chdi">Showing the {len(sf_top)} lowest-priced SIM-free handsets from {len(sf_all)} in-stock Carphone Warehouse SIM-free phones ({len(sf_all) - len(sf_used_all)} new and {len(sf_used_all)} pre-owned), deduplicated by handset, storage and condition. Filter by brand or condition below.</p>'
+            + controls
+            + f'<p class="chdn" aria-live="polite">Showing {len(sf_top)} of {len(sf_all)} SIM-free phones</p>'
+            + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-sim-free') for d in sf_top) + '</ol>'
+            + '<p class="chde" hidden>No SIM-free phones match those filters. Try clearing the search or choosing another option.</p>'
+            + '<button type="button" class="chdm" hidden>Show 20 more</button>'
+            + '<p class="chdmorelink">Looking for a phone contract or SIM Only plan too? <a href="/compare-uk-mobile-deals/#mobile-deals-table">Open the full UK mobile deals table</a>.</p>'
+            + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
+            + _filter_js('sim-free-phone-deals', 'simfree', 'carphone-warehouse-sim-free', 'x')
+            + '</section>'
+        )
+        if sf_used_top:
+            sf_html += (
+                '<section class="chd" id="pre-owned-sim-free-deals" aria-labelledby="chd-used-h">'
+                + '<h2 id="chd-used-h">Pre-Owned and Refurbished SIM-Free Phones</h2>'
+                + f'<p class="chdi">In-stock pre-owned SIM-free handsets with condition grades from the Carphone Warehouse feed ({len(sf_used_top)} models shown from {len(sf_used_all)} pre-owned listings, deduplicated by handset, storage and grade).</p>'
+                + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-sim-free-preowned') for d in sf_used_top) + '</ol>'
+                + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
+                + '</section>'
+            )
+        sf_schema = _deal_itemlist_schema(
+            'UK SIM-Free and Pre-Owned Phones',
+            [f"{d['t']} ({_cond_badge(d)}) - {_fmt_gbp(d['u'])}" for d in sf_top],
+        )
+        out['/category/mobile-phones/just-phones/'] = (sf_html, sf_schema)
+
+    # 4. /category/utilities/broadband/ (1pBroadband 7 plans table from TradeTracker 2389674)
+    if bb_deals:
+        bb_rows = ''
+        for d in bb_deals:
+            bb_rows += (
+                '<tr>'
+                '<td><strong>' + html.escape(d['t']) + '</strong></td>'
+                '<td>' + html.escape(d['desc']) + '</td>'
+                '<td class="chdpx">' + _fmt_gbp(d['p']) + '/month</td>'
+                '<td><a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
+                'target="_blank" data-partner="1pbroadband-plans">View deal</a></td>'
+                '</tr>'
+            )
+        bb_html = (
+            css
+            + '<section class="chd" id="onep-broadband-plans" aria-labelledby="chd-bb-h">'
+            + '<h2 id="chd-bb-h">1pBroadband UK Broadband Plans</h2>'
+            + f'<p class="chdi">All {len(bb_deals)} current 1pBroadband home broadband plans, ordered by monthly price.</p>'
+            + '<table class="chdtbl"><thead><tr><th>Plan</th><th>Details</th><th>Price</th><th></th></tr></thead>'
+            + '<tbody>' + bb_rows + '</tbody></table>'
+            + f'<p class="chdad">Ad. Info only, not advice. Prices checked against 1pBroadband&rsquo;s TradeTracker feed on {bb_checked_h}.</p>'
+            + '</section>'
+        )
+        bb_schema = _deal_itemlist_schema(
+            '1pBroadband UK Broadband Plans',
+            [f"{d['b']} {d['t']} ({d['desc']}) - {_fmt_gbp(d['p'])}/month" for d in bb_deals],
+        )
+        out['/category/utilities/broadband/'] = (bb_html, bb_schema)
+
+    return out
+
+
+_CATEGORY_DEALS = _category_deals_blocks()
+
 # ---- child category hubs
 for parent in TOP:
     for c in children[parent]:
@@ -4660,6 +5047,9 @@ for parent in TOP:
         _hx, _hf = hub_extra(cat_url(c))
         if _hf:
             _nodes.append(_hf)
+        _cd_html, _cd_schema = _CATEGORY_DEALS.get(cat_url(c), ('', None))
+        if _cd_schema:
+            _nodes.append(_cd_schema)
         items = {"@context": "https://schema.org", "@graph": _nodes}
         intro = catintro.get(c) or (f'Compare {len(lst)} {catname[c].lower()} providers side by side. '
                                     'We list cover, features and current offers so you can see the differences at a glance.')
@@ -4741,7 +5131,7 @@ for parent in TOP:
         _before_related = cat_url(c) == '/category/insurance/uk-motorbike-insurance-providers/'
         body = (crumbs(cr) + f'<div class="layout cat-{c}"><main>'
                 f'<div class="hubhead">{cat_icon(c, 64, eager=True)}<h1>Compare {esc(catname[c])}</h1></div>'
-                + _head + DISCLOSURE + render_alt_table(c) + table
+                + _head + DISCLOSURE + render_alt_table(c) + _cd_html + table
                 + (guide_html(_g) if _g else '')
                 + (_hx if _before_related else '')
                 + sib_links
@@ -4975,6 +5365,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
         + '<p class="mdti">Compare ' + f'{counts["paym"]:,}' + ' Pay Monthly phone deals, ' + str(counts['simonly'])
         + ' SIM Only plans and ' + str(counts['simfree']) + ' SIM-free phones, all in stock. '
         + 'Pick a tab, then filter by brand, network, data or condition and sort by total cost or monthly cost.</p>'
+        + '<p class="mdti">Dedicated deal pages: <a href="/category/mobile-phones/new-phone-contract/">Phone contracts</a> &middot; <a href="/category/mobile-phones/sim-only/">SIM Only &amp; PAYG</a> &middot; <a href="/category/mobile-phones/just-phones/">SIM-Free &amp; Pre-Owned</a>.</p>'
         + tabs + controls
         + '<p class="mdtn" id="mdt-count" aria-live="polite">Showing ' + str(len(first)) + ' of ' + f'{counts["paym"]:,}' + ' Pay Monthly phone deals</p>'
         + '<div id="mdt-panel" role="tabpanel"><ol class="mdtlist" id="mdt-list">' + static_rows + '</ol></div>'
