@@ -4608,6 +4608,30 @@ HUB_INTRO_HTML = {
     ),
 }
 
+# Neutral travel insurance comparison block for Shorts landing page (28 Dec 2026).
+# Placed at the very top of <main> so the verdict, table and live affiliate button
+# sit on the first 390px mobile screen. Figures are copied from the verified review pages.
+NEUTRAL_TOP_TRAVEL = {
+    'travel': (
+        '<style>.nftop{border:1px solid #d6deea;border-left:5px solid var(--brand);border-radius:10px;background:#f8fafc;padding:10px 10px 8px;margin:0 0 14px}.nftop .nfv{margin:0 0 7px;font-size:14.5px;line-height:1.35}.nftop table.nfc{width:100%;border-collapse:collapse;margin:0 0 8px;font-size:12.5px;line-height:1.28;background:#fff}.nftop .nfc th{background:#eef2f7;border:1px solid var(--line);padding:4px 5px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.2px;color:var(--mut)}.nftop .nfc td{border:1px solid var(--line);padding:5px;vertical-align:top}.nftop .nfc td strong{display:block;font-size:13px}.nftop .nfc .nfs{display:block;font-size:11.5px;color:var(--mut);margin-top:1px}.nftop .nfc td.nfp{white-space:nowrap;font-weight:700}.nftop .nfc tr.nfw td{background:#eefaf1}.nfcta{display:block;text-align:center;background:#0a7d33;color:#fff!important;font-weight:800;font-size:16px;line-height:1.25;padding:11px 10px;border-radius:8px;text-decoration:none}.nfad{margin:5px 0 0;font-size:11.5px;line-height:1.3;color:var(--mut);text-align:center}body:has(.nftop) .crumb{padding:7px 0}@media(max-width:640px){body:has(.nftop) header.top .wrap{padding-top:9px;padding-bottom:9px}body:has(.nftop) nav.main a{padding-top:8px;padding-bottom:8px}}</style><section class="nftop" id="travel-insurance-comparison" aria-label="UK travel insurance comparison">'
+        '<p class="nfv"><strong>Our verdict:</strong> <strong>Coverwise</strong> gives <strong>&pound;20,000,000</strong> '
+        'emergency medical cover on <strong>all five levels</strong>, with single-trip cover '
+        '<strong>from &pound;3.60</strong> and annual cover from &pound;10.95.</p>'
+        '<table class="nfc"><thead><tr><th>Provider</th><th>Emergency medical</th><th>Checked</th></tr></thead><tbody>'
+        '<tr class="nfw"><td><strong>Coverwise</strong><span class="nfs">Five levels, Standard Plus to Platinum. Single trip from &pound;3.60</span></td>'
+        '<td>&pound;20,000,000 on every level</td><td>20 December 2026</td></tr>'
+        '<tr><td><strong><a href="/saga-travel-insurance-review/">Saga</a></strong><span class="nfs">For ages 50 and over, no upper age limit</span></td>'
+        '<td>Up to &pound;20 million on Plus</td><td>21 December 2026</td></tr>'
+        '<tr><td><strong><a href="/voyager-travel-insurance-review/">Voyager</a></strong><span class="nfs">Over 100 sports and activities as standard</span></td>'
+        '<td>&pound;5m to &pound;10m by tier</td><td>28 August 2026</td></tr>'
+        '</tbody></table>'
+        '<a class="nfcta" href="https://www.awin1.com/cread.php?s=262777&v=3622&q=125415&r=1384599" '
+        'rel="sponsored nofollow noopener" target="_blank" data-partner="coverwise-travel-insurance">'
+        'See Coverwise travel insurance from &pound;3.60</a>'
+        '<p class="nfad">Ad: we may earn a commission if you buy through this link, at no extra cost to you.</p>'
+        '</section>'),
+}
+
 # ---- child category hubs
 for parent in TOP:
     for c in children[parent]:
@@ -4749,6 +4773,29 @@ for parent in TOP:
         _lm = max((x['modified'] for x in lst), default=datetime.now().strftime('%Y-%m-%d'))
         urls.append((cat_url(c), _lm)); sizes.append(n)
 
+# Neutral SIM comparison block for Shorts landing page (28 Dec 2026). Placed at the
+# very top of <main> so the verdict, table and live affiliate button sit on the
+# first 390px mobile screen. Figures are copied from the verified review page.
+NEUTRAL_TOP_MOBILE = {
+    'mobile-phones': (
+        '<style>.nftop{border:1px solid #d6deea;border-left:5px solid var(--brand);border-radius:10px;background:#f8fafc;padding:10px 10px 8px;margin:0 0 14px}.nftop .nfv{margin:0 0 7px;font-size:14.5px;line-height:1.35}.nftop table.nfc{width:100%;border-collapse:collapse;margin:0 0 8px;font-size:12.5px;line-height:1.28;background:#fff}.nftop .nfc th{background:#eef2f7;border:1px solid var(--line);padding:4px 5px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.2px;color:var(--mut)}.nftop .nfc td{border:1px solid var(--line);padding:5px;vertical-align:top}.nftop .nfc td strong{display:block;font-size:13px}.nftop .nfc .nfs{display:block;font-size:11.5px;color:var(--mut);margin-top:1px}.nftop .nfc td.nfp{white-space:nowrap;font-weight:700}.nftop .nfc tr.nfw td{background:#eefaf1}.nfcta{display:block;text-align:center;background:#0a7d33;color:#fff!important;font-weight:800;font-size:16px;line-height:1.25;padding:11px 10px;border-radius:8px;text-decoration:none}.nfad{margin:5px 0 0;font-size:11.5px;line-height:1.3;color:var(--mut);text-align:center}body:has(.nftop) .crumb{padding:7px 0}@media(max-width:640px){body:has(.nftop) header.top .wrap{padding-top:9px;padding-bottom:9px}body:has(.nftop) nav.main a{padding-top:8px;padding-bottom:8px}}</style><section class="nftop" id="sim-price-rise-comparison" aria-label="SIM-only price comparison">'
+        '<p class="nfv"><strong>Our verdict:</strong> the <strong>&pound;6.00</strong> rolling <strong>25GB</strong> iD Mobile SIM '
+        'from Carphone Warehouse has <strong>no annual price rise</strong>, while its &pound;8.00 Vodafone 60GB '
+        '12-month plan rises to <strong>&pound;10.50 from 1 April 2027</strong>.</p>'
+        '<table class="nfc"><thead><tr><th>SIM-only plan</th><th>Monthly price</th><th>Price from April 2027</th></tr></thead><tbody>'
+        '<tr class="nfw"><td><strong>Carphone Warehouse: iD Mobile</strong>'
+        '<span class="nfs">25GB, unlimited minutes and texts, 1-month rolling</span></td>'
+        '<td class="nfp">&pound;6.00</td><td class="nfp">&pound;6.00, no annual rise</td></tr>'
+        '<tr><td><strong>Carphone Warehouse: Vodafone</strong>'
+        '<span class="nfs">60GB, 12-month plan</span></td>'
+        '<td class="nfp">&pound;8.00</td><td class="nfp">&pound;10.50</td></tr>'
+        '</tbody></table>'
+        '<a class="nfcta" href="https://www.awin1.com/cread.php?s=3590051&v=2264&q=485637&r=1384599" '
+        'rel="sponsored nofollow noopener" target="_blank" data-partner="carphone-warehouse-sim-only">'
+        'See the &pound;6 SIM-only deals at Carphone Warehouse</a>'
+        '<p class="nfad">Checked 20 December 2026. Ad: we may earn a commission if you buy through this link, at no extra cost to you.</p>'
+        '</section>'),
+}
 # ---- top-level category hubs
 for parent in TOP:
     cr = [('Home', '/'), (NAVNAME[parent], '')]
@@ -4768,8 +4815,8 @@ for parent in TOP:
                    'including monthly repayments and lender rate tiers.</p>')
     _su = section_url(parent)
     _hx, _hf = hub_extra(_su)
-    body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>'
-            f'<div class="hubhead">{cat_icon(parent, 64, eager=True)}<h1>Compare UK {NAVNAME[parent]} Deals</h1></div>'
+    body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>' + NEUTRAL_TOP_MOBILE.get(parent, '')
+            + f'<div class="hubhead">{cat_icon(parent, 64, eager=True)}<h1>Compare UK {NAVNAME[parent]} Deals</h1></div>'
             f'<div class="hub-intro">Browse every {NAVNAME[parent].lower()} category on Compare100 and compare UK providers side by side.</div>'
             + blocks + _hx + '</main>' + sidebar(parent) + '</div>')
     # The section hub lists its own child categories, so name them: it is the one
@@ -4801,6 +4848,8 @@ for parent in TOP:
             {k: v for k, v in _schema.items() if k != '@context'},
             _hf,
         ]}
+    if parent in NEUTRAL_TOP_TRAVEL:
+        body = body.replace('<main>', '<main>' + NEUTRAL_TOP_TRAVEL[parent], 1)
     n = write(_su, shell(_title, _desc, _su, body, _schema))
     _lm = max((x['modified'] for c in children[parent] for x in bycat.get(c, [])),
               default=datetime.now().strftime('%Y-%m-%d'))
