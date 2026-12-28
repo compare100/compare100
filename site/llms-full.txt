@@ -147,14 +147,14 @@
 - [Barclays Mortgage Deals](https://compare100.com/barclays-mortgage-deals/): Barclays' customer rate sheet effective 6 November 2026 prices a 4.95% two-year fix at 60% LTV. The fees, the follow-on rate, and how Mortgage Boost w
 - [Coventry Building Society Mortgage Deals](https://compare100.com/coventry-building-society-mortgage-deals/): Coventry Building Society's lowest fixed rate is 4.99% to 30 April 2032 at 65% LTV, and first-time buyers can borrow 6.5x income. Checked 22 Dec 2026.
 - [Nationwide Mortgage Deals](https://compare100.com/nationwide-mortgage-deals/): Nationwide's cheapest fix is 4.89% with a £1,499 fee, its tracker margin is Bank Rate plus 0.34%, and it lends to six times income. Checked 22 Dec 202
-- [Quick Mortgages Review: Compare UK Mortgage Deals and Get Advice](https://compare100.com/quick-mortgages/): Quick Mortgages is a fee-free Birmingham brokerage, FCA number 841262. What its advisers cover, its Own New new-build route, and what its website leav
+- [Quick Mortgages Review: Compare UK Mortgage Deals and Get Advice](https://compare100.com/quick-mortgages/): Quick Mortgages is a fee-free Birmingham brokerage, FCA number 841262. What its advisers cover, its Own New new-build route, and its fees and advice o
 - [Santander Mortgage Deals](https://compare100.com/santander-mortgage-deals/): Santander's lowest fix is 4.95% at 60% LTV with a £999 fee and My First Mortgage asks £10,000 down. Rates, reversion rates and fees, checked 15 Decemb
 
 #### Pensions
 
 - [Aviva Pension](https://compare100.com/aviva-pension/): Aviva Pension charges 0.35% a year to £500k (cutting to 0.25%/0.15% on 25 Jan 2027), £0 on cash, £4.99 dealing. Checked December 2026.
 - [Legal & General Pension](https://compare100.com/legal-general-pension/): L&G's Personal Pension costs 0.25% plus 0.31% in fund charges, or 0.56% a year, or £5.60 per £1,000. What that buys, and what the £100 minimum gets yo
-- [PensionBee Pension](https://compare100.com/pensionbee-pension/): PensionBee charges one fee of 0.50% to 0.95% a year, fund charges included, halved above £100,000. What that one number covers, and what sits outside 
+- [PensionBee Pension](https://compare100.com/pensionbee-pension/): PensionBee charges one fee of 0.50% to 0.95% a year, fund charges included, halved above £100,000. What that one number covers, and free transfers in 
 - [Scottish Widows Pension](https://compare100.com/scottish-widows-pension/): Scottish Widows Pension: Low fees from 0.6%, up to £60k contributions, tax relief. Ethical funds. Compare pensions on Compare100.com today.
 - [Standard Life Pension](https://compare100.com/standard-life-pension/): Standard Life Pension: Low fees, £60k contributions, tax relief. Wide investments. Compare pensions on Compare100.com.
 
@@ -271,7 +271,7 @@
 - [EE Business Mobiles](https://compare100.com/ee-business-mobiles/): EE business SIMs run £13 to £31 a month ex VAT. Every tier and term, the £2.08 annual step, roaming by the day, and who EE counts as a small business.
 - [O2 Business Mobiles](https://compare100.com/o2-business-mobiles/): O2's 10GB business SIM is £16 a month ex VAT on 24 months, 25GB £18 and unlimited £24. The three plans, the £1.50 April rise and what two years really
 - [Three Business Mobiles](https://compare100.com/three-business-mobiles/): Three's business SIM page shows no prices at all. Here are the published ex-VAT rates from its own price guide, from £11 a month, and the terms behind
-- [Vodafone Business Mobiles](https://compare100.com/vodafone-business-mobiles/): Vodafone Business Mobiles: UK tailored contracts. Phones from £10/month. Unlimited data, 5G. Bulk discounts. Compare now!
+- [Vodafone Business Mobiles](https://compare100.com/vodafone-business-mobiles/): Vodafone Business SIM-only plans start at £11.38 a month ex VAT for 50GB on 24 months. Plan prices, SuperMobile, Multibuy savings and the £2.09 April 
 
 #### Just Phones
 
@@ -297,7 +297,7 @@
 - [Insurance2go Phone Insurance](https://compare100.com/insurance2go-phone-insurance/): Insurance2go phone insurance starts at £1.99 a month on Essential and £3.49 on Full, with unlimited claims and 94% accepted in 2024. Excess and claims
 - [Protect Your Bubble Phone Insurance](https://compare100.com/protect-your-bubble-phone-insurance/): £5.99 a month on an iPhone 17 256GB with the new-phone discount, or £16.99 for any three gadgets. Unlimited repairs, worldwide cover, Defaqto 5 stars.
 - [Row.co.uk Phone Insurance](https://compare100.com/row-co-uk-phone-insurance/): Row.co.uk covers phones and gadgets from £1.49 a month, underwritten by Collinson. We check the tiered excess, the 12-month age limit and how claims a
-- [Switched On Insurance Phone Insurance](https://compare100.com/switched-on-insurance-phone-insurance/): Switched On Insurance: UK phone cover from £3.50/month. Protects from theft, loss, damage. Fast claims, worldwide. Compare today!
+- [Switched On Insurance Phone Insurance](https://compare100.com/switched-on-insurance-phone-insurance/): Compare Switched On Insurance Standard, Premium and Ultimate phone cover, from £3 a month. See excess rules, worldwide cover, eligibility and claims.
 
 #### Recycle Your Phone
 
@@ -330,7 +330,7 @@
 - [Hey Broadband](https://compare100.com/hey-broadband/): Hey! Broadband full fibre starts at £23 a month for 150Mbps up and down. Prices by contract length, the April rises, coverage and the small print.
 - [Price-Rise Calculator](https://compare100.com/uk-broadband-mobile-price-rise-calculator/): Calculate your exact spring 2027 UK broadband or mobile mid-contract price rise under Ofcom pounds-and-pence or legacy CPI + 3.9% rules, plus switch s
 - [Sky Broadband](https://compare100.com/sky-broadband/): Sky Full Fibre starts at £24 a month for 100Mbps with £0 set-up. The four advertised prices, the April rise, the WiFi guarantee and the contract, chec
-- [TalkTalk Broadband](https://compare100.com/talktalk-broadband/): TalkTalk Broadband: UK households. Affordable internet from £22/month. Speeds up to 150Mbps. Fibre, fixed-price. Smart hub, app. Compare now!
+- [TalkTalk Broadband](https://compare100.com/talktalk-broadband/): TalkTalk Full Fibre 150 is £22 a month on a 24-month contract with no setup fee. Every Full Fibre price, TalkTalk U, the Wi-Fi Hub 3 and the £4 April 
 - [Virgin Media Broadband](https://compare100.com/virgin-media-broadband/): Virgin Media Broadband: UK . Speeds up to 1Gbps from £28/month. Fibre, TV bundles. Smart hub, app. Speed & reliability. Compare now!
 
 #### Business Dual Fuel
@@ -402,7 +402,7 @@
 - [Honda New Cars](https://compare100.com/honda-new-cars/): What a new Honda costs in November 2026: £18,995 for the electric Super-N, £28,475 for a Jazz, and why no Honda gets the £3,750 Electric Car Grant.
 - [Mercedes-Benz New Cars](https://compare100.com/mercedes-benz-new-cars/): Mercedes-Benz UK prices every car it sells, from £31,870 to £243,450. What the range costs, the £440 tax 50 of them pay, and the battery terms.
 - [Nissan New Cars](https://compare100.com/nissan-new-cars/): Nissan prices from £22,995, the full £3,750 grant on the British-built LEAF, up to six years of warranty, and the Qashqai price Nissan never prints.
-- [Tesla New Cars](https://compare100.com/tesla-new-cars/): Tesla New Cars: UK drivers 2025. Cutting-edge EVs from £40,000. Model 3, Model Y. Autopilot, over-the-air updates. Drive the future.
+- [Tesla New Cars](https://compare100.com/tesla-new-cars/): Compare new Tesla Model 3 and Model Y electric cars in the UK, including ranges, prices, charging, software updates and the 8-year battery warranty.
 - [Toyota New Cars](https://compare100.com/toyota-new-cars/): Toyota New Cars: Dependable vehicles from £18,000. Hybrid Corolla, electric bZ4X. Fuel efficient, advanced safety, 5-year warranty.
 - [Vauxhall New Cars](https://compare100.com/vauxhall-new-cars/): Vauxhall New Cars: Versatile lineup from £18,000. Electric Corsa-e, Mokka. Modern tech, 3-year warranty. Electrification focus. Compare now!
 - [Volkswagen New Cars](https://compare100.com/volkswagen-new-cars/): Volkswagen New Cars: UK drivers 2025. Reliable vehicles from £22,000. Electric ID.3, Golf GTI. Advanced connectivity, 3-year warranty.
@@ -413,7 +413,7 @@
 - [Carwow Sell My Car](https://compare100.com/carwow-sell-my-car/): Selling through Carwow costs you nothing, free listing, free collection, payment on the day. The buying dealer pays from £199. Checked 17 October 202
 - [Cazoo Sell My Car](https://compare100.com/cazoo-sell-my-car/): Cazoo values your car free online and holds the offer for 7 days. What the £99 pickup covers, when you actually get paid, and which cars it turns away
 - [Motorway Sell Your Car](https://compare100.com/motorway-sell-your-car/): Motorway's service fee runs £29.99 to £119.99 and is only taken once the car sells, with nothing to pay under £1,000. Checked 20 November 2026.
-- [We Buy Any Car, Sell Your Car](https://compare100.com/we-buy-any-car-sell-your-car/): We Buy Any Car Sell Your Car: Quick way to sell, valuations up to £50,000. Instant quotes, free pick-up, 30min sale. Compare now!
+- [We Buy Any Car, Sell Your Car](https://compare100.com/we-buy-any-car-sell-your-car/): Sell your car to We Buy Any Car at over 550 UK branches. See the transaction fees, payment options, documents needed and which cars it buys.
 
 #### Servicing
 
