@@ -69,12 +69,18 @@ def content_hash(title: str, description: str, link: str, payload: bytes) -> str
 
 
 def canonical_file(slug: str, fallback_filename: str) -> str:
+    fallback = os.path.join(PINS, os.path.basename(fallback_filename)) if fallback_filename else ""
+    # A second RSS item can share a landing URL with an older pin. When that
+    # item already points at its own dated file, that file is the creative.
+    if fallback_filename and os.path.isfile(fallback):
+        stem = os.path.splitext(os.path.basename(fallback_filename))[0]
+        if stem != slug:
+            return fallback
     for ext in MEDIA_EXTS:
         path = os.path.join(PINS, slug + ext)
         if os.path.isfile(path):
             return path
-    fallback = os.path.join(PINS, os.path.basename(fallback_filename))
-    if fallback_filename and os.path.isfile(fallback):
+    if fallback and os.path.isfile(fallback):
         return fallback
     raise SystemExit(
         f"ERROR   no canonical pin file for {slug} in {PINS} "
@@ -156,6 +162,28 @@ def rewrite_item(item_xml: str, guid: str, pub_date: str, url: str, mime: str, l
     return item_xml
 
 
+def previous_state(pins: dict, slug: str, guid: str) -> dict | None:
+    if guid in pins:
+        return pins[guid]
+    slug_prev = pins.get(slug)
+    if not slug_prev:
+        return None
+    stored_guid = slug_prev.get("guid")
+    # Legacy state is keyed by landing slug. Use it only for the item that
+    # owns that slug, not for a later item that shares the same URL.
+    if guid == slug or stored_guid in (guid, slug):
+        return slug_prev
+    return None
+
+
+def remember_state(pins: dict, slug: str, guid: str, record: dict) -> None:
+    pins[guid] = record
+    current = pins.get(slug)
+    # Keep the legacy landing-slug key only for the item that owns it.
+    if current is None or guid == slug or current.get("guid") == guid:
+        pins[slug] = record
+
+
 def load_state() -> dict:
     if not os.path.isfile(STATE):
         return {"pins": {}}
@@ -211,25 +239,21 @@ def main() -> int:
         payload = open(canon, "rb").read()
         digest = content_hash(title, description, link, payload)
         published_path = os.path.join(PINS, filename)
-        previous = pins.get(slug)
+        previous = previous_state(pins, slug, guid)
+        record = {
+            "guid": guid,
+            "filename": filename,
+            "sha256": digest,
+            "pubDate": item_text(item_xml, "pubDate"),
+        }
 
         if previous is None:
-            pins[slug] = {
-                "guid": guid,
-                "filename": filename,
-                "sha256": digest,
-                "pubDate": item_text(item_xml, "pubDate"),
-            }
-            recorded.append(slug)
+            remember_state(pins, slug, guid, record)
+            recorded.append(guid)
             continue
 
         if previous.get("sha256") == digest:
-            pins[slug] = {
-                "guid": guid,
-                "filename": filename,
-                "sha256": digest,
-                "pubDate": item_text(item_xml, "pubDate"),
-            }
+            remember_state(pins, slug, guid, record)
             continue
 
         already_bumped = (
@@ -239,13 +263,8 @@ def main() -> int:
             and file_sha256(published_path) == file_sha256(canon)
         )
         if already_bumped:
-            pins[slug] = {
-                "guid": guid,
-                "filename": filename,
-                "sha256": digest,
-                "pubDate": item_text(item_xml, "pubDate"),
-            }
-            recorded.append(slug)
+            remember_state(pins, slug, guid, record)
+            recorded.append(guid)
             continue
 
         new_guid, new_name = next_identity(slug, guid, filename, ext, day)
@@ -259,12 +278,12 @@ def main() -> int:
         if new_item == item_xml:
             raise SystemExit(f"ERROR   failed to rewrite Pinterest item {slug}")
         changed_xml = changed_xml.replace(item_xml, new_item, 1)
-        pins[slug] = {
+        remember_state(pins, slug, new_guid, {
             "guid": new_guid,
             "filename": new_name,
             "sha256": digest,
             "pubDate": pub_date,
-        }
+        })
         bumped.append(f"{slug} -> {new_guid}")
 
     if changed_xml != xml:
