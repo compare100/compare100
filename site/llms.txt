@@ -4,7 +4,7 @@
 
 ## Sections
 
-- [Insurance](https://compare100.com/compare-uk-insurance-deals/): 62 providers across 12 categories
+- [Insurance](https://compare100.com/compare-uk-insurance-deals/): 63 providers across 12 categories
 - [Money](https://compare100.com/compare-uk-money-deals/): 36 providers across 8 categories
 - [Travel](https://compare100.com/compare-uk-travel-deals/): 60 providers across 11 categories
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 38 providers across 6 categories
@@ -16,7 +16,7 @@
 
 - [Boat Insurance](https://compare100.com/category/insurance/uk-boat-insurance-deals/): 5 providers compared. Compare-Boat-Insurance.co.uk Boat Insurance, Haven Knox-Johnston Boat Insurance, Insure4Boats Boat Insurance, Noble Marine Insurance Boat Insurance, Towergate Boat Insurance
 - [Breakdown Insurance](https://compare100.com/category/insurance/uk-breakdown-insurance-providers/): 6 providers compared. Alfred Household Bills Membership, Comfort Insurance Breakdown Insurance, Eversure.com Breakdown Insurance, MyMoneyComparison.com Breakdown Insurance, Start Rescue Breakdown Insurance, The AA Breakdown Insurance
-- [Car Insurance Deals](https://compare100.com/category/insurance/uk-car-insurance-providers/): 6 providers compared. Admiral Car Insurance, Alfred Household Bills Membership, Aviva Car Insurance, Direct Line Car Insurance, Hastings Direct Car Insurance, Quotezone.co.uk Car Insurance
+- [Car Insurance Deals](https://compare100.com/category/insurance/uk-car-insurance-providers/): 7 providers compared. Admiral Car Insurance, Alfred Household Bills Membership, Aviva Car Insurance, Car Insurance Renewal Guide, Direct Line Car Insurance, Hastings Direct Car Insurance, Quotezone.co.uk Car Insurance
 - [Home Insurance](https://compare100.com/category/insurance/uk-home-insurance-providers/): 6 providers compared. AXA Home Insurance, Admiral Insurance Home Insurance, Alfred Household Bills Membership, John Lewis Home Insurance, LV= Home Insurance, Quotezone.co.uk Home Insurance
 - [Landlord's Insurance](https://compare100.com/category/insurance/uk-landlord-insurance-deals/): 5 providers compared. AXA Landlord’s Insurance, Aviva Landlord’s Insurance, Direct Line Landlord’s Insurance, Quotezone.co.uk Landlord’s Insurance, Saga Landlord’s Insurance
 - [Life Insurance](https://compare100.com/category/insurance/uk-life-insurance-deals/): 5 providers compared. Aviva Life Insurance, Legal & General Life Insurance, MyMoneyComparison.com Life Insurance, Vavista Life Insurance, Zurich Life Insurance
