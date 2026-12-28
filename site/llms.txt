@@ -5,7 +5,7 @@
 ## Sections
 
 - [Insurance](https://compare100.com/compare-uk-insurance-deals/): 63 providers across 12 categories
-- [Money](https://compare100.com/compare-uk-money-deals/): 36 providers across 8 categories
+- [Money](https://compare100.com/compare-uk-money-deals/): 37 providers across 8 categories
 - [Travel](https://compare100.com/compare-uk-travel-deals/): 60 providers across 11 categories
 - [Mobiles](https://compare100.com/compare-uk-mobile-deals/): 38 providers across 6 categories
 - [Utilities](https://compare100.com/compare-uk-utility-deals/): 36 providers across 6 categories
@@ -30,7 +30,7 @@
 - [Credit Cards](https://compare100.com/category/money/uk-credit-cards/): 6 providers compared. American Express Credit Cards, Balance Transfer Calculator, Barclaycard Credit Cards, HSBC Credit Cards, NatWest Credit Cards, Santander Credit Cards
 - [Current Accounts](https://compare100.com/category/money/uk-current-accounts/): 4 providers compared. First Direct 1st Account, Monzo Current Account, Nationwide FlexDirect Account, Santander Edge Account
 - [ISA's](https://compare100.com/category/money/compare-uk-isa-accounts/): 5 providers compared. Cash ISA vs Savings Tax, Leeds Building Society Cash ISA, Moneybox Cash ISA, Nationwide Cash ISA, Trading 212 Cash ISA
-- [Loans](https://compare100.com/category/money/compare-uk-loans/): 4 providers compared. Barclays Personal Loan, NatWest Personal Loan, Santander Personal Loan, Tesco Bank Personal Loan
+- [Loans](https://compare100.com/category/money/compare-uk-loans/): 5 providers compared. Barclays Personal Loan, NatWest Personal Loan, Personal Loan Calculator, Santander Personal Loan, Tesco Bank Personal Loan
 - [Mortgage Deals](https://compare100.com/category/money/compare-uk-mortgage-deals/): 5 providers compared. Barclays Mortgage Deals, Coventry Building Society Mortgage Deals, Nationwide Mortgage Deals, Quick Mortgages Review: Compare UK Mortgage Deals and Get Advice, Santander Mortgage Deals
 - [Pensions](https://compare100.com/category/money/compare-uk-pensions/): 5 providers compared. Aviva Pension, Legal & General Pension, PensionBee Pension, Scottish Widows Pension, Standard Life Pension
 - [Savings Accounts](https://compare100.com/category/money/compare-uk-savings-accounts/): 6 providers compared. Aldermore Savings Account, Cash ISA vs Savings Tax, Close Brothers Savings Account, Cynergy Bank Savings Account, Nationwide Savings Account, Santander Savings Account

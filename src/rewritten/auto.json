@@ -42339,6 +42339,96 @@
   ]
  },
  {
+  "slug": "uk-personal-loan-calculator",
+  "new_page": true,
+  "short_title": "Personal Loan Calculator",
+  "title": "UK Personal Loan Calculator: Rate Tiers and Repayments (2027)",
+  "meta_title": "UK Personal Loan Calculator 2027: Rates & Repayments",
+  "meta_description": "Plan your 2027 borrowing with our free UK personal loan calculator. See monthly repayments, compare lender rates and check where a lower rate tier starts.",
+  "checked": "28 December 2026",
+  "date": "2026-12-28",
+  "logo": "",
+  "offer_url": "",
+  "btn": "",
+  "cats": [
+   [
+    "compare-uk-loans",
+    "Loans"
+   ]
+  ],
+  "headline": {
+   "label": "Santander rate tier example",
+   "value": "£7,500 at 6.8% APR saves £138.16 over 5 years compared with £7,499 at 7.5%"
+  },
+  "intro": "<p>Work out the monthly cost of a UK personal loan from £1,000 to £25,000, compare four lenders side by side and see whether your chosen amount sits just below a cheaper rate tier.</p>",
+  "key_facts": [
+   {
+    "label": "Loans covered",
+    "value": "£1,000 to £25,000 over 1 to 7 years"
+   },
+   {
+    "label": "Lenders compared",
+    "value": "Santander, Barclays, NatWest and Tesco Bank"
+   },
+   {
+    "label": "Rate dates",
+    "value": "Santander, Barclays and NatWest: 22 December 2026. Tesco Bank: 8 November 2026"
+   },
+   {
+    "label": "Calculation",
+    "value": "Monthly payments in arrears using the effective UK APR, with no added fees"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Published UK personal loan rates used in this calculator",
+    "html": "<p>Each lender sets its own price bands, and £7,500 is a common starting point for the advertised representative rate. The comparison table above applies a lender's rate only where that lender has published it for your amount and term. Where we have no published figure, the row says so rather than guessing.</p><div style=\"overflow-x:auto\"><table class=\"facts plc-static\"><thead><tr><th scope=\"col\">Lender</th><th scope=\"col\">Published APR and conditions</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"/santander-personal-loan/\">Santander</a></th><td>10.6% APR on £1,000 to £2,999; 8.1% on £3,000 to £4,999; 7.5% on £5,000 to £7,499; 6.8% APR representative on £7,500 to £25,000. Terms of 1 to 5 years. Maximum APR 29.9%.</td></tr><tr><th scope=\"row\"><a href=\"/barclays-personal-loan/\">Barclays</a></th><td>7.05% APR representative on £7,500 to £15,000 over 2 to 5 years. Available to Barclays current account or Barclaycard holders.</td></tr><tr><th scope=\"row\"><a href=\"/natwest-personal-loan/\">NatWest</a></th><td>7.3% APR representative on £7,500 to £19,950 over 1 to 8 years. NatWest publishes a maximum of 29.9%. Its loan FAQ page still shows 7.9% for the same band.</td></tr><tr><th scope=\"row\"><a href=\"/tesco-bank-personal-loan/\">Tesco Bank</a></th><td>6.2% APR representative for eligible Clubcard members borrowing £7,500 to £25,000 over 1 to 5 years. General representative example: 6.6% APR. Loans start at £3,000. Maximum APR 34.5%.</td></tr></tbody></table></div><p>These are the rates recorded on our lender pages in December 2026. If you are planning a loan for 2027, confirm the rate with the lender before you sign, because lenders can change their prices at any time. Tesco Bank's figures are older than the other three, so give that row an extra check.</p>"
+   },
+   {
+    "heading": "Why borrowing a little more can reduce your repayments",
+    "html": "<p>Santander publishes a full set of rate bands, which makes it possible to price both sides of every boundary. When the lower rate applies to the entire loan, a small increase in borrowing can cut the interest by more than the extra amount borrowed.</p><div style=\"overflow-x:auto\"><table class=\"facts plc-static\"><thead><tr><th scope=\"col\">Santander loan</th><th scope=\"col\">APR</th><th scope=\"col\">Total before</th><th scope=\"col\">Total after</th><th scope=\"col\">Total saving</th></tr></thead><tbody><tr><th scope=\"row\">£2,999 to £3,000</th><td>10.6% to 8.1%</td><td>£3,833.60</td><td>£3,633.75</td><td>£199.85</td></tr><tr><th scope=\"row\">£4,999 to £5,000</th><td>8.1% to 7.5%</td><td>£6,055.04</td><td>£5,976.36</td><td>£78.67</td></tr><tr><th scope=\"row\">£7,499 to £7,500</th><td>7.5% to 6.8%</td><td>£8,963.35</td><td>£8,825.19</td><td>£138.16</td></tr></tbody></table></div><p>The table uses a five-year term. The effect fades as you move further below a boundary. If you need £7,000, Santander's 7.5% rate gives total repayments of £8,366.91 over five years. Borrowing £7,500 at 6.8% gives £8,825.19. That is £41.71 less interest, but £458.29 more to repay in total. The alert shows both figures so you can tell the difference between saving interest and saving money overall.</p><p>Over five years, £7,384 is the smallest whole-pound loan for which moving up to £7,500 reduces Santander's total repayments. Over one year, that point rises to £7,474, because there is less time for the lower rate to make a difference. The alert recalculates this point for the term you choose.</p>"
+   },
+   {
+    "heading": "Choosing a repayment term that fits your budget",
+    "html": "<p>A longer term makes each monthly payment smaller and usually increases the interest you pay. Here is £10,000 at a fixed 6.8% APR, kept the same across each term purely to show the effect of time.</p><div style=\"overflow-x:auto\"><table class=\"facts plc-static\"><thead><tr><th scope=\"col\">Term at 6.8% APR</th><th scope=\"col\">Monthly</th><th scope=\"col\">Total repayable</th><th scope=\"col\">Interest</th></tr></thead><tbody><tr><th scope=\"row\">1 year</th><td>£863.41</td><td>£10,360.92</td><td>£360.92</td></tr><tr><th scope=\"row\">3 years</th><td>£306.93</td><td>£11,049.52</td><td>£1,049.52</td></tr><tr><th scope=\"row\">5 years</th><td>£196.12</td><td>£11,766.92</td><td>£1,766.92</td></tr><tr><th scope=\"row\">7 years</th><td>£148.96</td><td>£12,512.95</td><td>£2,512.95</td></tr></tbody></table></div><p>The seven-year row is a mathematical illustration at the same APR. Among the lenders compared here, NatWest is the one with a published rate for £10,000 over seven years, and its limit depends on what the loan is for: a NatWest holiday loan is limited to five years.</p><p>Before settling on a term, look at the yearly schedule in the calculator. Interest makes up a larger share of the early payments because the outstanding balance is at its highest. Downloading the monthly schedule gives you a spreadsheet you can use to plan your household budget.</p>"
+   },
+   {
+    "heading": "What this calculator cannot tell you",
+    "html": "<p>A representative APR is the rate offered to at least 51% of successful applicants for the advertised product. You could be offered more. Santander and NatWest both publish a maximum of 29.9%, and Tesco Bank's recorded maximum is 34.5%. If a lender gives you a personalised quote, type that APR into the calculator to see your own estimated cost.</p><p>Eligibility also differs. Santander lends on its personal loans from age 21 and asks for a yearly income of at least £10,500 for borrowing up to £19,999. Barclays requires an existing Barclays current account or Barclaycard. Tesco Bank's 6.2% rate is for eligible Clubcard members.</p><p>The results assume you make every payment on time and keep the loan to the end of its term. They leave out early settlement charges. Barclays charges 30 days' interest on the amount repaid early, while Santander's settlement calculation can include up to 58 days' interest. Lenders may also calculate interest daily, so your agreement can differ from these estimates by a small amount. The pre-contract credit information from your lender is the figure to rely on.</p>"
+   },
+   {
+    "heading": "How the monthly repayment is calculated",
+    "html": "<p id=\"how-we-calculate\">UK APR is an effective annual rate. We convert it to an equivalent monthly rate with <code>r = (1 + APR) ^ (1/12) - 1</code>. For example, 6.8% APR becomes a monthly rate of about 0.5497%. Simply dividing 6.8% by 12 would give a slightly different answer.</p><p>The monthly payment is <code>P × r / (1 - (1 + r) ^ -n)</code>, where <code>P</code> is the amount borrowed and <code>n</code> is the number of monthly payments. At 0% APR, the payment is just the amount borrowed divided by the number of months.</p><p>Total repayable is the unrounded monthly payment multiplied by the number of payments, and total interest is that total minus the amount borrowed. We round only for display. Differences in the rate-tier alert are also worked out before rounding, which means they can differ by one penny from subtracting the rounded figures on screen.</p><p>Want to see more lenders or read about a particular bank? Visit our <a href=\"/category/money/compare-uk-loans/\">UK loans hub</a> or browse all our <a href=\"/calculators/\">free UK calculators</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much would I pay each month on a £10,000 personal loan?",
+    "a": "At 6.8% APR over five years, a £10,000 loan costs about £196.12 a month. You would repay £11,766.92 altogether, including £1,766.92 of interest, assuming there are no fees."
+   },
+   {
+    "q": "Is it cheaper to borrow £7,500 than £7,499?",
+    "a": "On Santander's published rates, yes. Over five years, £7,499 at 7.5% APR costs £8,963.35 in total and £7,500 at 6.8% APR representative costs £8,825.19, a saving of £138.16. This depends on Santander offering you those rates."
+   },
+   {
+    "q": "What changes when a personal loan reaches £5,000?",
+    "a": "Santander's published rate drops from 8.1% APR on £3,000 to £4,999 to 7.5% APR on £5,000 to £7,499. Over five years, £5,000 costs £78.67 less in total than £4,999."
+   },
+   {
+    "q": "Will I definitely get the representative APR?",
+    "a": "No. The lender decides your rate after looking at your credit history and affordability. Use a soft-search eligibility checker where one is offered, then enter the APR you are quoted into this calculator."
+   },
+   {
+    "q": "Does this calculator affect my credit file?",
+    "a": "No. All calculations happen on your device. The calculator does not ask for personal details and does not contact a lender or a credit reference agency."
+   },
+   {
+    "q": "Can I repay a UK personal loan early?",
+    "a": "Yes. You have the right to settle a regulated personal loan early, although the lender may charge for it. Ask for a settlement figure before paying, and check the early repayment terms in your agreement."
+   }
+  ]
+ },
+ {
   "slug": "utility-warehouse-dual-fuel",
   "title": "Utility Warehouse Dual Fuel",
   "meta_title": "Utility Warehouse Dual Fuel: a £12.38 Discount, Per Fuel",
@@ -43461,96 +43551,6 @@
    {
     "q": "How do I complain, and how long does it take?",
     "a": "<p>Complaints go to the Potters Bar office on 01707 708262, by email or in writing. You should get an acknowledgement within five business days and a response within eight weeks; the firm aims to settle straightforward cases within three business days. If you are still unhappy, you have six months from the final response to refer it to the Financial Ombudsman Service on 0800 023 4567.</p>"
-   }
-  ]
- },
- {
-  "slug": "uk-personal-loan-calculator",
-  "new_page": true,
-  "short_title": "Personal Loan Calculator",
-  "title": "UK Personal Loan Calculator: Rate Tiers and Repayments (2027)",
-  "meta_title": "UK Personal Loan Calculator 2027: Rates & Repayments",
-  "meta_description": "Plan your 2027 borrowing with our free UK personal loan calculator. See monthly repayments, compare lender rates and check where a lower rate tier starts.",
-  "checked": "28 December 2026",
-  "date": "2026-12-28",
-  "logo": "",
-  "offer_url": "",
-  "btn": "",
-  "cats": [
-   [
-    "compare-uk-loans",
-    "Loans"
-   ]
-  ],
-  "headline": {
-   "label": "Santander rate tier example",
-   "value": "£7,500 at 6.8% APR saves £138.16 over 5 years compared with £7,499 at 7.5%"
-  },
-  "intro": "<p>Work out the monthly cost of a UK personal loan from £1,000 to £25,000, compare four lenders side by side and see whether your chosen amount sits just below a cheaper rate tier.</p>",
-  "key_facts": [
-   {
-    "label": "Loans covered",
-    "value": "£1,000 to £25,000 over 1 to 7 years"
-   },
-   {
-    "label": "Lenders compared",
-    "value": "Santander, Barclays, NatWest and Tesco Bank"
-   },
-   {
-    "label": "Rate dates",
-    "value": "Santander, Barclays and NatWest: 22 December 2026. Tesco Bank: 8 November 2026"
-   },
-   {
-    "label": "Calculation",
-    "value": "Monthly payments in arrears using the effective UK APR, with no added fees"
-   }
-  ],
-  "sections": [
-   {
-    "heading": "Published UK personal loan rates used in this calculator",
-    "html": "<p>Each lender sets its own price bands, and £7,500 is a common starting point for the advertised representative rate. The comparison table above applies a lender's rate only where that lender has published it for your amount and term. Where we have no published figure, the row says so rather than guessing.</p><div style=\"overflow-x:auto\"><table class=\"facts plc-static\"><thead><tr><th scope=\"col\">Lender</th><th scope=\"col\">Published APR and conditions</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"/santander-personal-loan/\">Santander</a></th><td>10.6% APR on £1,000 to £2,999; 8.1% on £3,000 to £4,999; 7.5% on £5,000 to £7,499; 6.8% APR representative on £7,500 to £25,000. Terms of 1 to 5 years. Maximum APR 29.9%.</td></tr><tr><th scope=\"row\"><a href=\"/barclays-personal-loan/\">Barclays</a></th><td>7.05% APR representative on £7,500 to £15,000 over 2 to 5 years. Available to Barclays current account or Barclaycard holders.</td></tr><tr><th scope=\"row\"><a href=\"/natwest-personal-loan/\">NatWest</a></th><td>7.3% APR representative on £7,500 to £19,950 over 1 to 8 years. NatWest publishes a maximum of 29.9%. Its loan FAQ page still shows 7.9% for the same band.</td></tr><tr><th scope=\"row\"><a href=\"/tesco-bank-personal-loan/\">Tesco Bank</a></th><td>6.2% APR representative for eligible Clubcard members borrowing £7,500 to £25,000 over 1 to 5 years. General representative example: 6.6% APR. Loans start at £3,000. Maximum APR 34.5%.</td></tr></tbody></table></div><p>These are the rates recorded on our lender pages in December 2026. If you are planning a loan for 2027, confirm the rate with the lender before you sign, because lenders can change their prices at any time. Tesco Bank's figures are older than the other three, so give that row an extra check.</p>"
-   },
-   {
-    "heading": "Why borrowing a little more can reduce your repayments",
-    "html": "<p>Santander publishes a full set of rate bands, which makes it possible to price both sides of every boundary. When the lower rate applies to the entire loan, a small increase in borrowing can cut the interest by more than the extra amount borrowed.</p><div style=\"overflow-x:auto\"><table class=\"facts plc-static\"><thead><tr><th scope=\"col\">Santander loan</th><th scope=\"col\">APR</th><th scope=\"col\">Total before</th><th scope=\"col\">Total after</th><th scope=\"col\">Total saving</th></tr></thead><tbody><tr><th scope=\"row\">£2,999 to £3,000</th><td>10.6% to 8.1%</td><td>£3,833.60</td><td>£3,633.75</td><td>£199.85</td></tr><tr><th scope=\"row\">£4,999 to £5,000</th><td>8.1% to 7.5%</td><td>£6,055.04</td><td>£5,976.36</td><td>£78.67</td></tr><tr><th scope=\"row\">£7,499 to £7,500</th><td>7.5% to 6.8%</td><td>£8,963.35</td><td>£8,825.19</td><td>£138.16</td></tr></tbody></table></div><p>The table uses a five-year term. The effect fades as you move further below a boundary. If you need £7,000, Santander's 7.5% rate gives total repayments of £8,366.91 over five years. Borrowing £7,500 at 6.8% gives £8,825.19. That is £41.71 less interest, but £458.29 more to repay in total. The alert shows both figures so you can tell the difference between saving interest and saving money overall.</p><p>Over five years, £7,384 is the smallest whole-pound loan for which moving up to £7,500 reduces Santander's total repayments. Over one year, that point rises to £7,474, because there is less time for the lower rate to make a difference. The alert recalculates this point for the term you choose.</p>"
-   },
-   {
-    "heading": "Choosing a repayment term that fits your budget",
-    "html": "<p>A longer term makes each monthly payment smaller and usually increases the interest you pay. Here is £10,000 at a fixed 6.8% APR, kept the same across each term purely to show the effect of time.</p><div style=\"overflow-x:auto\"><table class=\"facts plc-static\"><thead><tr><th scope=\"col\">Term at 6.8% APR</th><th scope=\"col\">Monthly</th><th scope=\"col\">Total repayable</th><th scope=\"col\">Interest</th></tr></thead><tbody><tr><th scope=\"row\">1 year</th><td>£863.41</td><td>£10,360.92</td><td>£360.92</td></tr><tr><th scope=\"row\">3 years</th><td>£306.93</td><td>£11,049.52</td><td>£1,049.52</td></tr><tr><th scope=\"row\">5 years</th><td>£196.12</td><td>£11,766.92</td><td>£1,766.92</td></tr><tr><th scope=\"row\">7 years</th><td>£148.96</td><td>£12,512.95</td><td>£2,512.95</td></tr></tbody></table></div><p>The seven-year row is a mathematical illustration at the same APR. Among the lenders compared here, NatWest is the one with a published rate for £10,000 over seven years, and its limit depends on what the loan is for: a NatWest holiday loan is limited to five years.</p><p>Before settling on a term, look at the yearly schedule in the calculator. Interest makes up a larger share of the early payments because the outstanding balance is at its highest. Downloading the monthly schedule gives you a spreadsheet you can use to plan your household budget.</p>"
-   },
-   {
-    "heading": "What this calculator cannot tell you",
-    "html": "<p>A representative APR is the rate offered to at least 51% of successful applicants for the advertised product. You could be offered more. Santander and NatWest both publish a maximum of 29.9%, and Tesco Bank's recorded maximum is 34.5%. If a lender gives you a personalised quote, type that APR into the calculator to see your own estimated cost.</p><p>Eligibility also differs. Santander lends on its personal loans from age 21 and asks for a yearly income of at least £10,500 for borrowing up to £19,999. Barclays requires an existing Barclays current account or Barclaycard. Tesco Bank's 6.2% rate is for eligible Clubcard members.</p><p>The results assume you make every payment on time and keep the loan to the end of its term. They leave out early settlement charges. Barclays charges 30 days' interest on the amount repaid early, while Santander's settlement calculation can include up to 58 days' interest. Lenders may also calculate interest daily, so your agreement can differ from these estimates by a small amount. The pre-contract credit information from your lender is the figure to rely on.</p>"
-   },
-   {
-    "heading": "How the monthly repayment is calculated",
-    "html": "<p id=\"how-we-calculate\">UK APR is an effective annual rate. We convert it to an equivalent monthly rate with <code>r = (1 + APR) ^ (1/12) - 1</code>. For example, 6.8% APR becomes a monthly rate of about 0.5497%. Simply dividing 6.8% by 12 would give a slightly different answer.</p><p>The monthly payment is <code>P × r / (1 - (1 + r) ^ -n)</code>, where <code>P</code> is the amount borrowed and <code>n</code> is the number of monthly payments. At 0% APR, the payment is just the amount borrowed divided by the number of months.</p><p>Total repayable is the unrounded monthly payment multiplied by the number of payments, and total interest is that total minus the amount borrowed. We round only for display. Differences in the rate-tier alert are also worked out before rounding, which means they can differ by one penny from subtracting the rounded figures on screen.</p><p>Want to see more lenders or read about a particular bank? Visit our <a href=\"/category/money/compare-uk-loans/\">UK loans hub</a> or browse all our <a href=\"/calculators/\">free UK calculators</a>.</p>"
-   }
-  ],
-  "faqs": [
-   {
-    "q": "How much would I pay each month on a £10,000 personal loan?",
-    "a": "At 6.8% APR over five years, a £10,000 loan costs about £196.12 a month. You would repay £11,766.92 altogether, including £1,766.92 of interest, assuming there are no fees."
-   },
-   {
-    "q": "Is it cheaper to borrow £7,500 than £7,499?",
-    "a": "On Santander's published rates, yes. Over five years, £7,499 at 7.5% APR costs £8,963.35 in total and £7,500 at 6.8% APR representative costs £8,825.19, a saving of £138.16. This depends on Santander offering you those rates."
-   },
-   {
-    "q": "What changes when a personal loan reaches £5,000?",
-    "a": "Santander's published rate drops from 8.1% APR on £3,000 to £4,999 to 7.5% APR on £5,000 to £7,499. Over five years, £5,000 costs £78.67 less in total than £4,999."
-   },
-   {
-    "q": "Will I definitely get the representative APR?",
-    "a": "No. The lender decides your rate after looking at your credit history and affordability. Use a soft-search eligibility checker where one is offered, then enter the APR you are quoted into this calculator."
-   },
-   {
-    "q": "Does this calculator affect my credit file?",
-    "a": "No. All calculations happen on your device. The calculator does not ask for personal details and does not contact a lender or a credit reference agency."
-   },
-   {
-    "q": "Can I repay a UK personal loan early?",
-    "a": "Yes. You have the right to settle a regulated personal loan early, although the lender may charge for it. Ask for a settlement figure before paying, and check the early repayment terms in your agreement."
    }
   ]
  }
