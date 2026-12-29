@@ -3874,7 +3874,8 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                       'do not cover the whole of the market.</p>')
         if p.get('slug') == 'uk-personal-loan-calculator':
             body = (LOAN_HOOK_TOP + f'<h1>{esc(p["title"])}</h1>'
-                    '<div class="meta plc-meta">By Compare100 editorial team &middot; '
+                    '<div class="meta plc-meta">By <a href="/about-us/#andrew-king">Andrew King</a>, Compare100.com. '
+                    'Rates checked 30 December 2026 &middot; '
                     'Runs in your browser, no credit check &middot; '
                     '<a href="#how-we-calculate">How we calculate</a></div>'
                     + p.get('intro', '') + personal_loan_cta() + calc
@@ -4344,7 +4345,8 @@ for p in posts:
     n = write(f'/{p["slug"]}/', shell(p['seo_title'] or f'{p["title"]} | Compare100',
                                       p['seo_desc'] or f'Compare {p["title"]} with Compare100.',
                                       f'/{p["slug"]}/', main, schema,
-                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow'))
+                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow',
+                                      trim_title=(p['slug'] != 'uk-personal-loan-calculator')))
     if _pub: urls.append((f'/{p["slug"]}/', p['modified']))
     sizes.append(n)
 
