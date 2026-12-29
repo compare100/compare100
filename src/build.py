@@ -3880,20 +3880,37 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                     + p.get('intro', '') + personal_loan_cta() + calc
                     + personal_loan_cta(after=True) + facts + secs + faq_html)
     else:
-        body = (f'<h1>{esc(p["title"])}</h1>'
-                f'<div class="meta">Rates and terms checked {checked} &middot; '
-                f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
-                f'&middot; <a href="/how-we-compare/">How we compare</a></div>'
-                + disclosure_for(p) + render_alt_jump(p['slug']) + intro_with_alt(p)
-                # FAQs sit BEFORE the verdict so the page closes on the verdict and
-                # its button. Questions are supporting detail; the verdict is the
-                # closing argument, and it should be the last thing read.
-                + cta_block('Check what you would pay') + note_html(p['slug'])
-                + facts + calc + secs + pc_html
-                + faq_html + verdict + cta_block('Ready to compare?')
-                + f'<p class="checked">Figures were taken from each provider\'s own published '
-                  f'terms on {checked}. Variable rates can change at any time. Confirm the '
-                  f'current rate with the provider before applying.</p>')
+        _meta = (f'<div class="meta">Rates and terms checked {checked} &middot; '
+                 f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
+                 f'&middot; <a href="/how-we-compare/">How we compare</a></div>')
+        # Admiral car: lead with a short answer, then the existing facts table,
+        # comparison box and quote button, before the longer review copy.
+        if p.get('slug') == 'admiral-car-insurance-review':
+            _answer = (p.get('answer') or '').strip()
+            body = (f'<h1>{esc(p["title"])}</h1>'
+                    + (f'<div class="answer">{_answer}</div>' if _answer else '')
+                    + _meta
+                    + disclosure_for(p) + render_alt_jump(p['slug'])
+                    + facts + render_alt_table(p['slug'])
+                    + cta_block('Check what you would pay') + note_html(p['slug'])
+                    + p.get('intro', '') + calc + secs + pc_html
+                    + faq_html + verdict + cta_block('Ready to compare?')
+                    + f'<p class="checked">Figures were taken from each provider\'s own published '
+                      f'terms on {checked}. Variable rates can change at any time. Confirm the '
+                      f'current rate with the provider before applying.</p>')
+        else:
+            body = (f'<h1>{esc(p["title"])}</h1>'
+                    + _meta
+                    + disclosure_for(p) + render_alt_jump(p['slug']) + intro_with_alt(p)
+                    # FAQs sit BEFORE the verdict so the page closes on the verdict and
+                    # its button. Questions are supporting detail; the verdict is the
+                    # closing argument, and it should be the last thing read.
+                    + cta_block('Check what you would pay') + note_html(p['slug'])
+                    + facts + calc + secs + pc_html
+                    + faq_html + verdict + cta_block('Ready to compare?')
+                    + f'<p class="checked">Figures were taken from each provider\'s own published '
+                      f'terms on {checked}. Variable rates can change at any time. Confirm the '
+                      f'current rate with the provider before applying.</p>')
     return body, faqs
 
 # Three faults the WordPress copy carries, all of them on pages that have not been
