@@ -4669,18 +4669,87 @@ def _cond_badge(deal):
     return f'Pre-owned ({m.group(0)})' if m else 'Pre-owned'
 
 
-def _deal_itemlist_schema(name, deal_names):
+def _deal_img_ok(d):
+    src = d.get('img') or ''
+    if d.get('badge') or d.get('b') == '1pBroadband' or src.startswith('/img/deals/1pbroadband-'):
+        return False
+    return bool(re.fullmatch(r'/img/deals/[a-z0-9-]+\.webp', src)) and os.path.isfile(
+        os.path.join(HERE, 'static', src.lstrip('/')))
+
+
+def _deal_itemlist_schema(name, deal_names, images=None):
     if not deal_names:
         return None
+    items = []
+    for i, n in enumerate(deal_names):
+        li = {"@type": "ListItem", "position": i + 1, "name": n}
+        # Only list the image when the row itself shows that self-hosted image.
+        if images and i < len(images) and images[i]:
+            li["image"] = SITE + images[i]
+        items.append(li)
     return {
         "@type": "ItemList",
         "name": name,
         "numberOfItems": len(deal_names),
-        "itemListElement": [
-            {"@type": "ListItem", "position": i + 1, "name": n}
-            for i, n in enumerate(deal_names)
-        ],
+        "itemListElement": items,
     }
+
+
+def _deal_schema_img(d):
+    return d['img'] if _deal_img_ok(d) else None
+
+
+# Self-hosted deal images (28 Dec 2026). Files live in src/static/img/deals/ and
+# are written by parse_awin_simfree.py. Fixed CSS boxes keep CLS at zero.
+_DEAL_IMG_CSS = (
+    '.chd .chdrow,.chd .chdrow.chdwithimg{grid-template-columns:64px minmax(0,1fr)}'
+    '@media(max-width:639px){.chd .chdrow.chdwithimg{column-gap:12px}}'
+    '.chd .chdrow>.chdimg,.chd .chdrow>.chdph,.chd .chdrow>.chdbadge{grid-column:1;grid-row:1/span 3;align-self:start}'
+    '.chd .chdrow>.chdmain,.chd .chdrow>.chdprice,.chd .chdrow>.chdl{grid-column:2}'
+    '.chd .chdimg{display:block;width:64px;height:86px;object-fit:contain;background:#fff}'
+    '.chd .chdimg.chdban{width:40px;height:200px;justify-self:center;object-fit:contain;border-radius:4px}'
+    '.chd .chdph{display:block;width:64px;height:86px;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:6px}'
+    '.chd .chdbadge{display:flex;align-items:center;justify-content:center;text-align:center;width:64px;height:86px;box-sizing:border-box;padding:4px;font-size:11px;line-height:1.2;font-weight:700;color:var(--brand);background:var(--bg);border:1px solid var(--line);border-radius:6px}'
+    '.chd table.chdtbl .chdplan{display:flex;align-items:flex-start;gap:10px}'
+    '.chd table.chdtbl .chdplan .chdimg{flex:0 0 40px}'
+    '.chd table.chdtbl .chdplan{align-items:center}'
+    '.chd table.chdtbl .chdplan .chdbadge{display:flex;flex:0 0 90px;flex-direction:column;gap:3px;width:90px;height:72px;text-align:center}'
+    '.chd table.chdtbl .chdplan .chdbadge b{font-size:12px;line-height:1.2}'
+    '@media(min-width:640px){'
+    '.chd .chdrow,.chd .chdrow.chdwithimg{grid-template-columns:72px minmax(0,1fr) auto auto}'
+    '.chd .chdrow>.chdimg,.chd .chdrow>.chdph,.chd .chdrow>.chdbadge{grid-row:1;align-self:center}'
+    '.chd .chdrow>.chdmain{grid-column:2}.chd .chdrow>.chdprice{grid-column:3}.chd .chdrow>.chdl{grid-column:4}'
+    '.chd .chdimg:not(.chdban),.chd .chdph,.chd .chdbadge{width:72px}'
+    '.chd .chdimg:not(.chdban),.chd .chdph,.chd .chdbadge{height:96px}'
+    '}'
+)
+
+
+def _deal_media_html(d, banner=False, badge=None):
+    """Image tag for a deal row, or a neutral placeholder / text badge."""
+    cls = 'chdimg chdban' if banner else 'chdimg'
+    if _deal_img_ok(d):
+        w = int(d.get('iw') or 160)
+        h = int(d.get('ih') or 200)
+        alt = d.get('t', '')
+        if banner and d.get('b') and not alt.lower().startswith(d['b'].lower()):
+            alt = d['b'] + ' ' + alt
+        return ('<img class="' + cls + '" src="' + html.escape(d['img'], quote=True) + '" alt="' + html.escape(alt, quote=True) + '" '
+                'width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async">')
+    if badge:
+        return '<span class="chdbadge">' + html.escape(badge) + '</span>'
+    return '<span class="chdph" aria-hidden="true"></span>'
+
+
+def _broadband_badge(d):
+    speed = re.search(r'\b(\d+)\b', d.get('t', ''))
+    if d.get('id') == 'ADSL':
+        detail = 'ADSL'
+    elif speed:
+        detail = speed.group(1) + ' Mb/s'
+    else:
+        detail = 'Broadband'
+    return '<span class="chdbadge"><span>1pBroadband</span><b>' + html.escape(detail) + '</b></span>'
 
 
 def _category_deals_blocks():
@@ -4732,6 +4801,7 @@ def _category_deals_blocks():
         '.chd table.chdtbl td{border:0;padding:3px 0}'
         '.chd table.chdtbl .chdl{display:block;margin-top:6px}'
         '}'
+        + _DEAL_IMG_CSS +
         '</style>'
     )
 
@@ -4748,7 +4818,8 @@ def _category_deals_blocks():
             bits = [html.escape(d['b']), _cond_badge(d), 'No contract']
             price = f'<span><b>{_fmt_gbp(d["u"])}</b></span>'
         gift = f'<span class="chdg">Includes {html.escape(d["g"])}</span>' if d.get('g') else ''
-        return ('<li class="chdrow"><div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
+        media = _deal_media_html(d, badge=(d.get('w') or 'SIM Only') if d['k'] == 'simonly' else None)
+        return ('<li class="chdrow chdwithimg">' + media + '<div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
                 '<span class="chdmeta">' + ' &middot; '.join(b for b in bits if b) + '</span>' + gift + '</div>'
                 '<div class="chdprice">' + price + '</div>'
                 '<a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
@@ -4771,7 +4842,8 @@ else if(d.k==="simonly"){bits=[esc(d.w),esc(d.d)+" data",d.n===1?"1 month rollin
 else{bits=[esc(d.b),esc(cbadge(d)),"No contract"];pr='<span><b>'+gbp(d.u)+'</b></span>';}
 var g=d.g?'<span class="chdg">Includes '+esc(d.g)+'</span>':"";
 var lnk='<'+'a class="chdl" href="'+esc(d.l)+'" rel="sponsored noopener noreferrer" target="_blank" data-partner="'+esc(P)+'">View deal</'+'a>';
-return '<li class="chdrow"><div class="chdmain"><span class="chdt">'+esc(d.t)+'</span><span class="chdmeta">'+bits.filter(Boolean).join(" &middot; ")+'</span>'+g+'</div><div class="chdprice">'+pr+'</div>'+lnk+'</li>';}
+var med=(d.img&&/^\/img\/deals\/[a-z0-9-]+\.webp$/.test(d.img))?'<img class="chdimg" src="'+esc(d.img)+'" alt="'+esc(d.t)+'" width="'+(+d.iw||160)+'" height="'+(+d.ih||200)+'" loading="lazy" decoding="async">':(d.k==="simonly"?'<span class="chdbadge">'+esc(d.w||"SIM Only")+'</span>':'<span class="chdph" aria-hidden="true"></span>');
+return '<li class="chdrow chdwithimg">'+med+'<div class="chdmain"><span class="chdt">'+esc(d.t)+'</span><span class="chdmeta">'+bits.filter(Boolean).join(" &middot; ")+'</span>'+g+'</div><div class="chdprice">'+pr+'</div>'+lnk+'</li>';}
 function setup(){
 var sub=D.filter(function(d){return d.k===K;});
 if(br){var bs={};sub.forEach(function(d){if(d.b)bs[d.b]=1;});fill(br,Object.keys(bs).sort(),"All brands");}
@@ -4857,6 +4929,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
         schema = _deal_itemlist_schema(
             'UK Pay Monthly Phone Contract Deals',
             [f"{d['t']} on {d['w']} ({d['d']}, {d['n']}m) - {_fmt_gbp(d['m'])}/mo" for d in paym_top],
+            [_deal_schema_img(d) for d in paym_top],
         )
         out['/category/mobile-phones/new-phone-contract/'] = (sec, schema)
 
@@ -4864,6 +4937,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
     sim_all = [d for d in mob_deals if d['k'] == 'simonly']
     sim_blocks = ''
     sim_schema_names = []
+    sim_schema_imgs = []
     if sim_all:
         sim_top = sorted(sim_all, key=lambda x: (x['x'], x['m'], x['t']))[:60]
         controls = (
@@ -4893,18 +4967,20 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             + '</section>'
         )
         sim_schema_names.extend(f"{d['t']} ({d['d']}, {d['n']}m) - {_fmt_gbp(d['m'])}/mo" for d in sim_top)
+        sim_schema_imgs.extend(_deal_schema_img(d) for d in sim_top)
 
     if payg_deals:
         payg_rows = ''
         for d in payg_deals:
             payg_rows += (
-                '<li class="chdrow"><div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
+                '<li class="chdrow chdwithimg">' + _deal_media_html(d, banner=True, badge=((d.get('b') or '1pMobile') + ' ' + (d.get('d') or '')).strip()) + '<div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
                 '<span class="chdmeta">' + html.escape(d['b']) + ' &middot; ' + html.escape(d['d']) + ' &middot; ' + html.escape(d['desc']) + '</span></div>'
                 '<div class="chdprice"><span><b>' + _fmt_gbp(d['p']) + '</b></span></div>'
                 '<a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
                 'target="_blank" data-partner="1pmobile-payg-sims">View deal</a></li>'
             )
             sim_schema_names.append(f"{d['b']} {d['t']} - {_fmt_gbp(d['p'])}")
+            sim_schema_imgs.append(_deal_schema_img(d))
         sim_blocks += (
             (css if not sim_blocks else '')
             + '<section class="chd" id="payg-sim-deals" aria-labelledby="chd-payg-h">'
@@ -4918,7 +4994,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
     if sim_blocks:
         out['/category/mobile-phones/sim-only/'] = (
             sim_blocks,
-            _deal_itemlist_schema('UK SIM Only and Pay As You Go SIM Deals', sim_schema_names),
+            _deal_itemlist_schema('UK SIM Only and Pay As You Go SIM Deals', sim_schema_names, sim_schema_imgs),
         )
 
     # 3. /category/mobile-phones/just-phones/ (SIM-free phones + Pre-owned / Refurbished section from feed 11655)
@@ -4982,6 +5058,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
         sf_schema = _deal_itemlist_schema(
             'UK SIM-Free and Pre-Owned Phones',
             [f"{d['t']} ({_cond_badge(d)}) - {_fmt_gbp(d['u'])}" for d in sf_top],
+            [_deal_schema_img(d) for d in sf_top],
         )
         out['/category/mobile-phones/just-phones/'] = (sf_html, sf_schema)
 
@@ -4991,7 +5068,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
         for d in bb_deals:
             bb_rows += (
                 '<tr>'
-                '<td><strong>' + html.escape(d['t']) + '</strong></td>'
+                '<td><div class="chdplan">' + _broadband_badge(d) + '<strong>' + html.escape(d['t']) + '</strong></div></td>'
                 '<td>' + html.escape(d['desc']) + '</td>'
                 '<td class="chdpx">' + _fmt_gbp(d['p']) + '/month</td>'
                 '<td><a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
@@ -5225,7 +5302,15 @@ def _mobile_deals_section():
             bits = [html.escape(d['b']), 'New' if d['c'] == 'New' else 'Pre-owned', 'No contract']
             price = f'<span><b>{_gbp(d["u"])}</b></span>'
         gift = f'<span class="mdtg">Includes {html.escape(d["g"])}</span>' if d.get('g') else ''
-        return ('<li class="mdtrow"><div class="mdtmain"><span class="mdtt">' + html.escape(d['t']) + '</span>'
+        if _deal_img_ok(d):
+            media = ('<img class="mdtimg" src="' + html.escape(d['img'], quote=True) + '" alt="' + html.escape(d['t'], quote=True) + '" '
+                     'width="' + str(int(d.get('iw') or 160)) + '" height="' + str(int(d.get('ih') or 200)) + '" '
+                     'loading="lazy" decoding="async">')
+        elif d['k'] == 'simonly':
+            media = '<span class="mdtbadge">' + html.escape(d.get('w') or 'SIM Only') + '</span>'
+        else:
+            media = '<span class="mdtimg mdtph" aria-hidden="true"></span>'
+        return ('<li class="mdtrow mdtwithimg">' + media + '<div class="mdtmain"><span class="mdtt">' + html.escape(d['t']) + '</span>'
                 '<span class="mdtmeta">' + ' &middot; '.join(b for b in bits if b) + '</span>' + gift + '</div>'
                 '<div class="mdtprice">' + price + '</div>'
                 '<a class="mdtl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
@@ -5259,6 +5344,14 @@ def _mobile_deals_section():
         '.mdt .mdtm{display:block;width:100%;margin:10px 0 0;padding:10px;font:inherit;font-weight:700;font-size:15px;color:var(--brand);background:#fff;border:2px solid var(--brand);border-radius:8px;cursor:pointer}'
         '.mdt .mdte{margin:8px 0 0;font-size:14px;color:var(--mut)}'
         '.mdt .mdtad{margin:8px 0 0;font-size:11.5px;line-height:1.3;color:var(--mut)}'
+        '.mdt .mdtrow.mdtwithimg{grid-template-columns:52px minmax(0,1fr) auto}'
+        '.mdt .mdtrow.mdtwithimg>.mdtimg,.mdt .mdtrow.mdtwithimg>.mdtbadge{grid-column:1;grid-row:1/span 2;align-self:center}'
+        '.mdt .mdtrow.mdtwithimg>.mdtmain,.mdt .mdtrow.mdtwithimg>.mdtprice{grid-column:2}'
+        '.mdt .mdtrow.mdtwithimg>a.mdtl{grid-column:3}'
+        '.mdt .mdtimg{display:block;width:52px;height:70px;object-fit:contain;background:#fff}'
+        '.mdt .mdtph{box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:6px}'
+        '.mdt .mdtbadge{display:flex;align-items:center;justify-content:center;text-align:center;width:52px;height:70px;box-sizing:border-box;padding:3px;font-size:10.5px;line-height:1.2;font-weight:700;color:var(--brand);background:var(--bg);border:1px solid var(--line);border-radius:6px}'
+        '@media(min-width:640px){.mdt .mdtrow.mdtwithimg{grid-template-columns:60px minmax(0,1fr) auto auto}.mdt .mdtrow.mdtwithimg>.mdtprice{grid-column:3}.mdt .mdtrow.mdtwithimg>a.mdtl{grid-column:4}.mdt .mdtimg,.mdt .mdtbadge{width:60px;height:80px}}'
         '@media(max-width:480px){.mdt{padding:10px 8px}}'
         '@media(min-width:640px){.mdt .mdtc{grid-template-columns:repeat(3,minmax(0,1fr))}.mdt .mdtrow{grid-template-columns:minmax(0,1fr) auto auto}.mdt .mdtprice{grid-column:2;grid-row:1;flex-direction:column;gap:1px;text-align:right}.mdt a.mdtl{grid-column:3;grid-row:1}}'
         '</style>')
@@ -5318,7 +5411,11 @@ function filtered(){
  r.sort(function(a,b){return (a[key]-b[key])*dir||(a.x-b.x)||a.t.localeCompare(b.t);});
  return r;}
 function card(d){
- var li=el("li","mdtrow"),main=el("div","mdtmain");main.appendChild(el("span","mdtt",d.t));
+ var li=el("li","mdtrow mdtwithimg");
+ if(d.img&&/^\/img\/deals\/[a-z0-9-]+\.webp$/.test(d.img)){var im=el("img","mdtimg");im.setAttribute("src",d.img);im.setAttribute("alt",d.t);im.setAttribute("width",String(+d.iw||160));im.setAttribute("height",String(+d.ih||200));im.setAttribute("loading","lazy");im.setAttribute("decoding","async");li.appendChild(im);}
+ else if(d.k==="simonly"){li.appendChild(el("span","mdtbadge",d.w||"SIM Only"));}
+ else{var ph=el("span","mdtimg mdtph");ph.setAttribute("aria-hidden","true");li.appendChild(ph);}
+ var main=el("div","mdtmain");main.appendChild(el("span","mdtt",d.t));
  var bits=[];
  if(d.k==="paym"){bits=[d.w,d.d+" data",d.n+" months",d.c==="New"?"New":"Pre-owned"];}
  else if(d.k==="simonly"){bits=[d.d+" data",d.n===1?"1 month rolling":d.n+" months"];}
