@@ -4752,6 +4752,64 @@ def _broadband_badge(d):
     return '<span class="chdbadge"><span>1pBroadband</span><b>' + html.escape(detail) + '</b></span>'
 
 
+def _data_gb_label(label):
+    label = (label or '').strip()
+    if label.lower() == 'unlimited':
+        return 1e9
+    m = re.match(r'^([\d.]+)\s*GB$', label, re.I)
+    return float(m.group(1)) if m else -1
+
+
+def _cheapest_25gb_sim(deals):
+    """Lowest monthly SIM Only plan with 25GB or more data (ties: lowest total cost, then existing order)."""
+    best = None
+    for d in deals:
+        if d.get('k') != 'simonly' or _data_gb_label(d.get('d')) < 25:
+            continue
+        if best is None or (d['m'], d['x']) < (best['m'], best['x']):
+            best = d
+    return best
+
+
+def _pop_model_key(d):
+    """Model family key: title without the bracketed storage, colour and condition."""
+    return re.sub(r'\s*\([^)]*\)\s*$', '', d.get('t') or '').strip().lower()
+
+
+def _interleave_popular(deals, cost):
+    """Most popular order, interleaved by model.
+
+    Within each model, deals go cheapest first (cost='m' monthly, 'u' upfront), keeping the
+    existing order on ties. Round 1 takes each model's cheapest deal in popularity order,
+    round 2 each model's next cheapest, and so on. deals must be in the existing order.
+    """
+    groups = {}
+    for i, d in enumerate(deals):
+        groups.setdefault(_pop_model_key(d), []).append((i, d))
+    models = sorted(groups, key=lambda k: (min(_pop_rank(d) for _, d in groups[k]), groups[k][0][0]))
+    for k in models:
+        groups[k].sort(key=lambda p: (float(p[1].get(cost) or 0), p[0]))
+    out = []
+    rnd = 0
+    while True:
+        added = False
+        for k in models:
+            if rnd < len(groups[k]):
+                out.append(groups[k][rnd][1])
+                added = True
+        if not added:
+            return out
+        rnd += 1
+
+
+def _pop_rank(d):
+    """Popularity rank written by parse_awin_simfree.py (lower is more popular)."""
+    try:
+        return int(d.get('pop_rank', 9999))
+    except (TypeError, ValueError):
+        return 9999
+
+
 def _category_deals_blocks():
     out = {}
     data_dir = os.path.join(HERE, 'static', 'data')
@@ -4764,6 +4822,10 @@ def _category_deals_blocks():
         '.chd{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;margin:14px 0 18px;color:var(--ink)}'
         '.chd h2{margin:0 0 4px;font-size:20px;line-height:1.25;color:var(--ink)}'
         '.chd .chdi{margin:0 0 10px;font-size:14px;line-height:1.45;color:var(--mut)}'
+        '.chd .chdpick{border:2px solid var(--brand);border-radius:8px;background:var(--bg);padding:8px;margin:0 0 10px}'
+        '.chd .chdpicklbl{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--brand);border-radius:4px;padding:2px 8px;margin:0 0 6px}'
+        '.chd .chdpick .chdpickrow{list-style:none;margin:0;padding:0;display:grid;gap:8px}'
+        '.chd .chdpick .chdrow{background:#fff}'
         '.chd .chdc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;margin:0 0 10px}'
         '.chd .chdc label{display:block;font-size:12px;font-weight:700;color:var(--ink);margin:0 0 3px}'
         '.chd .chdc select,.chd .chdc input{width:100%;box-sizing:border-box;font:inherit;font-size:14px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}'
@@ -4825,6 +4887,13 @@ def _category_deals_blocks():
                 '<a class="chdl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
                 'target="_blank" data-partner="' + html.escape(partner, quote=True) + '">View deal</a></li>')
 
+    def _sim_pick_html(d, partner, prefix):
+        if not d:
+            return ''
+        return ('<div class="' + prefix + 'pick" id="' + prefix + '-cheapest-25gb">'
+                '<span class="' + prefix + 'picklbl">Cheapest 25GB+ plan</span>'
+                '<ol class="' + prefix + 'pickrow">' + _card(d, partner) + '</ol></div>')
+
     def _filter_js(sec_id, kind, partner, default_sort):
         tpl = r'''<script>(function(){
 var root=document.getElementById(__SEC__);if(!root)return;
@@ -4851,10 +4920,18 @@ if(nw){var ns={};sub.forEach(function(d){if(d.w)ns[d.w]=1;});fill(nw,Object.keys
 if(da){var ds={};sub.forEach(function(d){if(d.d)ds[d.d]=1;});fill(da,Object.keys(ds).sort(function(a,b){return dnum(a)-dnum(b);}),"All data");}
 if(tm){var ts={};sub.forEach(function(d){if(d.n)ts[String(d.n)]=1;});var tv=Object.keys(ts).sort(function(a,b){return (+a)-(+b);});var h='<option value="">All lengths</option>';tv.forEach(function(v){h+='<option value="'+v+'">'+(v==="1"?"1 month rolling":v+" months")+'</option>';});tm.innerHTML=h;}
 }
+function mk(d){return String(d.t||"").replace(/\s*\([^)]*\)\s*$/,"").trim().toLowerCase();}
+function interleave(rows,cost){var g={},order=[];
+rows.forEach(function(d,i){var k=mk(d);if(!g[k]){g[k]=[];order.push(k);}g[k].push([i,d]);});
+order.sort(function(a,b){var ra=Math.min.apply(null,g[a].map(function(p){return +p[1].pop_rank||9999;})),rb=Math.min.apply(null,g[b].map(function(p){return +p[1].pop_rank||9999;}));return (ra-rb)||(g[a][0][0]-g[b][0][0]);});
+order.forEach(function(k){g[k].sort(function(p,q){return ((+p[1][cost]||0)-(+q[1][cost]||0))||(p[0]-q[0]);});});
+var out=[],r=0,added=true;while(added){added=false;order.forEach(function(k){if(r<g[k].length){out.push(g[k][r][1]);added=true;}});r++;}
+return out;}
 function render(){if(!D)return;
 var qt=(q&&q.value||"").trim().toLowerCase(),bv=br?br.value:"",wv=nw?nw.value:"",cv=co?co.value:"",dv=da?da.value:"",tv=tm?tm.value:"",sv=so?so.value:DS;
 var rows=D.filter(function(d){if(d.k!==K)return false;if(bv&&d.b!==bv)return false;if(wv&&d.w!==wv)return false;if(cv&&d.c!==cv)return false;if(dv&&d.d!==dv)return false;if(tv&&String(d.n)!==tv)return false;if(qt&&(d.t+" "+d.b+" "+d.w+" "+d.d+" "+(d.g||"")).toLowerCase().indexOf(qt)===-1)return false;return true;});
-rows.sort(function(a,b){if(sv==="m")return(a.m-b.m)||(a.x-b.x);if(sv==="u")return(a.u-b.u)||(a.x-b.x);if(sv==="xh")return(b.x-a.x);return(a.x-b.x)||(a.m-b.m);});
+if(sv==="p"&&(K==="paym"||K==="simfree")){rows=interleave(rows,K==="paym"?"m":"u");}else
+rows.sort(function(a,b){if(sv==="p")return((+a.pop_rank||9999)-(+b.pop_rank||9999));if(sv==="m")return(a.m-b.m)||(a.x-b.x);if(sv==="u")return(a.u-b.u)||(a.x-b.x);if(sv==="xh")return(b.x-a.x);return(a.x-b.x)||(a.m-b.m);});
 var vis=rows.slice(0,shown);
 list.innerHTML=vis.map(card).join("");
 cnt.textContent=rows.length?("Showing "+vis.length.toLocaleString("en-GB")+" of "+rows.length.toLocaleString("en-GB")+" deals"):"No deals match those filters";
@@ -4889,15 +4966,13 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
     # 1. /category/mobile-phones/new-phone-contract/ (PAYM phone contracts; no upgrade flag in feed 11655)
     paym_all = [d for d in mob_deals if d['k'] == 'paym']
     if paym_all:
-        seen_p, paym_top = set(), []
-        for d in sorted(paym_all, key=lambda x: (x['x'], x['m'], x['u'], x['t'])):
+        best_p = {}
+        for i, d in enumerate(paym_all):
             key = (_handset_dedupe_key(d['t']), d['w'], d['d'])
-            if key in seen_p:
-                continue
-            seen_p.add(key)
-            paym_top.append(d)
-            if len(paym_top) >= 50:
-                break
+            if key not in best_p or float(d['m']) < float(best_p[key]['m']):
+                best_p[key] = d
+        paym_dedup = [d for d in paym_all if any(d is v for v in best_p.values())]
+        paym_top = _interleave_popular(paym_dedup, 'm')[:50]
         controls = (
             '<div class="chdc" hidden>'
             '<div class="chdsearch"><label for="chd-p-q">Search handset or tariff</label>'
@@ -4908,14 +4983,15 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             '<div><label for="chd-p-c">Condition</label><select id="chd-p-c" data-f="c">'
             '<option value="">All</option><option value="New">New</option><option value="Used">Pre-owned</option></select></div>'
             '<div><label for="chd-p-s">Sort by</label><select id="chd-p-s" data-f="s">'
-            '<option value="x">Lowest total cost</option><option value="m">Lowest monthly cost</option><option value="u">Lowest upfront cost</option></select></div>'
+            '<option value="p">Most popular</option><option value="m">Lowest monthly cost</option><option value="u">Lowest upfront cost</option></select></div>'
             '</div>'
         )
         sec = (
             css
             + '<section class="chd" id="phone-contract-deals" aria-labelledby="chd-paym-h">'
             + '<h2 id="chd-paym-h">Live UK Pay Monthly Phone Contract Deals</h2>'
-            + f'<p class="chdi">Showing the {len(paym_top)} lowest total-cost phone contracts from {len(paym_all):,} in-stock Carphone Warehouse Pay Monthly deals, deduplicated by handset, storage, network and data tier. Filter below by brand, network, data or condition.</p>'
+            + f'<p class="chdi">Showing the {len(paym_top)} most popular phone contracts from {len(paym_all):,} in-stock Carphone Warehouse Pay Monthly deals, deduplicated by handset, storage, network and data tier. Filter below by brand, network, data or condition.</p>'
+            + '<p class="chdi chdpop">Phones are ordered by UK best-seller rankings for December 2026. SIM deals follow the retailer&rsquo;s recommended order. Sort by price if you prefer.</p>'
             + controls
             + f'<p class="chdn" aria-live="polite">Showing {len(paym_top)} of {len(paym_all):,} Pay Monthly phone contracts</p>'
             + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-phone-contracts') for d in paym_top) + '</ol>'
@@ -4923,7 +4999,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             + '<button type="button" class="chdm" hidden>Show 20 more</button>'
             + '<p class="chdmorelink">Want SIM Only or SIM-free options too? <a href="/compare-uk-mobile-deals/#mobile-deals-table">Open the full UK mobile deals table</a>.</p>'
             + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
-            + _filter_js('phone-contract-deals', 'paym', 'carphone-warehouse-phone-contracts', 'x')
+            + _filter_js('phone-contract-deals', 'paym', 'carphone-warehouse-phone-contracts', 'p')
             + '</section>'
         )
         schema = _deal_itemlist_schema(
@@ -4939,7 +5015,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
     sim_schema_names = []
     sim_schema_imgs = []
     if sim_all:
-        sim_top = sorted(sim_all, key=lambda x: (x['x'], x['m'], x['t']))[:60]
+        sim_top = sorted(sim_all, key=_pop_rank)[:60]
         controls = (
             '<div class="chdc" hidden>'
             '<div class="chdsearch"><label for="chd-s-q">Search SIM plan</label>'
@@ -4948,22 +5024,24 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             '<div><label for="chd-s-d">Data</label><select id="chd-s-d" data-f="d"></select></div>'
             '<div><label for="chd-s-n">Contract length</label><select id="chd-s-n" data-f="n"></select></div>'
             '<div><label for="chd-s-s">Sort by</label><select id="chd-s-s" data-f="s">'
-            '<option value="x">Lowest total cost</option><option value="m">Lowest monthly cost</option></select></div>'
+            '<option value="p">Recommended</option><option value="m">Lowest monthly cost</option></select></div>'
             '</div>'
         )
         sim_blocks += (
             css
             + '<section class="chd" id="sim-only-deals" aria-labelledby="chd-sim-h">'
             + '<h2 id="chd-sim-h">Live UK SIM Only Deals</h2>'
-            + f'<p class="chdi">Showing {len(sim_top)} of {len(sim_all)} in-stock Carphone Warehouse SIM Only plans ordered by total contract cost. Filter by network, data allowance or contract length.</p>'
+            + f'<p class="chdi">Showing {len(sim_top)} of {len(sim_all)} in-stock Carphone Warehouse SIM Only plans, recommended order first. Filter by network, data allowance or contract length.</p>'
+            + '<p class="chdi chdpop">Phones are ordered by UK best-seller rankings for December 2026. SIM deals follow the retailer&rsquo;s recommended order. Sort by price if you prefer.</p>'
             + controls
             + f'<p class="chdn" aria-live="polite">Showing {len(sim_top)} of {len(sim_all)} SIM Only plans</p>'
+            + _sim_pick_html(_cheapest_25gb_sim(sim_all), 'carphone-warehouse-sim-only', 'chd')
             + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-sim-only') for d in sim_top) + '</ol>'
             + '<p class="chde" hidden>No SIM Only deals match those filters. Try clearing the search or choosing another option.</p>'
             + '<button type="button" class="chdm" hidden>Show 20 more</button>'
             + '<p class="chdmorelink">Compare alongside phone contracts and SIM-free handsets on <a href="/compare-uk-mobile-deals/#mobile-deals-table">the full UK mobile deals table</a>.</p>'
             + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
-            + _filter_js('sim-only-deals', 'simonly', 'carphone-warehouse-sim-only', 'x')
+            + _filter_js('sim-only-deals', 'simonly', 'carphone-warehouse-sim-only', 'p')
             + '</section>'
         )
         sim_schema_names.extend(f"{d['t']} ({d['d']}, {d['n']}m) - {_fmt_gbp(d['m'])}/mo" for d in sim_top)
@@ -4971,7 +5049,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
 
     if payg_deals:
         payg_rows = ''
-        for d in payg_deals:
+        for d in sorted(payg_deals, key=_pop_rank):
             payg_rows += (
                 '<li class="chdrow chdwithimg">' + _deal_media_html(d, banner=True, badge=((d.get('b') or '1pMobile') + ' ' + (d.get('d') or '')).strip()) + '<div class="chdmain"><span class="chdt">' + html.escape(d['t']) + '</span>'
                 '<span class="chdmeta">' + html.escape(d['b']) + ' &middot; ' + html.escape(d['d']) + ' &middot; ' + html.escape(d['desc']) + '</span></div>'
@@ -4985,7 +5063,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             (css if not sim_blocks else '')
             + '<section class="chd" id="payg-sim-deals" aria-labelledby="chd-payg-h">'
             + '<h2 id="chd-payg-h">Pay As You Go (PAYG) SIM Deals from 1pMobile</h2>'
-            + f'<p class="chdi">All {len(payg_deals)} current 1pMobile prepay and Pay As You Go SIM cards, ordered from lowest price upwards.</p>'
+            + f'<p class="chdi">All {len(payg_deals)} current 1pMobile prepay and Pay As You Go SIM cards, recommended order first.</p>'
             + '<ol class="chdlist">' + payg_rows + '</ol>'
             + f'<p class="chdad">Ad. Info only, not advice. Prices checked against 1pMobile&rsquo;s TradeTracker feed on {payg_checked_h}.</p>'
             + '</section>'
@@ -5000,15 +5078,13 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
     # 3. /category/mobile-phones/just-phones/ (SIM-free phones + Pre-owned / Refurbished section from feed 11655)
     sf_all = [d for d in mob_deals if d['k'] == 'simfree']
     if sf_all:
-        seen_sf, sf_top = set(), []
-        for d in sorted(sf_all, key=lambda x: (x['u'], x['t'])):
+        best_sf = {}
+        for d in sf_all:
             key = (_handset_dedupe_key(d['t']), d['c'])
-            if key in seen_sf:
-                continue
-            seen_sf.add(key)
-            sf_top.append(d)
-            if len(sf_top) >= 50:
-                break
+            if key not in best_sf or float(d['u']) < float(best_sf[key]['u']):
+                best_sf[key] = d
+        sf_dedup = [d for d in sf_all if any(d is v for v in best_sf.values())]
+        sf_top = _interleave_popular(sf_dedup, 'u')[:50]
         controls = (
             '<div class="chdc" hidden>'
             '<div class="chdsearch"><label for="chd-f-q">Search handset</label>'
@@ -5017,25 +5093,23 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             '<div><label for="chd-f-c">Condition</label><select id="chd-f-c" data-f="c">'
             '<option value="">All conditions</option><option value="New">New</option><option value="Used">Pre-owned</option></select></div>'
             '<div><label for="chd-f-s">Sort by</label><select id="chd-f-s" data-f="s">'
-            '<option value="x">Lowest price</option><option value="xh">Highest price</option></select></div>'
+            '<option value="p">Most popular</option><option value="u">Lowest upfront cost</option></select></div>'
             '</div>'
         )
         sf_used_all = [d for d in sf_all if d['c'] != 'New']
-        seen_u, sf_used_top = set(), []
-        for d in sorted(sf_used_all, key=lambda x: (x['u'], x['t'])):
+        best_u = {}
+        for d in sf_used_all:
             key = _handset_dedupe_key(d['t'])
-            if key in seen_u:
-                continue
-            seen_u.add(key)
-            sf_used_top.append(d)
-            if len(sf_used_top) >= 30:
-                break
+            if key not in best_u or float(d['u']) < float(best_u[key]['u']):
+                best_u[key] = d
+        sf_used_top = _interleave_popular([d for d in sf_used_all if any(d is v for v in best_u.values())], 'u')[:30]
 
         sf_html = (
             css
             + '<section class="chd" id="sim-free-phone-deals" aria-labelledby="chd-sf-h">'
             + '<h2 id="chd-sf-h">Live UK SIM-Free Phone Deals (New and Pre-Owned)</h2>'
-            + f'<p class="chdi">Showing the {len(sf_top)} lowest-priced SIM-free handsets from {len(sf_all)} in-stock Carphone Warehouse SIM-free phones ({len(sf_all) - len(sf_used_all)} new and {len(sf_used_all)} pre-owned), deduplicated by handset, storage and condition. Filter by brand or condition below.</p>'
+            + f'<p class="chdi">Showing the {len(sf_top)} most popular SIM-free handsets from {len(sf_all)} in-stock Carphone Warehouse SIM-free phones ({len(sf_all) - len(sf_used_all)} new and {len(sf_used_all)} pre-owned), deduplicated by handset, storage and condition. Filter by brand or condition below.</p>'
+            + '<p class="chdi chdpop">Phones are ordered by UK best-seller rankings for December 2026. SIM deals follow the retailer&rsquo;s recommended order. Sort by price if you prefer.</p>'
             + controls
             + f'<p class="chdn" aria-live="polite">Showing {len(sf_top)} of {len(sf_all)} SIM-free phones</p>'
             + '<ol class="chdlist">' + ''.join(_card(d, 'carphone-warehouse-sim-free') for d in sf_top) + '</ol>'
@@ -5043,7 +5117,7 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
             + '<button type="button" class="chdm" hidden>Show 20 more</button>'
             + '<p class="chdmorelink">Looking for a phone contract or SIM Only plan too? <a href="/compare-uk-mobile-deals/#mobile-deals-table">Open the full UK mobile deals table</a>.</p>'
             + f'<p class="chdad">Ad. Info only, not advice. Prices checked against Carphone Warehouse&rsquo;s Awin feed on {mob_checked_h}.</p>'
-            + _filter_js('sim-free-phone-deals', 'simfree', 'carphone-warehouse-sim-free', 'x')
+            + _filter_js('sim-free-phone-deals', 'simfree', 'carphone-warehouse-sim-free', 'p')
             + '</section>'
         )
         if sf_used_top:
@@ -5316,13 +5390,24 @@ def _mobile_deals_section():
                 '<a class="mdtl" href="' + html.escape(d['l'], quote=True) + '" rel="sponsored noopener noreferrer" '
                 'target="_blank" data-partner="carphone-warehouse-mobile-deals">View deal</a></li>')
 
-    first = [d for d in deals if d['k'] == 'paym'][:20]
+    first = _interleave_popular([d for d in deals if d['k'] == 'paym'], 'm')[:20]
     static_rows = ''.join(_card(d) for d in first)
+    _pick = _cheapest_25gb_sim(deals)
+    mdt_pick = ''
+    if _pick:
+        # Shown on the SIM Only tab; JS hides it on the other tabs.
+        mdt_pick = ('<div class="mdtpick" id="mdt-cheapest-25gb">'
+                    '<span class="mdtpicklbl">Cheapest 25GB+ plan</span>'
+                    '<ol>' + _card(_pick) + '</ol></div>')
     css = (
         '<style>'
         '.mdt{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;margin:0 0 16px;color:var(--ink)}'
         '.mdt h2{margin:0 0 4px;font-size:20px;line-height:1.25;color:var(--ink)}'
         '.mdt .mdti{margin:0 0 10px;font-size:14px;line-height:1.4;color:var(--mut)}'
+        '.mdt .mdtpick{border:2px solid var(--brand);border-radius:8px;background:var(--bg);padding:6px 8px;margin:0 0 8px}'
+        '.mdt .mdtpicklbl{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--brand);border-radius:4px;padding:2px 8px;margin:2px 0 0}'
+        '.mdt .mdtpick ol{list-style:none;margin:0;padding:0}'
+        '.mdt .mdtpick .mdtrow{border-bottom:0}'
         '.mdt .mdttabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 8px}'
         '.mdt .mdttab{font:inherit;font-weight:700;font-size:13.5px;line-height:1.2;padding:9px 4px;border:2px solid var(--brand);border-radius:8px;background:#fff;color:var(--brand);cursor:pointer}'
         '.mdt .mdttab[aria-selected="true"]{background:var(--brand);color:#fff}'
@@ -5371,7 +5456,7 @@ def _mobile_deals_section():
         '<div id="mdt-net-wrap"><label for="mdt-net">Network</label><select id="mdt-net"><option value="">All networks</option></select></div>'
         '<div id="mdt-cond-wrap"><label for="mdt-cond">Condition</label><select id="mdt-cond"><option value="">All</option><option value="New">New</option><option value="Used">Used / refurbished</option></select></div>'
         '<div id="mdt-data-wrap"><label for="mdt-data">Min data</label><select id="mdt-data"><option value="">Any data</option><option value="10">10GB+</option><option value="25">25GB+</option><option value="50">50GB+</option><option value="100">100GB+</option><option value="unlimited">Unlimited</option></select></div>'
-        '<div><label for="mdt-sort">Sort</label><select id="mdt-sort"><option value="xa">Lowest total cost</option><option value="xd">Highest total cost</option><option value="ma">Lowest monthly cost</option><option value="md">Highest monthly cost</option></select></div>'
+        '<div><label for="mdt-sort">Sort</label><select id="mdt-sort"><option value="p">Most popular</option><option value="ma">Lowest monthly cost</option><option value="ua">Lowest upfront cost</option></select></div>'
         '</div>')
     js = r'''<script>(function(){
 var root=document.getElementById("mobile-deals-table");if(!root||!window.fetch)return;
@@ -5387,16 +5472,24 @@ function setupTab(){
  var rows=D.filter(function(d){return d.k===tab;});
  fill(br,uniq(rows.map(function(d){return d.b;})),"All brands");
  fill(nw,uniq(rows.map(function(d){return d.w;})),"All networks");
+ var pick=document.getElementById("mdt-cheapest-25gb");if(pick)pick.hidden=(tab!=="simonly");
  document.getElementById("mdt-brand-wrap").hidden=(tab==="simonly");
  document.getElementById("mdt-net-wrap").hidden=(tab==="simfree");
  document.getElementById("mdt-cond-wrap").hidden=(tab==="simonly");
  document.getElementById("mdt-data-wrap").hidden=(tab==="simfree");
- var opts=tab==="simfree"?[["xa","Lowest price"],["xd","Highest price"]]:[["xa","Lowest total cost"],["xd","Highest total cost"],["ma","Lowest monthly cost"],["md","Highest monthly cost"]];
+ var opts=tab==="simfree"?[["p","Most popular"],["ua","Lowest upfront cost"]]:tab==="simonly"?[["p","Recommended"],["ma","Lowest monthly cost"]]:[["p","Most popular"],["ma","Lowest monthly cost"],["ua","Lowest upfront cost"]];
  var cur=so.value;so.textContent="";opts.forEach(function(p){var o=document.createElement("option");o.value=p[0];o.textContent=p[1];so.appendChild(o);});
- so.value=(cur==="xd"||cur==="xa")?cur:"xa";
+ so.value=opts.some(function(p){return p[0]===cur;})?cur:"p";
  q.placeholder=tab==="simonly"?"e.g. Unlimited":"e.g. iPhone 256GB";
  var tabs=root.querySelectorAll(".mdttab");for(var i=0;i<tabs.length;i++){tabs[i].setAttribute("aria-selected",tabs[i].getAttribute("data-k")===tab?"true":"false");}
 }
+function mk(d){return String(d.t||"").replace(/\s*\([^)]*\)\s*$/,"").trim().toLowerCase();}
+function interleave(rows,cost){var g={},order=[];
+rows.forEach(function(d,i){var k=mk(d);if(!g[k]){g[k]=[];order.push(k);}g[k].push([i,d]);});
+order.sort(function(a,b){var ra=Math.min.apply(null,g[a].map(function(p){return +p[1].pop_rank||9999;})),rb=Math.min.apply(null,g[b].map(function(p){return +p[1].pop_rank||9999;}));return (ra-rb)||(g[a][0][0]-g[b][0][0]);});
+order.forEach(function(k){g[k].sort(function(p,q){return ((+p[1][cost]||0)-(+q[1][cost]||0))||(p[0]-q[0]);});});
+var out=[],r=0,added=true;while(added){added=false;order.forEach(function(k){if(r<g[k].length){out.push(g[k][r][1]);added=true;}});r++;}
+return out;}
 function filtered(){
  var s=(q.value||"").toLowerCase().trim(),words=s?s.split(/\s+/):[],b=br.value,n=nw.value,c=co.value,dv=da.value;
  var r=D.filter(function(d){
@@ -5407,7 +5500,9 @@ function filtered(){
   if(tab!=="simfree"&&dv){var g=dataGb(d.d);if(dv==="unlimited"){if(d.d!=="Unlimited")return false;}else if(g<parseFloat(dv))return false;}
   if(words.length){var t=(d.t+" "+d.b+" "+d.w+" "+d.d+" "+(d.c==="New"?"new":"pre-owned used refurbished")).toLowerCase();for(var i=0;i<words.length;i++){if(t.indexOf(words[i])<0)return false;}}
   return true;});
- var key=so.value.charAt(0)==="m"?"m":"x",dir=so.value.charAt(1)==="d"?-1:1;
+ if(so.value==="p"&&(tab==="paym"||tab==="simfree")){return interleave(r,tab==="paym"?"m":"u");}
+ if(so.value==="p"){r.sort(function(a,b){return ((+a.pop_rank||9999)-(+b.pop_rank||9999));});return r;}
+ var key=so.value.charAt(0)==="m"?"m":so.value.charAt(0)==="u"?"u":"x",dir=so.value.charAt(1)==="d"?-1:1;
  r.sort(function(a,b){return (a[key]-b[key])*dir||(a.x-b.x)||a.t.localeCompare(b.t);});
  return r;}
 function card(d){
@@ -5461,13 +5556,15 @@ root.addEventListener("focusin",load);root.addEventListener("pointerdown",load);
         + '<h2 id="mdt-h">Live UK Mobile Deals: Pay Monthly, SIM Only and SIM-Free</h2>'
         + '<p class="mdti">Compare ' + f'{counts["paym"]:,}' + ' Pay Monthly phone deals, ' + str(counts['simonly'])
         + ' SIM Only plans and ' + str(counts['simfree']) + ' SIM-free phones, all in stock. '
-        + 'Pick a tab, then filter by brand, network, data or condition and sort by total cost or monthly cost.</p>'
+        + 'Pick a tab, then filter by brand, network, data or condition and sort by most popular, monthly cost or upfront cost.</p>'
+        + '<p class="mdti mdtpop">Phones are ordered by UK best-seller rankings for December 2026. SIM deals follow the retailer&rsquo;s recommended order. Sort by price if you prefer.</p>'
         + '<p class="mdti">Dedicated deal pages: <a href="/category/mobile-phones/new-phone-contract/">Phone contracts</a> &middot; <a href="/category/mobile-phones/sim-only/">SIM Only &amp; PAYG</a> &middot; <a href="/category/mobile-phones/just-phones/">SIM-Free &amp; Pre-Owned</a>.</p>'
         + tabs + controls
         + '<p class="mdtn" id="mdt-count" aria-live="polite">Showing ' + str(len(first)) + ' of ' + f'{counts["paym"]:,}' + ' Pay Monthly phone deals</p>'
+        + mdt_pick
         + '<div id="mdt-panel" role="tabpanel"><ol class="mdtlist" id="mdt-list">' + static_rows + '</ol></div>'
         + '<p class="mdte" id="mdt-empty" hidden>No deals match those filters. Try clearing the search or choosing another option.</p>'
-        + '<noscript><p class="mdte">Turn on JavaScript to filter, sort and see every deal. The Pay Monthly deals above are the lowest total cost options.</p></noscript>'
+        + '<noscript><p class="mdte">Turn on JavaScript to filter, sort and see every deal. The Pay Monthly deals above are the most popular options.</p></noscript>'
         + '<button type="button" class="mdtm" id="mdt-more" hidden>Show 20 more</button>'
         + '<p class="mdtad">Ad. Info only, not advice. Prices checked against Carphone Warehouse\'s Awin feed on ' + checked_h + '.</p>'
         + js
