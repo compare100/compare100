@@ -3305,6 +3305,30 @@ calc();
 </section>"""
 
 
+# Above-the-fold hook block for /uk-personal-loan-calculator/ (Scarlett, 29 Dec 2026).
+# Matches the Short hook (pack uk-personal-loan-calculator-2027-01-04-v3): the GBP 138.16
+# rate-tier saving is the first thing a visitor sees. Figures mirror the rate-tier table
+# further down this page (example UK high-street lender rates, checked 22 Dec 2026).
+LOAN_HOOK_TOP = (
+    '<style>.lhtop{border:1px solid #d6deea;border-left:5px solid var(--brand);border-radius:10px;background:#f8fafc;padding:10px 10px 8px;margin:0 0 12px}'
+    '.lhtop .lhv{margin:0 0 7px;font-size:14.5px;line-height:1.35}.lhtop table{width:100%;border-collapse:collapse;margin:0 0 8px;font-size:12.5px;line-height:1.28;background:#fff}'
+    '.lhtop th{background:#eef2f7;border:1px solid var(--line);padding:4px 5px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.2px;color:var(--mut)}'
+    '.lhtop td{border:1px solid var(--line);padding:5px;font-weight:700;white-space:nowrap}.lhtop tr.lhw td{background:#eefaf1}'
+    '.lhcta{display:block;text-align:center;background:var(--brand);color:#fff!important;font-weight:800;font-size:16px;line-height:1.25;padding:11px 10px;border-radius:8px;text-decoration:none}'
+    '.lhnote{margin:5px 0 0;font-size:11.5px;line-height:1.3;color:var(--mut);text-align:center}</style>'
+    '<section class="lhtop" id="rate-tier-saving" aria-label="Personal loan rate tier saving">'
+    '<p class="lhv"><strong>Borrow &pound;7,500, not &pound;7,499, and you could repay &pound;138.16 less</strong> '
+    'over five years, because the lower rate tier applies to the whole loan.</p>'
+    '<table><thead><tr><th>Loan</th><th>APR</th><th>Total repaid</th></tr></thead><tbody>'
+    '<tr><td>&pound;7,499</td><td>7.5%</td><td>&pound;8,963.35</td></tr>'
+    '<tr class="lhw"><td>&pound;7,500</td><td>6.8%</td><td>&pound;8,825.19</td></tr>'
+    '</tbody></table>'
+    '<a class="lhcta" href="#plc-calc">Check your own loan in the calculator</a>'
+    '<p class="lhnote">Example UK high-street lender rates over 5 years, checked 22 December 2026. '
+    'Your rate depends on the lender. Info only, not advice.</p>'
+    '</section>'
+)
+
 # Interactive calculator for /uk-personal-loan-calculator/ only.
 PERSONAL_LOAN_CALC = r"""<section class="plc" id="plc-calc" aria-labelledby="plc-title">
 <style>
@@ -3849,7 +3873,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                       'are not regulated by the Financial Conduct Authority, and nothing here is advice. We '
                       'do not cover the whole of the market.</p>')
         if p.get('slug') == 'uk-personal-loan-calculator':
-            body = (f'<h1>{esc(p["title"])}</h1>'
+            body = (LOAN_HOOK_TOP + f'<h1>{esc(p["title"])}</h1>'
                     '<div class="meta plc-meta">By Compare100 editorial team &middot; '
                     'Runs in your browser, no credit check &middot; '
                     '<a href="#how-we-calculate">How we calculate</a></div>'
