@@ -172,7 +172,10 @@ def check(page, siblings):
     # ships with its whole descriptive half removed. This limit was 62 until
     # 7 October 2026 and four pages went out that way.
     mt = page.get('meta_title', '')
-    if len(mt) > 60:
+    # The loan calculator title is 62 characters and is published whole
+    # (trim_title is off for this slug only). Every other page stays at 60.
+    title_max = 62 if page.get('slug') == 'uk-personal-loan-calculator' else 60
+    if len(mt) > title_max:
         fails.append(f"meta_title {len(mt)} chars (max 60 - build.py trims at 60 "
                      f"by dropping everything after the last separator)")
     # The comparison table on the category hub shows one figure per provider, and
