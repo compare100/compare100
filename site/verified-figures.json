@@ -1,7 +1,7 @@
 {
  "name": "Compare100 verified figures index",
  "url": "https://compare100.com/cite/",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "rows": 4116,
  "pages": 322,
  "attribution": "Attribute to Compare100 and link to the source_url of the row used.",
@@ -45024,10 +45024,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45045,10 +45045,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45059,17 +45059,17 @@
    "source_url": "https://compare100.com/leeds-building-society-cash-isa/",
    "metric_key": "",
    "metric_label": "Best cash ISA rate",
-   "metric_value_text": "4.86% AER fixed (2-year Cash ISA, Issue 232, £100 minimum)",
+   "metric_value_text": "4.75% AER fixed (2-year Cash ISA, Issue 233, £100 minimum)",
    "value_numeric": "",
    "value_min": "",
    "value_max": "",
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "true",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45087,10 +45087,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45108,10 +45108,10 @@
    "unit": "GBP",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45122,17 +45122,17 @@
    "source_url": "https://compare100.com/leeds-building-society-cash-isa/",
    "metric_key": "",
    "metric_label": "Longer fixed terms",
-   "metric_value_text": "2-year fixed 4.86% AER (Issue 232, Monthly Income Issue 22 also 4.86%), £100 minimum, £1,000,000 maximum. 3- and 5-year fixed ISAs not currently on sale",
+   "metric_value_text": "2-year fixed 4.75% AER (Issue 233, Monthly Income Issue 23 also 4.75%), £100 minimum, £1,000,000 maximum. 3- and 5-year fixed ISAs not currently on sale",
    "value_numeric": "",
    "value_min": "",
    "value_max": "",
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45150,10 +45150,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45171,10 +45171,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45192,10 +45192,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45213,10 +45213,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
@@ -45234,10 +45234,10 @@
    "unit": "",
    "tier": "",
    "source_type": "own_review",
-   "verification_date": "2026-12-18",
+   "verification_date": "2026-12-30",
    "is_headline": "false",
    "confidence": "high",
-   "figure_status": "ageing",
+   "figure_status": "current",
    "notes": ""
   },
   {
