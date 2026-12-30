@@ -25,30 +25,6 @@
       "pubDate": "Wed, 30 Dec 2026 09:00:00 +0000"
     },
     {
-      "when": "2026-12-30T10:00:00+00:00",
-      "slug": "amazon-appliances",
-      "headline": "Appliance shopping: returns and guarantee in one place",
-      "subline": "What the shop covers, and what sits with the maker",
-      "description": "Read the guarantee, returns window and seller checks before you buy. Ad. Info only, not advice.",
-      "template": "circle-stat",
-      "guid": "pin-20261230-10-amazon-appliances",
-      "filename": "pin-20261230-10-amazon-appliances.png",
-      "code": "711003",
-      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T11:00:00+00:00",
-      "slug": "backpackers-com-hostels",
-      "headline": "Hostel stays: compare before you book",
-      "subline": "Dorms, private rooms and booking rules",
-      "description": "Compare hostel options and the booking terms before you reserve. Ad. Info only, not advice.",
-      "template": "diagonal",
-      "guid": "pin-20261230-11-backpackers-com-hostels",
-      "filename": "pin-20261230-11-backpackers-com-hostels.png",
-      "code": "711004",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
-    },
-    {
       "when": "2026-12-30T12:00:00+00:00",
       "slug": "compare-uk-mobile-deals",
       "headline": "Mobile deals: SIM only, pay monthly, SIM free",
@@ -85,18 +61,6 @@
       "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000"
     },
     {
-      "when": "2026-12-30T15:00:00+00:00",
-      "slug": "amazon-computers",
-      "headline": "Amazon computers: new or Renewed, what you get",
-      "subline": "The one-year Renewed guarantee",
-      "description": "See what Renewed means for a computer, including the guarantee and battery rule. Ad. Info only, not advice.",
-      "template": "inset-frame",
-      "guid": "pin-20261230-15-amazon-computers",
-      "filename": "pin-20261230-15-amazon-computers.png",
-      "code": "711008",
-      "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000"
-    },
-    {
       "when": "2026-12-30T16:00:00+00:00",
       "slug": "amazon-fitness-wearables",
       "headline": "Wearables: guarantee and returns before you buy",
@@ -107,78 +71,6 @@
       "filename": "pin-20261230-16-amazon-fitness-wearables.png",
       "code": "711009",
       "pubDate": "Wed, 30 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T17:00:00+00:00",
-      "slug": "amazon-floorcare",
-      "headline": "Buying a vacuum: when paperwork is required",
-      "subline": "Some categories need invoices, floorcare often does not",
-      "description": "Read the difference before you order a vacuum. Ad. Info only, not advice.",
-      "template": "stacked-hero",
-      "guid": "pin-20261230-17-amazon-floorcare",
-      "filename": "pin-20261230-17-amazon-floorcare.png",
-      "code": "711010",
-      "pubDate": "Wed, 30 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T18:00:00+00:00",
-      "slug": "amazon-furniture",
-      "headline": "Buying furniture: delivery and returns checked",
-      "subline": "Bulky fees, room delivery and marketplace cover",
-      "description": "Read the delivery and returns rules before a large furniture order. Ad. Info only, not advice.",
-      "template": "split-band",
-      "guid": "pin-20261230-18-amazon-furniture",
-      "filename": "pin-20261230-18-amazon-furniture.png",
-      "code": "711011",
-      "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T19:00:00+00:00",
-      "slug": "amazon-gaming-and-accessories",
-      "headline": "Amazon gaming: consoles, games and what is included",
-      "subline": "Cloud gaming, boxed games and age ratings",
-      "description": "A guide to buying games and accessories, including cloud gaming and PEGI ratings. Ad. Info only, not advice.",
-      "template": "card-stack",
-      "guid": "pin-20261230-19-amazon-gaming-and-accessories",
-      "filename": "pin-20261230-19-amazon-gaming-and-accessories.png",
-      "code": "711012",
-      "pubDate": "Wed, 30 Dec 2026 19:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T20:00:00+00:00",
-      "slug": "amazon-groceries",
-      "headline": "Same-day groceries: who supplies the order",
-      "subline": "The shop and the supermarket partners",
-      "description": "Grocery orders can come from the shop or a partner supermarket. Ad. Info only, not advice.",
-      "template": "circle-stat",
-      "guid": "pin-20261230-20-amazon-groceries",
-      "filename": "pin-20261230-20-amazon-groceries.png",
-      "code": "711013",
-      "pubDate": "Wed, 30 Dec 2026 20:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T21:00:00+00:00",
-      "slug": "amazon-health-and-beauty",
-      "headline": "Amazon beauty: returns and seller checks",
-      "subline": "What the listing should show before you buy",
-      "description": "Read the returns and seller rules before you buy beauty products. Ad. Info only, not advice.",
-      "template": "diagonal",
-      "guid": "pin-20261230-21-amazon-health-and-beauty",
-      "filename": "pin-20261230-21-amazon-health-and-beauty.png",
-      "code": "711014",
-      "pubDate": "Wed, 30 Dec 2026 21:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T22:00:00+00:00",
-      "slug": "amazon-mens-fashion",
-      "headline": "Amazon menswear: returns, labels and sellers",
-      "subline": "Who you buy from, and what a free return needs",
-      "description": "A short guide to men's fashion listings, fibre labels and returns. Ad. Info only, not advice.",
-      "template": "footer-panel",
-      "guid": "pin-20261230-22-amazon-mens-fashion",
-      "filename": "pin-20261230-22-amazon-mens-fashion.png",
-      "code": "711015",
-      "pubDate": "Wed, 30 Dec 2026 22:00:00 +0000"
     },
     {
       "when": "2026-12-31T07:00:00+00:00",
@@ -373,42 +265,6 @@
       "pubDate": "Thu, 31 Dec 2026 22:00:00 +0000"
     },
     {
-      "when": "2026-12-30T07:00:00+00:00",
-      "slug": "admiral-car-insurance-review",
-      "headline": "Car insurance renewal up? See the cover before you stay",
-      "subline": "Windscreen, courtesy car and European cover on one page",
-      "description": "See what comprehensive car cover includes before you renew. Checked 20 December 2026. Ad. Info only, not advice.",
-      "template": "stacked-hero",
-      "guid": "pin-20261230-07-admiral-car-insurance-review",
-      "filename": "pin-20261230-07-admiral-car-insurance-review.png",
-      "code": "711000",
-      "pubDate": "Wed, 30 Dec 2026 07:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T08:00:00+00:00",
-      "slug": "coverwise-travel-insurance",
-      "headline": "£20,000,000 medical cover on all five levels",
-      "subline": "Excess depends on the level",
-      "description": "Every level includes £20,000,000 emergency medical cover. Ad. Info only, not advice.",
-      "template": "split-band",
-      "guid": "pin-20261230-08-coverwise-travel-insurance",
-      "filename": "pin-20261230-08-coverwise-travel-insurance.png",
-      "code": "711032",
-      "pubDate": "Wed, 30 Dec 2026 08:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T09:00:00+00:00",
-      "slug": "game-over-bean-bags",
-      "headline": "Classic gaming chair at £74.99",
-      "subline": "L83cm, filling listed",
-      "description": "The Classic chair is listed at £74.99. Ad. Info only, not advice.",
-      "template": "card-stack",
-      "guid": "pin-20261230-09-game-over-bean-bags",
-      "filename": "pin-20261230-09-game-over-bean-bags.png",
-      "code": "711033",
-      "pubDate": "Wed, 30 Dec 2026 09:00:00 +0000"
-    },
-    {
       "when": "2026-12-30T10:00:00+00:00",
       "slug": "smart-cover-plumbing-insurance",
       "headline": "Home plumbing plans, prices checked",
@@ -433,42 +289,6 @@
       "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
     },
     {
-      "when": "2026-12-30T12:00:00+00:00",
-      "slug": "gusto-camp-campsites-and-resorts",
-      "headline": "Italy and Austria campsite stays",
-      "subline": "Established sites, with the operator named",
-      "description": "The stays are in Italy and Austria. Read the terms first. Ad. Info only, not advice.",
-      "template": "footer-panel",
-      "guid": "pin-20261230-12-gusto-camp-campsites-and-resorts",
-      "filename": "pin-20261230-12-gusto-camp-campsites-and-resorts.png",
-      "code": "711036",
-      "pubDate": "Wed, 30 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T13:00:00+00:00",
-      "slug": "hostelling-international-hostels",
-      "headline": "Youth hostels: who runs the HI network",
-      "subline": "The federation and the London office",
-      "description": "The page names the legal entity and the network size. Ad. Info only, not advice.",
-      "template": "grid-tiles",
-      "guid": "pin-20261230-13-hostelling-international-hostels",
-      "filename": "pin-20261230-13-hostelling-international-hostels.png",
-      "code": "711037",
-      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T14:00:00+00:00",
-      "slug": "hostelworld-hostels",
-      "headline": "Hostel booking: reviews from real stays",
-      "subline": "13.7 million guest reviews",
-      "description": "Read the deposit rule and how reviews are collected. Ad. Info only, not advice.",
-      "template": "left-rail",
-      "guid": "pin-20261230-14-hostelworld-hostels",
-      "filename": "pin-20261230-14-hostelworld-hostels.png",
-      "code": "711038",
-      "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000"
-    },
-    {
       "when": "2026-12-30T15:00:00+00:00",
       "slug": "hotelplanner-hotels",
       "headline": "Group hotel rates: how the bidding works",
@@ -479,18 +299,6 @@
       "filename": "pin-20261230-15-hotelplanner-hotels.png",
       "code": "711039",
       "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "when": "2026-12-30T16:00:00+00:00",
-      "slug": "laterooms-hotel-deals",
-      "headline": "UK hotel rooms from £18 a night",
-      "subline": "England from £26, London from £34",
-      "description": "See the published lead-in hotel prices by area. Ad. Info only, not advice.",
-      "template": "numbered-steps",
-      "guid": "pin-20261230-16-laterooms-hotel-deals",
-      "filename": "pin-20261230-16-laterooms-hotel-deals.png",
-      "code": "711040",
-      "pubDate": "Wed, 30 Dec 2026 16:00:00 +0000"
     },
     {
       "when": "2026-12-30T17:00:00+00:00",
@@ -563,6 +371,136 @@
       "filename": "pin-20261230-22-purple-parking-airport-parking.png",
       "code": "711046",
       "pubDate": "Wed, 30 Dec 2026 22:00:00 +0000"
+    }
+  ],
+  "retired": [
+    {
+      "guid": "pin-20261230-10-amazon-appliances",
+      "slug": "amazon-appliances",
+      "when": "2026-12-30T10:00:00+00:00",
+      "code": "711003",
+      "headline": "Appliance shopping: returns and guarantee in one place",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-11-backpackers-com-hostels",
+      "slug": "backpackers-com-hostels",
+      "when": "2026-12-30T11:00:00+00:00",
+      "code": "711004",
+      "headline": "Hostel stays: compare before you book",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-15-amazon-computers",
+      "slug": "amazon-computers",
+      "when": "2026-12-30T15:00:00+00:00",
+      "code": "711008",
+      "headline": "Amazon computers: new or Renewed, what you get",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-17-amazon-floorcare",
+      "slug": "amazon-floorcare",
+      "when": "2026-12-30T17:00:00+00:00",
+      "code": "711010",
+      "headline": "Buying a vacuum: when paperwork is required",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-18-amazon-furniture",
+      "slug": "amazon-furniture",
+      "when": "2026-12-30T18:00:00+00:00",
+      "code": "711011",
+      "headline": "Buying furniture: delivery and returns checked",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-19-amazon-gaming-and-accessories",
+      "slug": "amazon-gaming-and-accessories",
+      "when": "2026-12-30T19:00:00+00:00",
+      "code": "711012",
+      "headline": "Amazon gaming: consoles, games and what is included",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-20-amazon-groceries",
+      "slug": "amazon-groceries",
+      "when": "2026-12-30T20:00:00+00:00",
+      "code": "711013",
+      "headline": "Same-day groceries: who supplies the order",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-21-amazon-health-and-beauty",
+      "slug": "amazon-health-and-beauty",
+      "when": "2026-12-30T21:00:00+00:00",
+      "code": "711014",
+      "headline": "Amazon beauty: returns and seller checks",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-22-amazon-mens-fashion",
+      "slug": "amazon-mens-fashion",
+      "when": "2026-12-30T22:00:00+00:00",
+      "code": "711015",
+      "headline": "Amazon menswear: returns, labels and sellers",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-07-admiral-car-insurance-review",
+      "slug": "admiral-car-insurance-review",
+      "when": "2026-12-30T07:00:00+00:00",
+      "code": "711000",
+      "headline": "Car insurance renewal up? See the cover before you stay",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-08-coverwise-travel-insurance",
+      "slug": "coverwise-travel-insurance",
+      "when": "2026-12-30T08:00:00+00:00",
+      "code": "711032",
+      "headline": "£20,000,000 medical cover on all five levels",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-09-game-over-bean-bags",
+      "slug": "game-over-bean-bags",
+      "when": "2026-12-30T09:00:00+00:00",
+      "code": "711033",
+      "headline": "Classic gaming chair at £74.99",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-12-gusto-camp-campsites-and-resorts",
+      "slug": "gusto-camp-campsites-and-resorts",
+      "when": "2026-12-30T12:00:00+00:00",
+      "code": "711036",
+      "headline": "Italy and Austria campsite stays",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-13-hostelling-international-hostels",
+      "slug": "hostelling-international-hostels",
+      "when": "2026-12-30T13:00:00+00:00",
+      "code": "711037",
+      "headline": "Youth hostels: who runs the HI network",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-14-hostelworld-hostels",
+      "slug": "hostelworld-hostels",
+      "when": "2026-12-30T14:00:00+00:00",
+      "code": "711038",
+      "headline": "Hostel booking: reviews from real stays",
+      "reason": "duplicate or backdated 30 Dec pin"
+    },
+    {
+      "guid": "pin-20261230-16-laterooms-hotel-deals",
+      "slug": "laterooms-hotel-deals",
+      "when": "2026-12-30T16:00:00+00:00",
+      "code": "711040",
+      "headline": "UK hotel rooms from £18 a night",
+      "reason": "duplicate or backdated 30 Dec pin"
     }
   ]
 }
