@@ -1427,7 +1427,7 @@ CASH_ISA_TAX_CALC = r"""<section class="isac" id="isac-calc" aria-labelledby="is
 <option value="nationwide-2y">Nationwide 2-Year Fixed Cash ISA (4.85% fixed)</option>
 <option value="nationwide-5y">Nationwide 5-Year Fixed Cash ISA (5.00% fixed)</option>
 <option value="leeds-1y">Leeds BS 1-Year Fixed Cash ISA Issue 244 (4.70% fixed)</option>
-<option value="leeds-2y">Leeds BS 2-Year Fixed Cash ISA Issue 232 (4.86% fixed)</option>
+<option value="leeds-2y">Leeds BS 2-Year Fixed Cash ISA Issue 233 (4.75% fixed)</option>
 <option value="t212">Trading 212 Cash ISA (3.85% variable tracker, BoE minus 0.15%)</option>
 </select>
 </label>
@@ -1464,7 +1464,7 @@ var PRESETS={
   'nationwide-2y':[4.85,4.85],
   'nationwide-5y':[5.00,5.00],
   'leeds-1y':[4.70,4.70],
-  'leeds-2y':[4.86,4.86],
+  'leeds-2y':[4.75,4.75],
   't212':[3.85,3.85]
 };
 var BANDS={

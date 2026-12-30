@@ -102,8 +102,8 @@
       "provider": "Leeds Building Society 2 Year Fixed Cash ISA",
       "url": "https://www.leedsbuildingsociety.co.uk/savings/cash-isas/2-year-fixed-rate-cash-isa/",
       "expected_patterns": [
-        "4.86%",
-        "Issue 232"
+        "4.75%",
+        "Issue 233"
       ],
       "forbidden_patterns": [
         "Product Not Found"
