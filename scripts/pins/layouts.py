@@ -133,13 +133,6 @@ def render(page: dict, headline: str, template: str, dest: str) -> None:
     y = _draw_wrapped(draw, page.get("pin_subline") or "", body, muted, 48, y + 16, 904, 8, 3)
     detail = _font("Inter-Regular.ttf", 26)
     y = _draw_wrapped(draw, page.get("pin_description") or "", detail, muted, 48, y + 18, 904, 8, 4)
-    # Fill the lower panel so the pin does not end in a blank band.
-    chip = _font("Inter-SemiBold.ttf", 24)
-    chip_y = min(max(y + 28, 1188), 1248)
-    draw.rounded_rectangle((48, chip_y, 470, chip_y + 64), 12, fill=BRAND if not dark_lower else PAPER)
-    draw.rounded_rectangle((530, chip_y, 952, chip_y + 64), 12, outline=BRAND, width=3)
-    draw.text((68, chip_y + 16), label[:28], font=chip, fill=PAPER if not dark_lower else INK)
-    draw.text((550, chip_y + 16), stat[:18], font=chip, fill=BRAND if not dark_lower else PAPER)
 
     draw.rectangle((0, 1328, W, 1424), fill=BRAND)
     cta = _font("Inter-Bold.ttf", 36)

@@ -1,9 +1,11 @@
 # Pin photo credits
 
-All photos are from Unsplash and used under the Unsplash License.
+Most photos are from Unsplash and used under the Unsplash License.
+`train-1.jpg` is from Pexels and used under the Pexels License.
 Commercial use is allowed. Attribution is not required.
 
-Licence: https://unsplash.com/license
+Unsplash Licence: https://unsplash.com/license
+Pexels Licence: https://www.pexels.com/license/
 
 - `car-1.jpg` and related copies: https://unsplash.com/photos/1449965408869-eaa3f722e40d  
   Source image: https://images.unsplash.com/photo-1449965408869-eaa3f722e40d
@@ -221,9 +223,9 @@ Licence: https://unsplash.com/license
 - `boat-1.jpg` and related copies: https://unsplash.com/photos/1500514966906-fe245eea9344  
   Source image: https://images.unsplash.com/photo-1500514966906-fe245eea9344
   Licence: Unsplash License, https://unsplash.com/license
-- `train-1.jpg` and related copies: https://unsplash.com/photos/1474487548417-781cb71495f3  
-  Source image: https://images.unsplash.com/photo-1474487548417-781cb71495f3
-  Licence: Unsplash License, https://unsplash.com/license
+- `train-1.jpg`: https://www.pexels.com/photo/black-and-red-train-on-rail-tracks-during-daytime-2790396/  
+  Source image: https://images.pexels.com/photos/2790396/pexels-photo-2790396.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
 - `train-2.jpg` and related copies: https://unsplash.com/photos/1532105956626-9569c03602f6  
   Source image: https://images.unsplash.com/photo-1532105956626-9569c03602f6
   Licence: Unsplash License, https://unsplash.com/license
