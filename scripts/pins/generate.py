@@ -326,6 +326,45 @@ def item_pubdate(item_xml: str) -> datetime:
     return parsedate_to_datetime(match.group(1))
 
 
+def item_pubdate_text(item_xml: str) -> str:
+    match = re.search(r"<pubDate>(.*?)</pubDate>", item_xml)
+    return match.group(1) if match else ""
+
+
+def item_link(item_xml: str) -> str:
+    match = re.search(r"<link>(.*?)</link>", item_xml)
+    return match.group(1) if match else ""
+
+
+def item_enclosure_filename(item_xml: str) -> str:
+    match = re.search(r'<enclosure url="[^"]+/pins/([^"]+)"', item_xml)
+    return match.group(1) if match else ""
+
+
+def existing_pin_items() -> dict[tuple[str, str], str]:
+    """Map (pubDate, link) to the feed item already published for that slot."""
+    found = {}
+    for item in existing_feed_items():
+        if item_guid(item) in KEEP_EXISTING_GUIDS:
+            continue
+        found[(item_pubdate_text(item), item_link(item))] = item
+    return found
+
+
+def pin_for_feed(pin: dict, prior: str | None) -> dict:
+    """Keep a published GUID and image URL so a rewrite does not look like a new pin."""
+    if not prior:
+        return pin
+    updated = dict(pin)
+    guid = item_guid(prior)
+    filename = item_enclosure_filename(prior)
+    if guid:
+        updated["guid"] = guid
+    if filename and os.path.isfile(os.path.join(PINS, filename)):
+        updated["filename"] = filename
+    return updated
+
+
 def render_item(pin: dict) -> str:
     length = os.path.getsize(os.path.join(PINS, pin["filename"]))
     url = f"{SITE}/pins/{pin['filename']}"
@@ -352,13 +391,16 @@ def write_feed(schedule: dict) -> None:
             kept.append(item)
     generated = []
     retired = retired_guid_set(schedule)
+    prior_items = existing_pin_items()
     for pin in schedule.get("pins", []):
         if pin.get("guid") in retired:
             continue
         when = datetime.fromisoformat(pin["when"])
         if when < cutoff:
             continue
-        generated.append(render_item(pin))
+        link = f"{page_url(pin['slug'])}?{pin['code']}"
+        prior = prior_items.get((pin["pubDate"], link))
+        generated.append(render_item(pin_for_feed(pin, prior)))
     items = kept + generated
     items.sort(key=item_pubdate, reverse=True)
     body = "\n".join(items)
