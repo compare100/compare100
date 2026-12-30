@@ -137,14 +137,17 @@ for it in ch.findall('item'):
 # feed, llms.txt, the search index and the verified figures index in one move.
 #
 # Do NOT simply delete the entry from src/rewritten/ - that only reverts the page
-# to the original WordPress copy, which still carries the brand. And do NOT add a
-# 301 to a category hub: the URL has to stop resolving. worker/index.js answers
-# all four with 410 Gone so Google and Bing drop them rather than keep retrying.
+# to the original WordPress copy, which still carries the brand. The cash ISA,
+# Club Lloyds and mortgage URLs stay 410. On 30 December 2026 Andy asked that
+# /lloyds-bank-personal-loan/ 301 to /uk-personal-loan-calculator/ instead.
+# The page content itself stays unpublished.
 _TRADEMARK_REMOVED = {
     'lloyds-bank-cash-isa',
     'lloyds-bank-club-lloyds-account',
     'lloyds-bank-mortgage-deals',
     'lloyds-bank-personal-loan',
+    # Scottish Widows is a Lloyds Banking Group brand. Same notice, same 410.
+    'scottish-widows-pension',
 }
 
 # Withdrawn 6 December 2026 on Andy's instruction, and handled the OPPOSITE way to
@@ -174,6 +177,26 @@ posts[:] = [_p for _p in posts if _p['slug'] not in REMOVED]
 pages[:] = [_p for _p in pages if _p['slug'] not in REMOVED]
 _gone = _before - (len(posts) + len(pages))
 print(f'removed {_gone} page(s) suppressed by name: {", ".join(sorted(REMOVED))}')
+
+# Reversible noindex list. One slug per line. Pages stay published; they are
+# marked noindex,follow and left out of sitemap.xml. See src/NOINDEX_SLUGS.
+NOINDEX_SLUGS = set()
+_noindex_path = os.path.join(HERE, 'NOINDEX_SLUGS')
+if os.path.isfile(_noindex_path):
+    for _line in open(_noindex_path, encoding='utf-8'):
+        _s = _line.strip()
+        if _s and not _s.startswith('#'):
+            NOINDEX_SLUGS.add(_s)
+# Allowlisted earners must stay indexable even if a later edit adds them here.
+_NOINDEX_NEVER = {
+    'uk-personal-loan-calculator',
+    'aldermore-savings-account',
+    'cynergy-bank-savings-account',
+    'national-rail-train-tickets',
+}
+NOINDEX_SLUGS -= _NOINDEX_NEVER
+NOINDEX_SLUGS -= REMOVED
+print(f'noindex {len(NOINDEX_SLUGS)} slug(s) from NOINDEX_SLUGS')
 
 # top-level category icons live inside the /compare-uk-*-deals/ pages (first 150x150 image)
 DEALS_MAP = {'compare-uk-insurance-deals': 'insurance', 'compare-uk-money-deals': 'money',
@@ -241,6 +264,20 @@ for _p in posts + pages:
             _ll_hits += 1
 if _ll_hits:
     print(f'scrub   brand removed from {_ll_hits} source field(s) on sibling pages')
+
+# Drop internal links to the withdrawn Scottish Widows page. The related-card
+# grid is built from bycat after REMOVED, so this only has to catch body copy.
+_SW_LINK = re.compile(
+    r'<a[^>]*href="[^"]*scottish-widows-pension/?"[^>]*>.*?</a>', re.I | re.S)
+_sw_hits = 0
+for _p in posts + pages:
+    for _f in ('content', 'excerpt'):
+        _v = _p.get(_f)
+        if isinstance(_v, str) and 'scottish-widows-pension' in _v:
+            _p[_f] = _SW_LINK.sub('', _v)
+            _sw_hits += 1
+if _sw_hits:
+    print(f'scrub   Scottish Widows links removed from {_sw_hits} source field(s)')
 
 # ---- affiliate link overrides -------------------------------------------
 # Paste your network deeplinks into the 'your_affiliate_url' column of
@@ -4259,6 +4296,48 @@ if os.path.isdir(OUT):
 os.makedirs(OUT, exist_ok=True)
 urls, sizes = [], []
 
+# CNBI earning pages that need inbound links from other earning pages.
+# Body copy is left alone; this only adds a small related-comparisons block.
+RELATED_EARNING = {
+    'amazon-computers': ('amazon-smart-things', 'amazon-gaming-and-accessories'),
+    'amazon-health-and-beauty': ('amazon-smart-things', 'amazon-fitness-wearables'),
+    'amazon-smart-things': ('amazon-health-and-beauty', 'amazon-fitness-wearables'),
+    'amazon-fitness-wearables': ('amazon-smart-things', 'amazon-health-and-beauty'),
+    'amazon-mens-fashion': ('amazon-childrens-fashion', 'amazon-womens-fashion'),
+    'amazon-childrens-fashion': ('amazon-mens-fashion', 'amazon-womens-fashion'),
+    'amazon-womens-fashion': ('amazon-mens-fashion', 'amazon-childrens-fashion'),
+    'amazon-gaming-and-accessories': ('amazon-computers', 'game-over-bean-bags'),
+    'game-over-bean-bags': ('amazon-gaming-and-accessories',),
+    'gusto-camp-campsites-and-resorts': ('hostelling-international-hostels', 'laterooms-hotel-deals'),
+    'hostelling-international-hostels': ('gusto-camp-campsites-and-resorts',),
+    'laterooms-hotel-deals': ('gusto-camp-campsites-and-resorts', 'secret-flight-club-cheap-flights'),
+    'secret-flight-club-cheap-flights': ('laterooms-hotel-deals', 'hostelling-international-hostels'),
+    'carphone-warehouse-phones': ('carphone-warehouse-new-phone-contract-deals',),
+    'carphone-warehouse-sim-only': ('carphone-warehouse-new-phone-contract-deals',),
+    'carphone-warehouse-new-phone-contract-deals': (
+        'carphone-warehouse-phones', 'carphone-warehouse-sim-only'),
+    'park-and-go-airport-parking': ('purple-parking-airport-parking',),
+    'purple-parking-airport-parking': ('park-and-go-airport-parking',),
+    'online-car-parts-uk-vehicle-parts': ('buy-car-parts-vehicle-parts', 'autodoc-vehicle-parts'),
+    'buy-car-parts-vehicle-parts': ('online-car-parts-uk-vehicle-parts', 'autodoc-vehicle-parts'),
+}
+_TITLE_BY_SLUG = {x['slug']: x['title'] for x in posts}
+
+def related_earning_html(slug):
+    targets = RELATED_EARNING.get(slug) or ()
+    links = []
+    for target in targets:
+        if target in REMOVED or target in NOINDEX_SLUGS:
+            continue
+        title = _TITLE_BY_SLUG.get(target)
+        if not title:
+            continue
+        links.append(f'<a href="/{target}/">{esc(title)}</a>')
+    if not links:
+        return ''
+    return ('<div class="related"><h2>Related comparisons</h2><div class="grid">'
+            + ''.join(links) + '</div></div>')
+
 # ---- posts
 for p in posts:
     pc = primary_cat(p)
@@ -4365,6 +4444,7 @@ for p in posts:
                      'natwest-personal-loan', 'tesco-bank-personal-loan') and 'uk-personal-loan-calculator' in REWRITTEN:
         art += ('<p>See how your repayments change with the amount and term using our '
                 '<a href="/uk-personal-loan-calculator/">UK personal loan calculator</a>.</p>')
+    art += related_earning_html(p['slug'])
     if extra_faqs:
         schema["@graph"].append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(f["q"]),
@@ -4389,12 +4469,15 @@ for p in posts:
             + art + '</article>' + rel + '</main>'
             + f'<aside>{offer}{sidebar(pc)[7:]}' + '</div>')
     _pub = p.get('status', 'publish') == 'publish'
+    _robots = ('noindex,follow' if p['slug'] in NOINDEX_SLUGS
+               else ('index,follow,max-image-preview:large' if _pub else 'noindex,nofollow'))
     n = write(f'/{p["slug"]}/', shell(p['seo_title'] or f'{p["title"]} | Compare100',
                                       p['seo_desc'] or f'Compare {p["title"]} with Compare100.',
                                       f'/{p["slug"]}/', main, schema,
-                                      robots='index,follow,max-image-preview:large' if _pub else 'noindex,nofollow',
+                                      robots=_robots,
                                       trim_title=(p['slug'] != 'uk-personal-loan-calculator')))
-    if _pub: urls.append((f'/{p["slug"]}/', p['modified']))
+    if _pub and p['slug'] not in NOINDEX_SLUGS:
+        urls.append((f'/{p["slug"]}/', p['modified']))
     sizes.append(n)
 
 # ------------------------------------------------------------------ hub guides

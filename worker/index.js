@@ -183,15 +183,21 @@ export default {
       "/lloyds-bank-cash-isa/",
       "/lloyds-bank-club-lloyds-account/",
       "/lloyds-bank-mortgage-deals/",
-      "/lloyds-bank-personal-loan/",
+      // /lloyds-bank-personal-loan/ is not 410. Andy, 30 December 2026:
+      // it 301s to /uk-personal-loan-calculator/ via _redirects.
+      "/scottish-widows-pension/",
       // the WordPress-era dated URLs that used to 301 into them
       "/2025/04/21/lloyds-bank-cash-isa/",
       "/2025/04/21/lloyds-bank-club-lloyds-account/",
       "/2025/04/21/lloyds-bank-mortgage-deals/",
-      "/2025/04/21/lloyds-bank-personal-loan/",
+      // leftover WordPress and unused category URLs with no live equivalent
+      "/wp-login.php",
+      "/wp-login.php/",
+      "/tag/multi-bike-insurance/feed/",
+      "/category/house/",
     ]);
     const gonePath = path.endsWith("/") ? path : path + "/";
-    if (GONE.has(gonePath)) {
+    if (GONE.has(path) || GONE.has(gonePath)) {
       return new Response(
         "<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">" +
         "<meta name=\"robots\" content=\"noindex, nofollow\">" +

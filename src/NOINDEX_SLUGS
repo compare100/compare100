@@ -1,0 +1,45 @@
+# Non-earning pages from the 30 December 2026 Search Console
+# "Crawled - currently not indexed" list.
+# These stay on the site. They are noindex,follow and omitted from sitemap.xml.
+# Delete a line to make that page indexable again.
+#
+# Not listed here:
+# - DIRECT_AFFILIATE_ALLOWLIST slugs
+# - pages whose built HTML already has a live affiliate link
+# - Bing keep-indexable URLs (clicks, or 20+ Bing impressions)
+edf-energy-electricity
+bigblu-broadband-satellite-internet
+logitech-g-gaming-and-accessories
+my-car-inspections
+dfds-ferry-tickets
+edf-energy-business-dual-fuel
+carvertical
+anglo-welsh-uk-boating-holidays
+the-battery-guys-vehicle-parts
+motorway-sell-your-car
+ford-new-cars
+sainsburys-groceries
+google-store-smart-things
+mazuma-mobile-recycle-your-phone
+branded-beauty-luxe-beauty-deals
+talktalk-broadband
+scottish-power-business-dual-fuel
+vertbaudet-childrens-fashion
+the-aa-europa-bike-insurance-review
+three-new-phone-contract
+currys-smart-tech
+auto-trader-cars-for-sale
+jojo-maman-bebe-childrens-fashion
+british-gas-dual-fuel
+switched-on-insurance-phone-insurance
+john-lewis-smart-home
+mytyres
+vodafone-recycle-your-phone
+tesla-new-cars
+gap-kids-childrens-fashion
+bt-broadband
+burton-mens-fashion
+ebuyer-computers
+totalenergies-business-dual-fuel
+vodafone-business-mobiles
+we-buy-any-car-sell-your-car

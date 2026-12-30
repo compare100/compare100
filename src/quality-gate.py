@@ -74,6 +74,7 @@ BLOCKED_SLUGS = {
     'lloyds-bank-club-lloyds-account',
     'lloyds-bank-mortgage-deals',
     'lloyds-bank-personal-loan',
+    'scottish-widows-pension',
 }
 BLOCKED_TERMS = ('lloyds bank', 'lloydsbank.com')
 
