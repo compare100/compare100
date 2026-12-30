@@ -3983,10 +3983,22 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
             _ald_answer = ''
             if p.get('slug') == 'aldermore-savings-account' and (p.get('answer') or '').strip():
                 _ald_answer = f'<div class="answer">{p["answer"].strip()}</div>'
+            # National Rail sells no tickets. The Trainline box uses the exact
+            # Partnerize URL stored as learn_more_url on the Trainline export.
+            _trainline_box = ''
+            if p.get('slug') == 'national-rail-train-tickets':
+                _trainline_box = (
+                    '<div class="offer"><p><strong>Compare fares on Trainline</strong></p>'
+                    '<p>National Rail plans the journey and publishes the fare rules. '
+                    'It does not sell the ticket. Trainline is a licensed retailer: '
+                    'check the fare, any split tickets and the booking fee before you pay.</p>'
+                    '<a class="btn" href="https://prf.hn/click/camref:1011l5gMiz/creativeref:1101l91392" '
+                    'rel="sponsored nofollow noopener" target="_blank" '
+                    'data-partner="trainline-train-tickets">Compare fares on Trainline</a></div>')
             body = (f'<h1>{esc(p["title"])}</h1>'
                     + _meta
                     + _ald_answer
-                    + disclosure_for(p) + render_alt_jump(p['slug']) + intro_with_alt(p)
+                    + disclosure_for(p) + _trainline_box + render_alt_jump(p['slug']) + intro_with_alt(p)
                     # FAQs sit BEFORE the verdict so the page closes on the verdict and
                     # its button. Questions are supporting detail; the verdict is the
                     # closing argument, and it should be the last thing read.
