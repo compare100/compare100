@@ -1,0 +1,277 @@
+{
+  "updated": "2026-12-28",
+  "rule": "Only promote slugs where the headline brand/primary CTA itself is a live commission-paying affiliate link (Awin, Webgains/ikhnaie, Partnerize, Optimise, TradeTracker, CJ, Amazon).",
+  "count": 54,
+  "slugs": {
+    "admiral-car-insurance-review": {
+      "title": "Admiral Car Insurance",
+      "network": "Partnerize",
+      "url_prefix": "https://prf.hn/l/aWmk93a/"
+    },
+    "admiral-home-insurance-review": {
+      "title": "Admiral Insurance Home Insurance",
+      "network": "Partnerize",
+      "url_prefix": "https://prf.hn/l/BJGA2ko/"
+    },
+    "aldermore-savings-account": {
+      "title": "Aldermore Savings Account",
+      "network": "Optimise",
+      "url_prefix": "https://clk.omgt1.com/?WID=47944&PID=56624&AID=515880&CRID=315711"
+    },
+    "amazon-appliances": {
+      "title": "Amazon Appliances",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0faEbe4H"
+    },
+    "amazon-childrens-fashion": {
+      "title": "Amazon Children's Fashion",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0bz6wCES"
+    },
+    "amazon-computers": {
+      "title": "Amazon Computers",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B08y4UQSQ"
+    },
+    "amazon-fitness-wearables": {
+      "title": "Amazon Fitness &amp; Wearables",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0dabf0Y1"
+    },
+    "amazon-floorcare": {
+      "title": "Amazon Floorcare",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0038RxlN"
+    },
+    "amazon-furniture": {
+      "title": "Amazon Furniture",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0gpVNAjb"
+    },
+    "amazon-gaming-and-accessories": {
+      "title": "Amazon Gaming and Accessories",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0adwcIYd"
+    },
+    "amazon-groceries": {
+      "title": "Amazon Groceries",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0deYDY6c"
+    },
+    "amazon-health-and-beauty": {
+      "title": "Amazon Health and Beauty",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0g2qvjLf"
+    },
+    "amazon-mens-fashion": {
+      "title": "Amazon Men's Fashion",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0hTpz2qq"
+    },
+    "amazon-smart-things": {
+      "title": "Amazon Smart Things",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0eYbLKMD"
+    },
+    "amazon-televisions": {
+      "title": "Amazon Televisions",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B0ePTunyK"
+    },
+    "amazon-womens-fashion": {
+      "title": "Amazon Women's Fashion",
+      "network": "Amazon",
+      "url_prefix": "https://link.amazon/B00i6f4YG"
+    },
+    "autodoc-vehicle-parts": {
+      "title": "AutoDoc Vehicle Parts",
+      "network": "Webgains",
+      "url_prefix": "https://assets.ikhnaie.link/click.html?wglinkid=5509178&wgcampaignid=1"
+    },
+    "backpackers-com-hostels": {
+      "title": "Backpackers.com Hostels",
+      "network": "TradeTracker",
+      "url_prefix": "https://www.cateredskichalets.com/all-inclusive-cateredchalet/?tt=1992"
+    },
+    "breeze-esim-review": {
+      "title": "breeze eSIM Review: Travel Data Plans You Can Set Up in Minutes",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3668466&v=84567&q=493251&r"
+    },
+    "brittany-ferries-ferry-tickets": {
+      "title": "Brittany Ferries Ferry Tickets \u2013 UK to France &amp; Spain",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/awclick.php?mid=15329&id=1384599"
+    },
+    "buy-car-parts-vehicle-parts": {
+      "title": "Buy Car Parts Vehicle Parts",
+      "network": "Webgains",
+      "url_prefix": "https://assets.ikhnaie.link/click.html?wglinkid=5514058&wgcampaignid=1"
+    },
+    "carphone-warehouse-new-phone-contract-deals": {
+      "title": "Carphone Warehouse New Phone Contract Deals",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3590051&v=2264&q=485637&r="
+    },
+    "carphone-warehouse-phones": {
+      "title": "Carphone Warehouse Phones: Compare Handset Deals and Save",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=4032071&v=2264&q=528999&r="
+    },
+    "carphone-warehouse-sim-only": {
+      "title": "Carphone Warehouse SIM Only Deals: Compare Plans and Save",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3590051&v=2264&q=485637&r="
+    },
+    "category/insurance/uk-travel-insurance-providers": {
+      "title": "UK Travel Insurance Providers Comparison Hub",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?awinmid=3622"
+    },
+    "catered-ski-chalets-hostels": {
+      "title": "Catered Ski Chalets Hostels",
+      "network": "TradeTracker",
+      "url_prefix": "https://www.cateredskichalets.com/all-inclusive-cateredchalet/?tt=1992"
+    },
+    "compare-uk-mobile-deals": {
+      "title": "Mobiles",
+      "network": "TradeTracker",
+      "url_prefix": "https://www.1pmobile.com/sims/?tt=31428_2324345_119031_&r="
+    },
+    "compare-uk-travel-deals": {
+      "title": "Travel",
+      "network": "Optimise",
+      "url_prefix": "https://clk.omgt3.com/?PID=54873&#038;AID=515880"
+    },
+    "coverwise-travel-insurance": {
+      "title": "Coverwise Travel Insurance \u2013 Cheap Cover with 24/7 Medical Assistance",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=262777&v=3622&q=125415&r=1"
+    },
+    "cynergy-bank-savings-account": {
+      "title": "Cynergy Bank Savings Account",
+      "network": "Optimise",
+      "url_prefix": "https://clk.omgt1.com/?WID=47944&PID=56624&AID=515880&CRID=315711"
+    },
+    "game-over-bean-bags": {
+      "title": "Game Over Bean Bags \u2013 Gaming Seating for Comfort &amp; Support",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3242771&v=37282&q=447932&r"
+    },
+    "gusto-camp-campsites-and-resorts": {
+      "title": "Gusto Camp Campsites and Resorts",
+      "network": "TradeTracker",
+      "url_prefix": "https://deals.gustocamp.co.uk/c?c=1335&m=2429604&a=119031&r=&u="
+    },
+    "hey-broadband": {
+      "title": "Hey Broadband",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3862115&v=51115&q=512156&r"
+    },
+    "home-emergency-assist-plumbing-insurance": {
+      "title": "Home Emergency Assist Plumbing Insurance",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3179404&v=31950&q=441083&r"
+    },
+    "hostelling-international-hostels": {
+      "title": "Hostelling International Hostels",
+      "network": "TradeTracker",
+      "url_prefix": "https://www.cateredskichalets.com/all-inclusive-cateredchalet/?tt=1992"
+    },
+    "hostelworld-hostels": {
+      "title": "Hostelworld Hostels",
+      "network": "TradeTracker",
+      "url_prefix": "https://www.cateredskichalets.com/all-inclusive-cateredchalet/?tt=1992"
+    },
+    "hotelplanner-hotels": {
+      "title": "HotelPlanner Hotels",
+      "network": "Webgains",
+      "url_prefix": "https://assets.ikhnaie.link/click.html?wglinkid=4680888&wgcampaignid=1"
+    },
+    "laterooms-hotel-deals": {
+      "title": "LateRooms.com \u2013 Last-Minute Hotel Deals",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3568633&v=74386&q=483185&r"
+    },
+    "lg-uk-televisions": {
+      "title": "LG UK Televisions",
+      "network": "Partnerize",
+      "url_prefix": "https://lgelec.prf.hn/click/camref:1011l5haSW/creativeref:11"
+    },
+    "luxury-escapes-exclusive-hotel-deals": {
+      "title": "Luxury Escapes \u2013 Exclusive Hotel Deals",
+      "network": "Optimise",
+      "url_prefix": "https://clk.omgt6.com/?PID=55916&AID=515880"
+    },
+    "mymoneycomparison-breakdown-insurance-review": {
+      "title": "MyMoneyComparison.com Breakdown Insurance",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3147858&v=22605&q=408848&r"
+    },
+    "online-car-parts-uk-vehicle-parts": {
+      "title": "Online Car Parts UK Vehicle Parts",
+      "network": "Webgains",
+      "url_prefix": "https://assets.ikhnaie.link/click.html?wglinkid=5523008&wgcampaignid=1"
+    },
+    "park-and-go-airport-parking": {
+      "title": "Park and Go Airport Parking",
+      "network": "Webgains",
+      "url_prefix": "https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=12"
+    },
+    "purple-parking-airport-parking": {
+      "title": "Purple Parking Airport Parking \u2013 Compare Park &amp; Ride vs Meet and Greet",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r"
+    },
+    "saga-travel-insurance-review": {
+      "title": "Saga Travel Insurance Review",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?awinmid=23958&amp;awinaffid=1384599"
+    },
+    "samboat-boat-rental": {
+      "title": "SamBoat Boat Rental: Hire a Yacht, Catamaran or Motorboat Worldwide",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3209902&v=32677&q=444285&r"
+    },
+    "secret-flight-club-cheap-flights": {
+      "title": "Secret Flight Club Cheap Flights",
+      "network": "Webgains",
+      "url_prefix": "https://assets.ikhnaie.link/click.html?wglinkid=4151711&wgcampaignid=1"
+    },
+    "smart-cover-plumbing-insurance": {
+      "title": "Smart Cover Plumbing Insurance",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3049408&v=25007&q=428988&r"
+    },
+    "st-christophers-inns-hostels": {
+      "title": "St Christopher\u2019s Inns Hostels",
+      "network": "TradeTracker",
+      "url_prefix": "https://www.cateredskichalets.com/all-inclusive-cateredchalet/?tt=1992"
+    },
+    "trainline-train-tickets": {
+      "title": "Trainline Train Tickets",
+      "network": "Partnerize",
+      "url_prefix": "https://prf.hn/click/camref:1011l5gMiz/creativeref:1011l82167"
+    },
+    "trip-com-global-hotel-deals": {
+      "title": "Trip.com \u2013 Global Hotel Deals",
+      "network": "Optimise",
+      "url_prefix": "https://clk.omgt6.com/?PID=54862&AID=515880"
+    },
+    "tyres-net": {
+      "title": "Tyres.Net",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/cread.php?s=3743866&v=12715&q=501196&r"
+    },
+    "uk-personal-loan-calculator": {
+      "title": "UK Personal Loan Rate-Tier & Repayment Calculator",
+      "network": "Awin",
+      "url_prefix": "https://www.awin1.com/awclick.php?mid=18915&id=1384599"
+    },
+    "voyager-travel-insurance-review": {
+      "title": "Voyager Travel Insurance",
+      "network": "CJ",
+      "url_prefix": "https://www.jdoqocy.com/lb77qgpmgo3545858AD9357D8965C"
+    }
+  }
+}

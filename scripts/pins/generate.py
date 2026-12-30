@@ -1,0 +1,478 @@
+#!/usr/bin/env python3
+"""Generate hourly Pinterest pins and keep the RSS feed current.
+
+One pin per hour from 07:00 to 22:00 Europe/London. Pages rotate through the
+direct-affiliate allowlist. A page does not repeat within 48 hours, and the
+same template plus headline does not repeat for a page within 14 days.
+
+Stdlib plus Pillow. The daily GitHub Action installs Pillow, runs this, rebuilds
+the site and pushes. The Worker hides items whose pubDate is still in the future.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from xml.sax.saxutils import escape
+from xml.etree import ElementTree as ET
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, HERE)
+
+from layouts import TEMPLATES, render  # noqa: E402
+from pages import load_pages  # noqa: E402
+
+LONDON = ZoneInfo("Europe/London")
+HOURS = list(range(7, 23))  # 07:00 through 22:00 inclusive
+FEED = os.path.join(ROOT, "src", "static", "pinterest.xml")
+PINS = os.path.join(ROOT, "src", "static", "pins")
+SCHEDULE = os.path.join(ROOT, "src", "pin-schedule.json")
+CODES = os.path.join(ROOT, "src", "pin-codes.json")
+SITE = "https://compare100.com"
+CODE_START = 711000
+CODE_END = 719999
+KEEP_EXISTING_GUIDS = {
+    "coverwise-travel-insurance-2027-01-02-v2",
+    "admiral-car-insurance-2026-12-26-v2",
+    "admiral-car-insurance-review",
+    "aldermore-savings-account",
+}
+
+KNOCK = re.compile(
+    r"\b(worst|scam|avoid|terrible|awful|rip[- ]?off|don't trust|do not trust)\b",
+    re.I,
+)
+
+
+def london_now() -> datetime:
+    return datetime.now(LONDON)
+
+
+def parse_day(value: str | None) -> datetime:
+    if not value:
+        now = london_now()
+        return datetime(now.year, now.month, now.day, tzinfo=LONDON)
+    year, month, day = (int(p) for p in value.split("-"))
+    return datetime(year, month, day, tzinfo=LONDON)
+
+
+def load_json(path: str, default):
+    if not os.path.isfile(path):
+        return default
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def save_json(path: str, data) -> None:
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+
+
+def rfc822(dt: datetime) -> str:
+    utc = dt.astimezone(timezone.utc)
+    return utc.strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+
+def page_url(slug: str) -> str:
+    return f"{SITE}/{slug}/"
+
+
+def brand_tokens(page: dict) -> list[str]:
+    raw = f"{page['slug']} {page['title']} {page['topic']}"
+    tokens = re.findall(r"[A-Za-z][A-Za-z0-9+&.']{2,}", raw)
+    stop = {
+        "the", "and", "for", "with", "from", "your", "uk", "review", "compare",
+        "deals", "account", "insurance", "travel", "hotel", "hotels", "hostels",
+        "savings", "personal", "loan", "calculator", "providers", "comparison",
+        "hub", "cheap", "cover", "tickets", "parts", "vehicle", "airport",
+        "parking", "phones", "phone", "broadband", "fashion", "amazon",
+    }
+    out = []
+    for tok in tokens:
+        if tok.lower() in stop:
+            continue
+        if tok[0].isupper() or tok.isupper():
+            out.append(tok)
+    return out
+
+
+def mentions_brand_with_price(text: str, page: dict) -> bool:
+    has_price = bool(re.search(r"£\s?\d|\d+(?:\.\d+)?\s?%", text))
+    if not has_price:
+        return False
+    lower = text.lower()
+    for tok in brand_tokens(page):
+        if tok.lower() in lower:
+            return True
+    return False
+
+
+def lead_figure(page: dict) -> str:
+    slug = page.get("slug") or ""
+    if page.get("pct") and (
+        slug.endswith("savings-account") or slug.endswith("loan-calculator")
+    ):
+        return page["pct"][0]
+    if page.get("money"):
+        return page["money"][0]
+    if page.get("pct"):
+        return page["pct"][0]
+    return ""
+
+
+def headline_candidates(page: dict) -> list[str]:
+    money = page.get("money") or []
+    pct = page.get("pct") or []
+    checked = page.get("checked") or ""
+    topic = page.get("title") or page.get("topic") or page["slug"]
+    topic = re.sub(r"\s+", " ", topic).strip()
+    topic = re.split(r"[:–—-]", topic, maxsplit=1)[0].strip()
+    topic_short = topic
+    if len(topic_short) > 42:
+        topic_short = topic_short[:42].rsplit(" ", 1)[0]
+    lead = lead_figure(page)
+    lead_m = money[0] if money else ""
+    lead_p = pct[0] if pct else ""
+    second_m = money[1] if len(money) > 1 else ""
+    candidates = []
+    if lead:
+        candidates.extend(
+            [
+                f"See {lead} on one dated page before you decide",
+                f"Keep {lead} in view and check the rest of the figures",
+                f"What {lead} means for you, with the date it was checked",
+                f"Put {lead} next to the other figures on one page",
+                f"Read the {lead} figure before you choose",
+                f"Check {lead} first, then the rest of the page",
+            ]
+        )
+    if lead_p and lead_p != lead:
+        candidates.extend(
+            [
+                f"See {lead_p} beside the other dated figures",
+                f"Check {lead_p} before you lock anything in",
+            ]
+        )
+    if lead_m and second_m:
+        candidates.append(f"From {lead_m} to {second_m}: see the full ladder")
+    if checked:
+        candidates.append(f"Figures checked {checked}: read them before you choose")
+    candidates.extend(
+        [
+            f"See the dated figures for {topic_short}",
+            f"Check {topic_short} on one independent page",
+            f"Read {topic_short} with the figures side by side",
+        ]
+    )
+    cleaned = []
+    seen = set()
+    for text in candidates:
+        text = re.sub(r"\s+", " ", text).strip()
+        if not text or text in seen:
+            continue
+        if KNOCK.search(text):
+            continue
+        if mentions_brand_with_price(text, page):
+            continue
+        if text.endswith((" and", " The", " a", " the", " of")):
+            continue
+        seen.add(text)
+        cleaned.append(text)
+    if not cleaned:
+        cleaned = [f"See the dated figures on one page"]
+    return cleaned
+
+
+def description_for(page: dict, headline: str) -> str:
+    bits = [headline.rstrip(".") + "."]
+    if page.get("money"):
+        bits.append("Lead figure on the page: " + page["money"][0] + ".")
+    if page.get("pct"):
+        bits.append("Also listed: " + page["pct"][0] + ".")
+    if page.get("checked"):
+        bits.append("Checked " + page["checked"] + ".")
+    bits.append("Ad. Info only, not advice.")
+    text = " ".join(bits)
+    if mentions_brand_with_price(text, page):
+        # Drop the topic/brand and keep the figures.
+        text = " ".join(
+            [
+                headline.rstrip(".") + ".",
+                ("Checked " + page["checked"] + ".") if page.get("checked") else "",
+                "Ad. Info only, not advice.",
+            ]
+        ).replace("  ", " ")
+    return text.strip()
+
+
+def next_code(state: dict) -> int:
+    nxt = int(state.get("next") or CODE_START)
+    used = {int(v["code"]) for v in state.get("assigned", {}).values()}
+    while nxt in used:
+        nxt += 1
+    if nxt > CODE_END:
+        raise SystemExit("ERROR   pin tracking code block 711000-719999 is exhausted")
+    state["next"] = nxt + 1
+    return nxt
+
+
+def used_recently(schedule: dict, slug: str, when: datetime) -> bool:
+    for pin in schedule.get("pins", []):
+        if pin.get("slug") != slug:
+            continue
+        prev = datetime.fromisoformat(pin["when"])
+        if abs((when - prev).total_seconds()) < 48 * 3600:
+            return True
+    return False
+
+
+def combo_recent(schedule: dict, slug: str, template: str, headline: str, when: datetime) -> bool:
+    for pin in schedule.get("pins", []):
+        if pin.get("slug") != slug:
+            continue
+        if pin.get("template") != template or pin.get("headline") != headline:
+            continue
+        prev = datetime.fromisoformat(pin["when"])
+        if abs((when - prev).total_seconds()) < 14 * 24 * 3600:
+            return True
+    return False
+
+
+def category_of(slug: str) -> str:
+    if slug.startswith("amazon-") or "television" in slug or "bean-bag" in slug:
+        return "shopping"
+    if any(k in slug for k in ("travel", "hotel", "hostel", "ferry", "flight", "camp", "boat", "esim", "chalet")):
+        return "travel"
+    if any(k in slug for k in ("car", "tyre", "parts", "parking", "breakdown")):
+        return "car"
+    if any(k in slug for k in ("mobile", "phone", "sim", "broadband")):
+        return "mobile"
+    if any(k in slug for k in ("home", "plumbing", "emergency")):
+        return "home"
+    if any(k in slug for k in ("saving", "loan", "bank")):
+        return "savings"
+    return "other"
+
+
+def pick_page(pages: list[dict], schedule: dict, when: datetime, day_used: set[str]) -> dict:
+    last_used = {}
+    for pin in schedule.get("pins", []):
+        last_used[pin["slug"]] = datetime.fromisoformat(pin["when"])
+    used_cats = {category_of(slug) for slug in day_used}
+    eligible = []
+    for page in pages:
+        slug = page["slug"]
+        if slug in day_used:
+            continue
+        if used_recently(schedule, slug, when):
+            continue
+        eligible.append(page)
+    if not eligible:
+        # 54 pages and 16 a day leaves room; if history is tight, relax to
+        # "not used today" so the hour still gets a pin.
+        eligible = [p for p in pages if p["slug"] not in day_used]
+    if not eligible:
+        raise SystemExit("ERROR   no allowlisted page left for this hour")
+    unused_cat = [p for p in eligible if category_of(p["slug"]) not in used_cats]
+    pool = unused_cat or eligible
+    pool.sort(key=lambda p: (last_used.get(p["slug"], datetime(1970, 1, 1, tzinfo=LONDON)), p["slug"]))
+    return pool[0]
+
+
+def pick_creative(page: dict, schedule: dict, when: datetime, hour_index: int) -> tuple[str, str]:
+    headlines = headline_candidates(page)
+    figure_heads = [h for h in headlines if re.search(r"£|\d%", h)]
+    other_heads = [h for h in headlines if h not in figure_heads]
+    templates = list(TEMPLATES)
+    # Rotate the starting template and headline angle by hour so a day varies.
+    start = hour_index % len(templates)
+    ordered_templates = templates[start:] + templates[:start]
+    pool = figure_heads or other_heads
+    hstart = hour_index % len(pool)
+    ordered_heads = pool[hstart:] + pool[:hstart] + other_heads
+    for template in ordered_templates:
+        for headline in ordered_heads:
+            if not combo_recent(schedule, page["slug"], template, headline, when):
+                return template, headline
+    template = ordered_templates[0]
+    headline = ordered_heads[0]
+    return template, headline
+
+
+def existing_feed_items() -> list[str]:
+    if not os.path.isfile(FEED):
+        return []
+    xml = open(FEED, encoding="utf-8").read()
+    return re.findall(r"<item>.*?</item>", xml, re.S)
+
+
+def item_guid(item_xml: str) -> str:
+    match = re.search(r"<guid[^>]*>(.*?)</guid>", item_xml)
+    return match.group(1) if match else ""
+
+
+def item_pubdate(item_xml: str) -> datetime:
+    match = re.search(r"<pubDate>(.*?)</pubDate>", item_xml)
+    if not match:
+        return datetime(1970, 1, 1, tzinfo=timezone.utc)
+    return parsedate_to_datetime(match.group(1))
+
+
+def render_item(pin: dict) -> str:
+    length = os.path.getsize(os.path.join(PINS, pin["filename"]))
+    url = f"{SITE}/pins/{pin['filename']}"
+    link = f"{page_url(pin['slug'])}?{pin['code']}"
+    return (
+        "<item>\n"
+        f"<title>{escape(pin['headline'])}</title>\n"
+        f"<link>{escape(link)}</link>\n"
+        f"<description>{escape(pin['description'])}</description>\n"
+        f"<guid isPermaLink=\"false\">{escape(pin['guid'])}</guid>\n"
+        f"<pubDate>{pin['pubDate']}</pubDate>\n"
+        f"<enclosure url=\"{url}\" type=\"image/png\" length=\"{length}\"/>\n"
+        f"<media:content url=\"{url}\" medium=\"image\"/>\n"
+        "</item>"
+    )
+
+
+def write_feed(schedule: dict) -> None:
+    kept = []
+    cutoff = london_now() - timedelta(days=14)
+    for item in existing_feed_items():
+        guid = item_guid(item)
+        if guid in KEEP_EXISTING_GUIDS and item_pubdate(item) >= cutoff:
+            kept.append(item)
+    generated = []
+    for pin in schedule.get("pins", []):
+        when = datetime.fromisoformat(pin["when"])
+        if when < cutoff:
+            continue
+        generated.append(render_item(pin))
+    items = kept + generated
+    items.sort(key=item_pubdate, reverse=True)
+    body = "\n".join(items)
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n'
+        "<channel>\n"
+        "<title>Compare100.com</title>\n"
+        f"<link>{SITE}/</link>\n"
+        "<description>Independent UK price checks with dated figures.</description>\n"
+        f"{body}\n"
+        "</channel>\n"
+        "</rss>\n"
+    )
+    with open(FEED, "w", encoding="utf-8") as fh:
+        fh.write(xml)
+    ET.parse(FEED)
+
+
+def prune_schedule(schedule: dict) -> None:
+    cutoff = london_now() - timedelta(days=14)
+    kept = []
+    for pin in schedule.get("pins", []):
+        when = datetime.fromisoformat(pin["when"])
+        if when >= cutoff:
+            kept.append(pin)
+    schedule["pins"] = kept
+
+
+def day_already_done(schedule: dict, day: datetime) -> bool:
+    stamp = day.date().isoformat()
+    hours = {
+        datetime.fromisoformat(pin["when"]).astimezone(LONDON).hour
+        for pin in schedule.get("pins", [])
+        if datetime.fromisoformat(pin["when"]).astimezone(LONDON).date().isoformat() == stamp
+    }
+    return set(HOURS).issubset(hours)
+
+
+def generate_day(day: datetime, pages: list[dict], schedule: dict, codes: dict) -> list[dict]:
+    if day_already_done(schedule, day):
+        print(f"pins  {day.date().isoformat()} already has 16 pins")
+        return []
+    os.makedirs(PINS, exist_ok=True)
+    created = []
+    day_used = set()
+    for index, hour in enumerate(HOURS):
+        when = day.replace(hour=hour, minute=0, second=0, microsecond=0)
+        page = pick_page(pages, schedule, when, day_used)
+        template, headline = pick_creative(page, schedule, when, index)
+        code = next_code(codes)
+        guid = f"pin-{when.strftime('%Y%m%d-%H')}-{page['slug'].replace('/', '-')}"
+        filename = f"{guid}.png"
+        dest = os.path.join(PINS, filename)
+        render(page, headline, template, dest)
+        pin = {
+            "when": when.isoformat(),
+            "slug": page["slug"],
+            "headline": headline,
+            "description": description_for(page, headline),
+            "template": template,
+            "guid": guid,
+            "filename": filename,
+            "code": str(code),
+            "pubDate": rfc822(when),
+        }
+        schedule.setdefault("pins", []).append(pin)
+        codes.setdefault("assigned", {})[guid] = {
+            "code": str(code),
+            "slug": page["slug"],
+            "when": pin["when"],
+        }
+        day_used.add(page["slug"])
+        created.append(pin)
+        print(f"pins  {when.strftime('%Y-%m-%d %H:%M %Z')}  {page['slug']}  {headline}")
+    return created
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--date", help="London date YYYY-MM-DD (default: today)")
+    parser.add_argument("--tomorrow", action="store_true", help="Also generate the next London day")
+    parser.add_argument("--today", action="store_true", help="Generate today (default if no --date)")
+    args = parser.parse_args()
+
+    pages = load_pages()
+    schedule = load_json(SCHEDULE, {"pins": []})
+    codes = load_json(
+        CODES,
+        {
+            "block": {"start": CODE_START, "end": CODE_END},
+            "next": CODE_START,
+            "assigned": {},
+        },
+    )
+    prune_schedule(schedule)
+
+    days = []
+    if args.date:
+        days.append(parse_day(args.date))
+    else:
+        days.append(parse_day(None))
+    if args.tomorrow:
+        days.append(days[0] + timedelta(days=1))
+
+    created_any = False
+    for day in days:
+        created = generate_day(day, pages, schedule, codes)
+        created_any = created_any or bool(created)
+
+    write_feed(schedule)
+    save_json(SCHEDULE, schedule)
+    save_json(CODES, codes)
+    print("pins  feed written", FEED)
+    if not created_any:
+        print("pins  nothing new")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
