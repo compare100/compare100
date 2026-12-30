@@ -8,6 +8,8 @@ import os
 import re
 from html.parser import HTMLParser
 
+from hooks import HOOKS, hooks_for
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 ALLOWLIST = os.path.join(ROOT, "src", "pin-allowlist.json")
@@ -202,11 +204,20 @@ def page_record(slug: str, meta: dict, rewritten: dict) -> dict:
 
 def load_pages() -> list[dict]:
     rewritten = load_rewritten()
+    allow = load_allowlist()
+    missing = [slug for slug in allow if slug not in HOOKS]
+    extra = [slug for slug in HOOKS if slug not in allow]
+    if missing or extra:
+        raise SystemExit(
+            "ERROR   pin hooks must match the allowlist exactly: "
+            f"missing {missing} extra {extra}"
+        )
     pages = []
-    for slug, meta in load_allowlist().items():
+    for slug, meta in allow.items():
         rec = page_record(slug, meta, rewritten)
         if rec["lloyds"]:
             continue
+        rec["hooks"] = hooks_for(slug)
         pages.append(rec)
     if not pages:
         raise SystemExit("ERROR   no usable allowlisted pages")

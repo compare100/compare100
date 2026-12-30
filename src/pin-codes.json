@@ -3,7 +3,7 @@
     "start": 711000,
     "end": 719999
   },
-  "next": 711016,
+  "next": 711032,
   "assigned": {
     "pin-20261230-07-admiral-car-insurance-review": {
       "code": "711000",
@@ -84,6 +84,86 @@
       "code": "711015",
       "slug": "amazon-mens-fashion",
       "when": "2026-12-30T22:00:00+00:00"
+    },
+    "pin-20261231-07-amazon-smart-things": {
+      "code": "711016",
+      "slug": "amazon-smart-things",
+      "when": "2026-12-31T07:00:00+00:00"
+    },
+    "pin-20261231-08-autodoc-vehicle-parts": {
+      "code": "711017",
+      "slug": "autodoc-vehicle-parts",
+      "when": "2026-12-31T08:00:00+00:00"
+    },
+    "pin-20261231-09-breeze-esim-review": {
+      "code": "711018",
+      "slug": "breeze-esim-review",
+      "when": "2026-12-31T09:00:00+00:00"
+    },
+    "pin-20261231-10-cynergy-bank-savings-account": {
+      "code": "711019",
+      "slug": "cynergy-bank-savings-account",
+      "when": "2026-12-31T10:00:00+00:00"
+    },
+    "pin-20261231-11-hey-broadband": {
+      "code": "711020",
+      "slug": "hey-broadband",
+      "when": "2026-12-31T11:00:00+00:00"
+    },
+    "pin-20261231-12-home-emergency-assist-plumbing-insurance": {
+      "code": "711021",
+      "slug": "home-emergency-assist-plumbing-insurance",
+      "when": "2026-12-31T12:00:00+00:00"
+    },
+    "pin-20261231-13-amazon-televisions": {
+      "code": "711022",
+      "slug": "amazon-televisions",
+      "when": "2026-12-31T13:00:00+00:00"
+    },
+    "pin-20261231-14-amazon-womens-fashion": {
+      "code": "711023",
+      "slug": "amazon-womens-fashion",
+      "when": "2026-12-31T14:00:00+00:00"
+    },
+    "pin-20261231-15-brittany-ferries-ferry-tickets": {
+      "code": "711024",
+      "slug": "brittany-ferries-ferry-tickets",
+      "when": "2026-12-31T15:00:00+00:00"
+    },
+    "pin-20261231-16-buy-car-parts-vehicle-parts": {
+      "code": "711025",
+      "slug": "buy-car-parts-vehicle-parts",
+      "when": "2026-12-31T16:00:00+00:00"
+    },
+    "pin-20261231-17-carphone-warehouse-new-phone-contract-deals": {
+      "code": "711026",
+      "slug": "carphone-warehouse-new-phone-contract-deals",
+      "when": "2026-12-31T17:00:00+00:00"
+    },
+    "pin-20261231-18-carphone-warehouse-phones": {
+      "code": "711027",
+      "slug": "carphone-warehouse-phones",
+      "when": "2026-12-31T18:00:00+00:00"
+    },
+    "pin-20261231-19-carphone-warehouse-sim-only": {
+      "code": "711028",
+      "slug": "carphone-warehouse-sim-only",
+      "when": "2026-12-31T19:00:00+00:00"
+    },
+    "pin-20261231-20-category-insurance-uk-travel-insurance-providers": {
+      "code": "711029",
+      "slug": "category/insurance/uk-travel-insurance-providers",
+      "when": "2026-12-31T20:00:00+00:00"
+    },
+    "pin-20261231-21-catered-ski-chalets-hostels": {
+      "code": "711030",
+      "slug": "catered-ski-chalets-hostels",
+      "when": "2026-12-31T21:00:00+00:00"
+    },
+    "pin-20261231-22-compare-uk-travel-deals": {
+      "code": "711031",
+      "slug": "compare-uk-travel-deals",
+      "when": "2026-12-31T22:00:00+00:00"
     }
   }
 }

@@ -12,11 +12,23 @@
       "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
       "sha256": "e2eab451461f9f9624f2f4d7582a66c6b739b0a5082fb761fe58a727e2ba3e61"
     },
+    "admiral-car-insurance-review-2026-12-30-v3": {
+      "filename": "admiral-car-insurance-review-2026-12-30-v3.png",
+      "guid": "admiral-car-insurance-review-2026-12-30-v3",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "1dfe557b2afaf5e31df41f51762e4b5e5b710af6d4557344d74108c802d32cc1"
+    },
     "admiral-home-insurance-review": {
       "filename": "pin-20261230-08-admiral-home-insurance-review.png",
       "guid": "pin-20261230-08-admiral-home-insurance-review",
       "pubDate": "Wed, 30 Dec 2026 08:00:00 +0000",
       "sha256": "f68b608ff6bb9aa39a3bea5b56e3c16a7508f2fa0b867447fa90ac9b7206b7a4"
+    },
+    "admiral-home-insurance-review-2026-12-30-v2": {
+      "filename": "admiral-home-insurance-review-2026-12-30-v2.png",
+      "guid": "admiral-home-insurance-review-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "64895f14257fa29935852b3257d7c640cb3f9a4e2090e96b27704ee3c77ec1fa"
     },
     "aldermore-savings-account": {
       "filename": "aldermore-savings-account.png",
@@ -24,11 +36,23 @@
       "pubDate": "Thu, 24 Dec 2026 02:00:00 GMT",
       "sha256": "101d834c0ba753de9d2142386a1f4de6c0adb05cc9408b54e78df0f29070aec4"
     },
+    "aldermore-savings-account-2026-12-30-v2": {
+      "filename": "aldermore-savings-account-2026-12-30-v2.png",
+      "guid": "aldermore-savings-account-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "d924886db5910463300dd4ae77a88c198e5b43df160a072d697f970f56f03891"
+    },
     "amazon-appliances": {
       "filename": "pin-20261230-10-amazon-appliances.png",
       "guid": "pin-20261230-10-amazon-appliances",
       "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000",
       "sha256": "3876b8cdec1db26f85491a14fdd7107b5ecd0fe4c1771b39bfe3b89c24ab8fca"
+    },
+    "amazon-appliances-2026-12-30-v2": {
+      "filename": "amazon-appliances-2026-12-30-v2.png",
+      "guid": "amazon-appliances-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "28b907434ab9c0a7f434b220124704f827014724f4f275d66488312dfd19bcc0"
     },
     "amazon-childrens-fashion": {
       "filename": "pin-20261230-14-amazon-childrens-fashion.png",
@@ -36,11 +60,23 @@
       "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
       "sha256": "0903061212c85e8dc251b0982bd6f0710eb63edeb9b218db5cedd3d406fb15a9"
     },
+    "amazon-childrens-fashion-2026-12-30-v2": {
+      "filename": "amazon-childrens-fashion-2026-12-30-v2.png",
+      "guid": "amazon-childrens-fashion-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "23159a81086f961dafbc2c72f962fd32e7df7c9149f38fc188518322ef77d8f5"
+    },
     "amazon-computers": {
       "filename": "pin-20261230-15-amazon-computers.png",
       "guid": "pin-20261230-15-amazon-computers",
       "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
       "sha256": "f63d775491d9a7ce9c83be70f1ee80d6ac5265891c13be75a80ba4239ead6d2e"
+    },
+    "amazon-computers-2026-12-30-v2": {
+      "filename": "amazon-computers-2026-12-30-v2.png",
+      "guid": "amazon-computers-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "890003c4f5f3904705a266a655b0397a1f745ff55b091c3bd50687e68d1f0dfc"
     },
     "amazon-fitness-wearables": {
       "filename": "pin-20261230-16-amazon-fitness-wearables.png",
@@ -48,11 +84,23 @@
       "pubDate": "Wed, 30 Dec 2026 16:00:00 +0000",
       "sha256": "454002c7de63d66e83161c47098bff0cc81b118ce012116d283457aeb6029857"
     },
+    "amazon-fitness-wearables-2026-12-30-v2": {
+      "filename": "amazon-fitness-wearables-2026-12-30-v2.png",
+      "guid": "amazon-fitness-wearables-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "f2fa38bf3909f911d4eaefacf5f49793466835e85fee5090e6c0caf5781b9743"
+    },
     "amazon-floorcare": {
       "filename": "pin-20261230-17-amazon-floorcare.png",
       "guid": "pin-20261230-17-amazon-floorcare",
       "pubDate": "Wed, 30 Dec 2026 17:00:00 +0000",
       "sha256": "7ff8afec9ad4f2d900e9b0813fc15c91147cceb71d6fdb32637101973177da1a"
+    },
+    "amazon-floorcare-2026-12-30-v2": {
+      "filename": "amazon-floorcare-2026-12-30-v2.png",
+      "guid": "amazon-floorcare-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "328ff038e48f80f0ba556936e654a093173ddda6301faeda03bad4709657d584"
     },
     "amazon-furniture": {
       "filename": "pin-20261230-18-amazon-furniture.png",
@@ -60,11 +108,23 @@
       "pubDate": "Wed, 30 Dec 2026 18:00:00 +0000",
       "sha256": "0afab2dbac18bd29add8b1936351d7414af85fce408c92fdc5c0a47427b1344e"
     },
+    "amazon-furniture-2026-12-30-v2": {
+      "filename": "amazon-furniture-2026-12-30-v2.png",
+      "guid": "amazon-furniture-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "2a10e255a6e1337bfecbe055bce57e72bcb393a946d4b5c6689092b7abcf905e"
+    },
     "amazon-gaming-and-accessories": {
       "filename": "pin-20261230-19-amazon-gaming-and-accessories.png",
       "guid": "pin-20261230-19-amazon-gaming-and-accessories",
       "pubDate": "Wed, 30 Dec 2026 19:00:00 +0000",
       "sha256": "5fbff8bfbe568d2dba38ff81f650b71820e9d5e1939c5e1f118df137a5dc785b"
+    },
+    "amazon-gaming-and-accessories-2026-12-30-v2": {
+      "filename": "amazon-gaming-and-accessories-2026-12-30-v2.png",
+      "guid": "amazon-gaming-and-accessories-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "f28aa4f0a643dc4c578bc6a322aaa2e499e1c22995eb0388d38d7d58191fdca0"
     },
     "amazon-groceries": {
       "filename": "pin-20261230-20-amazon-groceries.png",
@@ -72,11 +132,23 @@
       "pubDate": "Wed, 30 Dec 2026 20:00:00 +0000",
       "sha256": "5c083c4be1bc4287ed628f5a21fac73572b21e714cfd312f8b98062dd54b8615"
     },
+    "amazon-groceries-2026-12-30-v2": {
+      "filename": "amazon-groceries-2026-12-30-v2.png",
+      "guid": "amazon-groceries-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "caad798714d6428a65592f26b9ba01b3a74403f9995203e9480c1d58b21aa576"
+    },
     "amazon-health-and-beauty": {
       "filename": "pin-20261230-21-amazon-health-and-beauty.png",
       "guid": "pin-20261230-21-amazon-health-and-beauty",
       "pubDate": "Wed, 30 Dec 2026 21:00:00 +0000",
       "sha256": "51147a48758c82b0039700fad4206df489e7e0e8c276084393a41fbdbe0ebf66"
+    },
+    "amazon-health-and-beauty-2026-12-30-v2": {
+      "filename": "amazon-health-and-beauty-2026-12-30-v2.png",
+      "guid": "amazon-health-and-beauty-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "f05a2f80e8dd9e8deccade5a3b4408852f9138f231733f69b2197d170ab51d72"
     },
     "amazon-mens-fashion": {
       "filename": "pin-20261230-22-amazon-mens-fashion.png",
@@ -84,11 +156,83 @@
       "pubDate": "Wed, 30 Dec 2026 22:00:00 +0000",
       "sha256": "7109c1c5a539ce01ce23211627f3f17298f8087d27e771672078fb000271c7b4"
     },
+    "amazon-mens-fashion-2026-12-30-v2": {
+      "filename": "amazon-mens-fashion-2026-12-30-v2.png",
+      "guid": "amazon-mens-fashion-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "bc9e66f1a7a7580012a1702800ad557906a5bf18a81ffeaac7e3d08a9d794bd9"
+    },
+    "amazon-smart-things": {
+      "filename": "pin-20261231-07-amazon-smart-things.png",
+      "guid": "pin-20261231-07-amazon-smart-things",
+      "pubDate": "Thu, 31 Dec 2026 07:00:00 +0000",
+      "sha256": "4628ecd36e1af87659a6a0f4e2beb93aa63bd58899193504ceffe847dbb75423"
+    },
+    "amazon-televisions": {
+      "filename": "pin-20261231-13-amazon-televisions.png",
+      "guid": "pin-20261231-13-amazon-televisions",
+      "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "sha256": "a60b5d96ada72552a36e6cf4a318438991ee0b5c510e7ce95047b0b73a7540c5"
+    },
+    "amazon-womens-fashion": {
+      "filename": "pin-20261231-14-amazon-womens-fashion.png",
+      "guid": "pin-20261231-14-amazon-womens-fashion",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "sha256": "463f53c2a35d77005031257c0fec0622432facb2dfc61c4b9e34120bf151e726"
+    },
+    "autodoc-vehicle-parts": {
+      "filename": "pin-20261231-08-autodoc-vehicle-parts.png",
+      "guid": "pin-20261231-08-autodoc-vehicle-parts",
+      "pubDate": "Thu, 31 Dec 2026 08:00:00 +0000",
+      "sha256": "0fea8b10da7ef7e7288bb97cf9eb004d3948b1eb909ccd37d17e53322ed8e6b7"
+    },
     "backpackers-com-hostels": {
       "filename": "pin-20261230-11-backpackers-com-hostels.png",
       "guid": "pin-20261230-11-backpackers-com-hostels",
       "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
       "sha256": "4931e0cc0e29057297e72eb02049de658d8f12faba71e519346cc6b1c0b46d57"
+    },
+    "backpackers-com-hostels-2026-12-30-v2": {
+      "filename": "backpackers-com-hostels-2026-12-30-v2.png",
+      "guid": "backpackers-com-hostels-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "a5279d51b155a8617dc251a5ccd8b57f9f02a102e2c0b2951539f3c15c59fdb6"
+    },
+    "breeze-esim-review": {
+      "filename": "pin-20261231-09-breeze-esim-review.png",
+      "guid": "pin-20261231-09-breeze-esim-review",
+      "pubDate": "Thu, 31 Dec 2026 09:00:00 +0000",
+      "sha256": "4ed5655607f4a1824a5926b0b697055a247a94595b64d40bfd61ab46487cd38f"
+    },
+    "brittany-ferries-ferry-tickets": {
+      "filename": "pin-20261231-15-brittany-ferries-ferry-tickets.png",
+      "guid": "pin-20261231-15-brittany-ferries-ferry-tickets",
+      "pubDate": "Thu, 31 Dec 2026 15:00:00 +0000",
+      "sha256": "dc4a96295c2fd3dcdf19d9570cc58912de29a8bcb999be42cb4787670b793280"
+    },
+    "buy-car-parts-vehicle-parts": {
+      "filename": "pin-20261231-16-buy-car-parts-vehicle-parts.png",
+      "guid": "pin-20261231-16-buy-car-parts-vehicle-parts",
+      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+      "sha256": "a7c07e2aed5a490d92cebfde424fd7d100b0814a5bacae4673d62851a2541b08"
+    },
+    "carphone-warehouse-new-phone-contract-deals": {
+      "filename": "pin-20261231-17-carphone-warehouse-new-phone-contract-deals.png",
+      "guid": "pin-20261231-17-carphone-warehouse-new-phone-contract-deals",
+      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
+      "sha256": "fe25cc5a2e0d9acb5853fe62f22baa82b0526c0eda6a22284ecda0ea2e7da35c"
+    },
+    "carphone-warehouse-phones": {
+      "filename": "pin-20261231-18-carphone-warehouse-phones.png",
+      "guid": "pin-20261231-18-carphone-warehouse-phones",
+      "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
+      "sha256": "225667c2dbe71660151990a74baa24c686b03f7fd172c940dd9b3ad8802db4eb"
+    },
+    "carphone-warehouse-sim-only": {
+      "filename": "pin-20261231-19-carphone-warehouse-sim-only.png",
+      "guid": "pin-20261231-19-carphone-warehouse-sim-only",
+      "pubDate": "Thu, 31 Dec 2026 19:00:00 +0000",
+      "sha256": "e66161dba5ff3a43d283152ea7ea243a0de29ed7945aa46905b5965e2e73d7cf"
     },
     "category": {
       "filename": "coverwise-travel-insurance-2027-01-02-v2.png",
@@ -96,11 +240,29 @@
       "pubDate": "Tue, 29 Dec 2026 18:29:34 GMT",
       "sha256": "728126316b9718f8dc4411c64f32a406f28cbd4bea507d03959813554519742a"
     },
+    "catered-ski-chalets-hostels": {
+      "filename": "pin-20261231-21-catered-ski-chalets-hostels.png",
+      "guid": "pin-20261231-21-catered-ski-chalets-hostels",
+      "pubDate": "Thu, 31 Dec 2026 21:00:00 +0000",
+      "sha256": "a951231a26c20a946f6848de5c0f682ab2f34d55f1e6d5cc8ef82431f0c564b6"
+    },
     "compare-uk-mobile-deals": {
       "filename": "pin-20261230-12-compare-uk-mobile-deals.png",
       "guid": "pin-20261230-12-compare-uk-mobile-deals",
       "pubDate": "Wed, 30 Dec 2026 12:00:00 +0000",
       "sha256": "1dd8ff00f8d1a57a45d645dfdd6ec0379194ceb87248c364d2922d7073e7a165"
+    },
+    "compare-uk-mobile-deals-2026-12-30-v2": {
+      "filename": "compare-uk-mobile-deals-2026-12-30-v2.png",
+      "guid": "compare-uk-mobile-deals-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "508ee8d9fbdaa10842eedd052a6f52e50895b42b1e2df5c5393edfdbe958e7ba"
+    },
+    "compare-uk-travel-deals": {
+      "filename": "pin-20261231-22-compare-uk-travel-deals.png",
+      "guid": "pin-20261231-22-compare-uk-travel-deals",
+      "pubDate": "Thu, 31 Dec 2026 22:00:00 +0000",
+      "sha256": "62929572fd0fb5420523b284aa5a20b6b91185f4bf3568a2a7cb6fea6e72b0aa"
     },
     "coverwise-travel-insurance-2027-01-02-v2": {
       "filename": "coverwise-travel-insurance-2027-01-02-v2.png",
@@ -108,11 +270,29 @@
       "pubDate": "Tue, 29 Dec 2026 18:29:34 GMT",
       "sha256": "728126316b9718f8dc4411c64f32a406f28cbd4bea507d03959813554519742a"
     },
+    "cynergy-bank-savings-account": {
+      "filename": "pin-20261231-10-cynergy-bank-savings-account.png",
+      "guid": "pin-20261231-10-cynergy-bank-savings-account",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "sha256": "6cff371fa181d96f08b544eca6a98e94d852baec3699cf39cf3e1d12afd3b678"
+    },
+    "hey-broadband": {
+      "filename": "pin-20261231-11-hey-broadband.png",
+      "guid": "pin-20261231-11-hey-broadband",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "sha256": "dc80aa1d1ce4bb97208dd2dc37ed87f52203d3569b5c1cbfdb8e0344e732bd1d"
+    },
     "holiday-extras-airport-parking": {
       "filename": "holiday-extras-airport-parking.png",
       "guid": "holiday-extras-airport-parking",
       "pubDate": "Thu, 24 Dec 2026 04:00:00 GMT",
       "sha256": "5e0b4968c7e8b596a200ff73c0784caa6974d0c1b25639db398241951a67c0f1"
+    },
+    "home-emergency-assist-plumbing-insurance": {
+      "filename": "pin-20261231-12-home-emergency-assist-plumbing-insurance.png",
+      "guid": "pin-20261231-12-home-emergency-assist-plumbing-insurance",
+      "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000",
+      "sha256": "aa027871197b1b2ad68fdc35ed0b6c8c78ab75d9d60142b3843d0a99f752cbc5"
     },
     "john-lewis-televisions": {
       "filename": "john-lewis-televisions.png",
@@ -234,6 +414,102 @@
       "pubDate": "Wed, 30 Dec 2026 22:00:00 +0000",
       "sha256": "7109c1c5a539ce01ce23211627f3f17298f8087d27e771672078fb000271c7b4"
     },
+    "pin-20261231-07-amazon-smart-things": {
+      "filename": "pin-20261231-07-amazon-smart-things.png",
+      "guid": "pin-20261231-07-amazon-smart-things",
+      "pubDate": "Thu, 31 Dec 2026 07:00:00 +0000",
+      "sha256": "4628ecd36e1af87659a6a0f4e2beb93aa63bd58899193504ceffe847dbb75423"
+    },
+    "pin-20261231-08-autodoc-vehicle-parts": {
+      "filename": "pin-20261231-08-autodoc-vehicle-parts.png",
+      "guid": "pin-20261231-08-autodoc-vehicle-parts",
+      "pubDate": "Thu, 31 Dec 2026 08:00:00 +0000",
+      "sha256": "0fea8b10da7ef7e7288bb97cf9eb004d3948b1eb909ccd37d17e53322ed8e6b7"
+    },
+    "pin-20261231-09-breeze-esim-review": {
+      "filename": "pin-20261231-09-breeze-esim-review.png",
+      "guid": "pin-20261231-09-breeze-esim-review",
+      "pubDate": "Thu, 31 Dec 2026 09:00:00 +0000",
+      "sha256": "4ed5655607f4a1824a5926b0b697055a247a94595b64d40bfd61ab46487cd38f"
+    },
+    "pin-20261231-10-cynergy-bank-savings-account": {
+      "filename": "pin-20261231-10-cynergy-bank-savings-account.png",
+      "guid": "pin-20261231-10-cynergy-bank-savings-account",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "sha256": "6cff371fa181d96f08b544eca6a98e94d852baec3699cf39cf3e1d12afd3b678"
+    },
+    "pin-20261231-11-hey-broadband": {
+      "filename": "pin-20261231-11-hey-broadband.png",
+      "guid": "pin-20261231-11-hey-broadband",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "sha256": "dc80aa1d1ce4bb97208dd2dc37ed87f52203d3569b5c1cbfdb8e0344e732bd1d"
+    },
+    "pin-20261231-12-home-emergency-assist-plumbing-insurance": {
+      "filename": "pin-20261231-12-home-emergency-assist-plumbing-insurance.png",
+      "guid": "pin-20261231-12-home-emergency-assist-plumbing-insurance",
+      "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000",
+      "sha256": "aa027871197b1b2ad68fdc35ed0b6c8c78ab75d9d60142b3843d0a99f752cbc5"
+    },
+    "pin-20261231-13-amazon-televisions": {
+      "filename": "pin-20261231-13-amazon-televisions.png",
+      "guid": "pin-20261231-13-amazon-televisions",
+      "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "sha256": "a60b5d96ada72552a36e6cf4a318438991ee0b5c510e7ce95047b0b73a7540c5"
+    },
+    "pin-20261231-14-amazon-womens-fashion": {
+      "filename": "pin-20261231-14-amazon-womens-fashion.png",
+      "guid": "pin-20261231-14-amazon-womens-fashion",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "sha256": "463f53c2a35d77005031257c0fec0622432facb2dfc61c4b9e34120bf151e726"
+    },
+    "pin-20261231-15-brittany-ferries-ferry-tickets": {
+      "filename": "pin-20261231-15-brittany-ferries-ferry-tickets.png",
+      "guid": "pin-20261231-15-brittany-ferries-ferry-tickets",
+      "pubDate": "Thu, 31 Dec 2026 15:00:00 +0000",
+      "sha256": "dc4a96295c2fd3dcdf19d9570cc58912de29a8bcb999be42cb4787670b793280"
+    },
+    "pin-20261231-16-buy-car-parts-vehicle-parts": {
+      "filename": "pin-20261231-16-buy-car-parts-vehicle-parts.png",
+      "guid": "pin-20261231-16-buy-car-parts-vehicle-parts",
+      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+      "sha256": "a7c07e2aed5a490d92cebfde424fd7d100b0814a5bacae4673d62851a2541b08"
+    },
+    "pin-20261231-17-carphone-warehouse-new-phone-contract-deals": {
+      "filename": "pin-20261231-17-carphone-warehouse-new-phone-contract-deals.png",
+      "guid": "pin-20261231-17-carphone-warehouse-new-phone-contract-deals",
+      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
+      "sha256": "fe25cc5a2e0d9acb5853fe62f22baa82b0526c0eda6a22284ecda0ea2e7da35c"
+    },
+    "pin-20261231-18-carphone-warehouse-phones": {
+      "filename": "pin-20261231-18-carphone-warehouse-phones.png",
+      "guid": "pin-20261231-18-carphone-warehouse-phones",
+      "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
+      "sha256": "225667c2dbe71660151990a74baa24c686b03f7fd172c940dd9b3ad8802db4eb"
+    },
+    "pin-20261231-19-carphone-warehouse-sim-only": {
+      "filename": "pin-20261231-19-carphone-warehouse-sim-only.png",
+      "guid": "pin-20261231-19-carphone-warehouse-sim-only",
+      "pubDate": "Thu, 31 Dec 2026 19:00:00 +0000",
+      "sha256": "e66161dba5ff3a43d283152ea7ea243a0de29ed7945aa46905b5965e2e73d7cf"
+    },
+    "pin-20261231-20-category-insurance-uk-travel-insurance-providers": {
+      "filename": "pin-20261231-20-category-insurance-uk-travel-insurance-providers.png",
+      "guid": "pin-20261231-20-category-insurance-uk-travel-insurance-providers",
+      "pubDate": "Thu, 31 Dec 2026 20:00:00 +0000",
+      "sha256": "4f64f7c10a029337fc30088d6374353bb533d290c23cb0e840887076c97e8f9c"
+    },
+    "pin-20261231-21-catered-ski-chalets-hostels": {
+      "filename": "pin-20261231-21-catered-ski-chalets-hostels.png",
+      "guid": "pin-20261231-21-catered-ski-chalets-hostels",
+      "pubDate": "Thu, 31 Dec 2026 21:00:00 +0000",
+      "sha256": "a951231a26c20a946f6848de5c0f682ab2f34d55f1e6d5cc8ef82431f0c564b6"
+    },
+    "pin-20261231-22-compare-uk-travel-deals": {
+      "filename": "pin-20261231-22-compare-uk-travel-deals.png",
+      "guid": "pin-20261231-22-compare-uk-travel-deals",
+      "pubDate": "Thu, 31 Dec 2026 22:00:00 +0000",
+      "sha256": "62929572fd0fb5420523b284aa5a20b6b91185f4bf3568a2a7cb6fea6e72b0aa"
+    },
     "santander-personal-loan": {
       "filename": "santander-personal-loan.png",
       "guid": "santander-personal-loan",
@@ -251,6 +527,12 @@
       "guid": "pin-20261230-13-trainline-train-tickets",
       "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
       "sha256": "ff6f43b62c434825b8fc2dfa2812e139c120fe9784f2b9bd668176d77ac8ab9f"
+    },
+    "trainline-train-tickets-2026-12-30-v2": {
+      "filename": "trainline-train-tickets-2026-12-30-v2.png",
+      "guid": "trainline-train-tickets-2026-12-30-v2",
+      "pubDate": "Wed, 30 Dec 2026 01:44:42 +0000",
+      "sha256": "e4b2386f4d36f09552158a3f5b94ebab8cf714436db8bc4772a98671f4020bad"
     },
     "uk-balance-transfer-calculator": {
       "filename": "uk-balance-transfer-calculator.png",
