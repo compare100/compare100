@@ -5759,6 +5759,9 @@ for parent in TOP:
         blocks += ('<p class="hub-intro">Work out what borrowing would cost with our free '
                    '<a href="/uk-personal-loan-calculator/">UK personal loan calculator</a>, '
                    'including monthly repayments and lender rate tiers.</p>')
+    if parent == 'travel' and 'skyscanner-cheap-flights' in REWRITTEN:
+        blocks += ('<p class="hub-intro">You can compare ranking, displayed fares and who you book with in our '
+                   '<a href="/skyscanner-cheap-flights/">Skyscanner cheap flights review</a>.</p>')
     _su = section_url(parent)
     _hx, _hf = hub_extra(_su)
     body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>' + NEUTRAL_TOP_MOBILE.get(parent, '')
