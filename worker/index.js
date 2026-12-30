@@ -177,7 +177,6 @@ export default {
     // Pinterest reads /pinterest.xml as a static asset. Future hourly pins sit
     // in that file with a later pubDate; hide them until the hour arrives so a
     // daily rebuild can publish the whole day at once. Newest first.
-    // Hold 30 December 2026 generated pins until the photo redesign is live.
     if (path === "/pinterest.xml") {
       const res = await env.ASSETS.fetch(request);
       if (!res.ok) return res;
@@ -188,11 +187,9 @@ export default {
         .map((item) => {
           const match = item.match(/<pubDate>(.*?)<\/pubDate>/);
           const ts = match ? Date.parse(match[1]) : 0;
-          const pub = match ? match[1] : "";
-          return { item, ts: Number.isFinite(ts) ? ts : 0, pub };
+          return { item, ts: Number.isFinite(ts) ? ts : 0 };
         })
         .filter((row) => row.ts <= now)
-        .filter((row) => !/\b30 Dec 2026\b/.test(row.pub))
         .sort((a, b) => b.ts - a.ts)
         .map((row) => row.item);
       const filtered = xml.replace(

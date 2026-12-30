@@ -5763,8 +5763,8 @@ for parent in TOP:
     _hx, _hf = hub_extra(_su)
     body = (crumbs(cr) + f'<div class="layout cat-{parent}"><main>' + NEUTRAL_TOP_MOBILE.get(parent, '')
             + (MOBILE_DEALS_SECTION if parent == 'mobile-phones' else '')
-            + f'<div class="hubhead">{cat_icon(parent, 64, eager=True)}<h1>Compare UK {NAVNAME[parent]} Deals</h1></div>'
-            f'<div class="hub-intro">Browse every {NAVNAME[parent].lower()} category on Compare100 and compare UK providers side by side.</div>'
+            + f'<div class="hubhead">{cat_icon(parent, 64, eager=True)}<h1>Compare UK {"Mobile" if parent == "mobile-phones" else NAVNAME[parent]} Deals</h1></div>'
+            f'<div class="hub-intro">Browse every {"mobile" if parent == "mobile-phones" else NAVNAME[parent].lower()} category on Compare100 and compare UK providers side by side.</div>'
             + blocks + _hx + '</main>' + sidebar(parent) + '</div>')
     # The section hub lists its own child categories, so name them: it is the one
     # thing that makes these seven descriptions different from each other.
@@ -5782,7 +5782,7 @@ for parent in TOP:
                      [f' All {_tot} providers across {len(_kids)} categories, reviewed by Compare100.',
                       f' {_tot} UK providers, reviewed and compared in one place.',
                       f' {_tot} UK providers compared.', ''])
-    _title = f'Compare UK {NAVNAME[parent]} Deals | Compare100'
+    _title = f'Compare UK {"Mobile" if parent == "mobile-phones" else NAVNAME[parent]} Deals | Compare100'
     _over = HUB_META.get(_su)
     if _over:
         if _over[0]:

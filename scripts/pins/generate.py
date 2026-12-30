@@ -27,6 +27,7 @@ sys.path.insert(0, HERE)
 
 from layouts import TEMPLATES, render  # noqa: E402
 from pages import load_pages  # noqa: E402
+from photos import photo_path  # noqa: E402
 
 LONDON = ZoneInfo("Europe/London")
 HOURS = list(range(7, 23))  # 07:00 through 22:00 inclusive
@@ -439,7 +440,10 @@ def generate_day(
         dest = os.path.join(PINS, filename)
         drawn = dict(page)
         drawn["pin_stat"] = hook.get("stat") or ""
+        drawn["pin_stat_label"] = hook.get("stat_label") or ""
         drawn["pin_subline"] = hook.get("subline") or ""
+        drawn["pin_description"] = hook.get("description") or ""
+        drawn["pin_photo"] = photo_path(page["slug"], index + HOURS.index(hour))
         render(drawn, hook["headline"], template, dest)
         description = hook["description"].rstrip(".") + ". Ad. Info only, not advice."
         pin = {
