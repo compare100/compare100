@@ -1,0 +1,89 @@
+{
+  "block": {
+    "start": 711000,
+    "end": 719999
+  },
+  "next": 711016,
+  "assigned": {
+    "pin-20261230-07-admiral-car-insurance-review": {
+      "code": "711000",
+      "slug": "admiral-car-insurance-review",
+      "when": "2026-12-30T07:00:00+00:00"
+    },
+    "pin-20261230-08-admiral-home-insurance-review": {
+      "code": "711001",
+      "slug": "admiral-home-insurance-review",
+      "when": "2026-12-30T08:00:00+00:00"
+    },
+    "pin-20261230-09-aldermore-savings-account": {
+      "code": "711002",
+      "slug": "aldermore-savings-account",
+      "when": "2026-12-30T09:00:00+00:00"
+    },
+    "pin-20261230-10-amazon-appliances": {
+      "code": "711003",
+      "slug": "amazon-appliances",
+      "when": "2026-12-30T10:00:00+00:00"
+    },
+    "pin-20261230-11-backpackers-com-hostels": {
+      "code": "711004",
+      "slug": "backpackers-com-hostels",
+      "when": "2026-12-30T11:00:00+00:00"
+    },
+    "pin-20261230-12-compare-uk-mobile-deals": {
+      "code": "711005",
+      "slug": "compare-uk-mobile-deals",
+      "when": "2026-12-30T12:00:00+00:00"
+    },
+    "pin-20261230-13-trainline-train-tickets": {
+      "code": "711006",
+      "slug": "trainline-train-tickets",
+      "when": "2026-12-30T13:00:00+00:00"
+    },
+    "pin-20261230-14-amazon-childrens-fashion": {
+      "code": "711007",
+      "slug": "amazon-childrens-fashion",
+      "when": "2026-12-30T14:00:00+00:00"
+    },
+    "pin-20261230-15-amazon-computers": {
+      "code": "711008",
+      "slug": "amazon-computers",
+      "when": "2026-12-30T15:00:00+00:00"
+    },
+    "pin-20261230-16-amazon-fitness-wearables": {
+      "code": "711009",
+      "slug": "amazon-fitness-wearables",
+      "when": "2026-12-30T16:00:00+00:00"
+    },
+    "pin-20261230-17-amazon-floorcare": {
+      "code": "711010",
+      "slug": "amazon-floorcare",
+      "when": "2026-12-30T17:00:00+00:00"
+    },
+    "pin-20261230-18-amazon-furniture": {
+      "code": "711011",
+      "slug": "amazon-furniture",
+      "when": "2026-12-30T18:00:00+00:00"
+    },
+    "pin-20261230-19-amazon-gaming-and-accessories": {
+      "code": "711012",
+      "slug": "amazon-gaming-and-accessories",
+      "when": "2026-12-30T19:00:00+00:00"
+    },
+    "pin-20261230-20-amazon-groceries": {
+      "code": "711013",
+      "slug": "amazon-groceries",
+      "when": "2026-12-30T20:00:00+00:00"
+    },
+    "pin-20261230-21-amazon-health-and-beauty": {
+      "code": "711014",
+      "slug": "amazon-health-and-beauty",
+      "when": "2026-12-30T21:00:00+00:00"
+    },
+    "pin-20261230-22-amazon-mens-fashion": {
+      "code": "711015",
+      "slug": "amazon-mens-fashion",
+      "when": "2026-12-30T22:00:00+00:00"
+    }
+  }
+}

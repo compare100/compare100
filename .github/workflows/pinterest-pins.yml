@@ -1,0 +1,46 @@
+name: Daily Pinterest pins
+
+# 05:00 UTC is 05:00 London in winter and 06:00 London in summer: still before
+# the first 07:00 pin. The job writes today's pins if they are missing, then
+# tomorrow's 16, rebuilds the static site and pushes. Cloudflare deploys main.
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinterest-pins
+  cancel-in-progress: false
+
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+
+      - name: Generate today's and tomorrow's pins
+        run: python3 scripts/pins/generate.py --today --tomorrow
+
+      - name: Rebuild the static site
+        run: python3 src/build.py
+
+      - name: Commit and push if anything changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "compare100 publisher"
+          git config user.email "admin@compare100.com"
+          git add src/static/pinterest.xml src/static/pins src/pin-schedule.json src/pin-codes.json site
+          git commit -m "Generate hourly Pinterest pins
+
+          Daily pin run: original 1000x1500 images, unique tracking codes,
+          feed items for 07:00-22:00 London, prune items older than 14 days."
+          git push

@@ -41,6 +41,6 @@
     // Running the Worker first on /category/* makes that impossible. The child
     // hubs underneath fall straight through to env.ASSETS.fetch, so nothing
     // else changes.
-    "run_worker_first": ["/category/*"]
+    "run_worker_first": ["/category/*", "/pinterest.xml"]
   }
 }
