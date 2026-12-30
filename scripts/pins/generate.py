@@ -5,6 +5,10 @@ One pin per hour from 07:00 to 22:00 Europe/London. Pages rotate through the
 direct-affiliate allowlist. A page does not repeat within 48 hours, and the
 same template plus headline does not repeat for a page within 14 days.
 
+A partially filled day only receives its missing hours. An hour that already
+has a pin is left alone, retired hours stay empty, and a pin is never created
+with a pubDate that is already in the past.
+
 Stdlib plus Pillow. The daily GitHub Action installs Pillow, runs this, rebuilds
 the site and pushes. The Worker hides items whose pubDate is still in the future.
 """
@@ -347,7 +351,10 @@ def write_feed(schedule: dict) -> None:
         if guid in KEEP_EXISTING_GUIDS and item_pubdate(item) >= cutoff:
             kept.append(item)
     generated = []
+    retired = retired_guid_set(schedule)
     for pin in schedule.get("pins", []):
+        if pin.get("guid") in retired:
+            continue
         when = datetime.fromisoformat(pin["when"])
         if when < cutoff:
             continue
@@ -371,6 +378,37 @@ def write_feed(schedule: dict) -> None:
     ET.parse(FEED)
 
 
+def pin_when(pin: dict) -> datetime:
+    return datetime.fromisoformat(pin["when"]).astimezone(LONDON)
+
+
+def pins_for_day(schedule: dict, day: datetime) -> list[dict]:
+    stamp = day.date().isoformat()
+    return [pin for pin in schedule.get("pins", []) if pin_when(pin).date().isoformat() == stamp]
+
+
+def hours_for_day(schedule: dict, day: datetime) -> set[int]:
+    return {pin_when(pin).hour for pin in pins_for_day(schedule, day)}
+
+
+def retired_records(schedule: dict) -> list[dict]:
+    return list(schedule.get("retired") or [])
+
+
+def retired_hours_for_day(schedule: dict, day: datetime) -> set[int]:
+    stamp = day.date().isoformat()
+    hours = set()
+    for rec in retired_records(schedule):
+        when = datetime.fromisoformat(rec["when"]).astimezone(LONDON)
+        if when.date().isoformat() == stamp:
+            hours.add(when.hour)
+    return hours
+
+
+def retired_guid_set(schedule: dict) -> set[str]:
+    return {rec["guid"] for rec in retired_records(schedule) if rec.get("guid")}
+
+
 def prune_schedule(schedule: dict) -> None:
     cutoff = london_now() - timedelta(days=14)
     kept = []
@@ -379,16 +417,20 @@ def prune_schedule(schedule: dict) -> None:
         if when >= cutoff:
             kept.append(pin)
     schedule["pins"] = kept
+    retired = []
+    for rec in retired_records(schedule):
+        when = datetime.fromisoformat(rec["when"])
+        if when >= cutoff:
+            retired.append(rec)
+    if retired or "retired" in schedule:
+        schedule["retired"] = retired
 
 
 def day_already_done(schedule: dict, day: datetime) -> bool:
-    stamp = day.date().isoformat()
-    hours = {
-        datetime.fromisoformat(pin["when"]).astimezone(LONDON).hour
-        for pin in schedule.get("pins", [])
-        if datetime.fromisoformat(pin["when"]).astimezone(LONDON).date().isoformat() == stamp
-    }
-    return set(HOURS).issubset(hours)
+    hours = hours_for_day(schedule, day)
+    retired = retired_hours_for_day(schedule, day)
+    needed = set(HOURS) - retired
+    return needed.issubset(hours)
 
 
 def existing_code(codes: dict, guid: str) -> str | None:
@@ -418,23 +460,44 @@ def generate_day(
     schedule: dict,
     codes: dict,
     rewrite: bool = False,
+    now: datetime | None = None,
 ) -> list[dict]:
-    if day_already_done(schedule, day) and not rewrite:
-        print(f"pins  {day.date().isoformat()} already has 16 pins")
-        return []
+    now = now or london_now()
     if rewrite:
         drop_day(schedule, day)
+    filled = hours_for_day(schedule, day)
+    retired_hours = retired_hours_for_day(schedule, day)
+    retired_guids = retired_guid_set(schedule)
+    missing = []
+    for hour in HOURS:
+        when = day.replace(hour=hour, minute=0, second=0, microsecond=0)
+        if hour in filled or hour in retired_hours:
+            continue
+        if when < now:
+            continue
+        missing.append(hour)
+    if not missing:
+        print(f"pins  {day.date().isoformat()} has no missing future hours")
+        return []
     os.makedirs(PINS, exist_ok=True)
     by_slug = {page["slug"]: page for page in pages}
     created = []
-    day_used = set()
+    day_used = {pin["slug"] for pin in pins_for_day(schedule, day)}
     for index, hour in enumerate(HOURS):
         when = day.replace(hour=hour, minute=0, second=0, microsecond=0)
+        if hour not in missing:
+            continue
+        # Re-check in case a previous loop somehow filled this hour.
+        if hour in hours_for_day(schedule, day):
+            continue
         page = pick_page(pages, schedule, when, day_used)
         if page["slug"] not in by_slug:
             raise SystemExit(f"ERROR   {page['slug']} is not on the allowlist")
         template, hook = pick_creative(page, schedule, when, index)
         guid = f"pin-{when.strftime('%Y%m%d-%H')}-{page['slug'].replace('/', '-')}"
+        if guid in retired_guids:
+            print(f"pins  skip retired {guid}")
+            continue
         code = existing_code(codes, guid) or str(next_code(codes))
         filename = f"{guid}.png"
         dest = os.path.join(PINS, filename)
