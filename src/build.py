@@ -3329,6 +3329,41 @@ LOAN_HOOK_TOP = (
     '</section>'
 )
 
+# Answer-first block for /car-insurance-renewal-went-up-uk/ (Harriet, 30 Dec 2026).
+# The ABI average premium and a compact figures table sit directly under the h1
+# and the last-updated byline, so the h1 stays the first heading on the page.
+# Every figure is already on this page (ABI motor figures for July to September
+# 2026, published 9 November 2026, checked 28 December 2026). Colours are the
+# site palette only.
+RENEWAL_ANSWER_TOP = (
+    '<style>.cir-top{border:1px solid #cfe1fb;border-left:5px solid var(--brand);border-radius:10px;background:#f2f7ff;padding:8px 10px 6px;margin:2px 0 14px}'
+    '.cir-top .cir-hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 3px}'
+    '.cir-top .cir-k{margin:0;font-size:12px;line-height:1.3;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--brand)}'
+    '.cir-top .cir-v{margin:0;font-size:30px;line-height:1.1;font-weight:800;color:var(--ink)}'
+    '.cir-top .cir-a{margin:0 0 6px;font-size:14.5px;line-height:1.34}'
+    '.cir-top table{width:100%;border-collapse:collapse;margin:0;font-size:13.5px;line-height:1.3;background:#fff;table-layout:fixed}'
+    '.cir-top th,.cir-top td{border:1px solid var(--line);padding:3px 7px;text-align:left;vertical-align:top}'
+    '.cir-top th{width:58%;font-weight:600}'
+    '.cir-top td{font-weight:700;white-space:nowrap;text-align:right}'
+    '.cir-top caption{caption-side:bottom;text-align:left;font-size:11.5px;line-height:1.3;color:var(--mut);padding-top:3px}'
+    '@media(max-width:360px){.cir-top th,.cir-top td{padding:3px 5px}}</style>'
+    '<section class="cir-top" id="renewal-answer" aria-label="UK average motor premium paid">'
+    '<div class="cir-hd"><p class="cir-k">UK average motor premium paid</p><p class="cir-v">&pound;562</p></div>'
+    '<p class="cir-a">The ABI average motor premium paid was &pound;562 in July to September 2026 '
+    '(published 9 November 2026), &pound;11 (2%) up on a year earlier and &pound;4 down on the previous quarter, '
+    'from ABI\'s tracker of over 28 million policies, so if your renewal is well above that, '
+    'shop around before auto-renewing.</p>'
+    '<table><caption>ABI figures for July to September 2026, published 9 November 2026.</caption><tbody>'
+    '<tr><th scope="row">Average premium</th><td>&pound;562</td></tr>'
+    '<tr><th scope="row">Change vs last year</th><td>+&pound;11 (2%)</td></tr>'
+    '<tr><th scope="row">Change vs last quarter</th><td>-&pound;4</td></tr>'
+    '<tr><th scope="row">Claims paid</th><td>&pound;3.2 billion (+8%)</td></tr>'
+    '<tr><th scope="row">Average claim</th><td>&pound;4,900</td></tr>'
+    '<tr><th scope="row">Average windscreen claim</th><td>&pound;298</td></tr>'
+    '</tbody></table>'
+    '</section>'
+)
+
 # Interactive calculator for /uk-personal-loan-calculator/ only.
 PERSONAL_LOAN_CALC = r"""<section class="plc" id="plc-calc" aria-labelledby="plc-title">
 <style>
@@ -3865,6 +3900,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
         if p.get('slug') == 'car-insurance-renewal-went-up-uk':
             body = (f'<h1>{esc(p["title"])}</h1>'
                     + _meta_line
+                    + RENEWAL_ANSWER_TOP
                     + disclosure_for(p)
                     + p.get('intro','') + render_alt_table(p['slug'])
                     + calc + facts + secs + faq_html
