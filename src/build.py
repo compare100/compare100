@@ -3920,6 +3920,11 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
         _meta = (f'<div class="meta">Rates and terms checked {checked} &middot; '
                  f'{catname.get(pc,"")} &middot; By <a href="/about-us/#andrew-king">Andrew King</a> '
                  f'&middot; <a href="/how-we-compare/">How we compare</a></div>')
+        # Aldermore savings: named byline in the same form as the loan calculator
+        # (Scarlett, 30 Dec 2026). Every other provider page keeps the line above.
+        if p.get('slug') == 'aldermore-savings-account':
+            _meta = ('<div class="meta">By <a href="/about-us/#andrew-king">Andrew King</a>, Compare100.com. '
+                     f'Rates checked {checked} &middot; <a href="/how-we-compare/">How we compare</a></div>')
         # Admiral car: lead with a short answer, then the existing facts table,
         # comparison box and quote button, before the longer review copy.
         if p.get('slug') == 'admiral-car-insurance-review':
@@ -3936,8 +3941,14 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                       f'terms on {checked}. Variable rates can change at any time. Confirm the '
                       f'current rate with the provider before applying.</p>')
         else:
+            # Aldermore savings: short answer straight under the byline, built only
+            # from figures already in this page's rewritten copy.
+            _ald_answer = ''
+            if p.get('slug') == 'aldermore-savings-account' and (p.get('answer') or '').strip():
+                _ald_answer = f'<div class="answer">{p["answer"].strip()}</div>'
             body = (f'<h1>{esc(p["title"])}</h1>'
                     + _meta
+                    + _ald_answer
                     + disclosure_for(p) + render_alt_jump(p['slug']) + intro_with_alt(p)
                     # FAQs sit BEFORE the verdict so the page closes on the verdict and
                     # its button. Questions are supporting detail; the verdict is the
