@@ -68,6 +68,8 @@ def _footer(draw, y_brand=1388):
 
 
 def _stat(page: dict) -> str:
+    if page.get("pin_stat"):
+        return page["pin_stat"]
     if page.get("pct") and page["slug"].endswith(("savings-account", "loan-calculator")):
         return page["pct"][0]
     if page.get("money"):
@@ -78,6 +80,8 @@ def _stat(page: dict) -> str:
 
 
 def _support(page: dict) -> str:
+    if page.get("pin_subline"):
+        return page["pin_subline"]
     bits = []
     if page.get("pct"):
         bits.append(page["pct"][0])

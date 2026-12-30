@@ -286,24 +286,20 @@ def pick_page(pages: list[dict], schedule: dict, when: datetime, day_used: set[s
     return pool[0]
 
 
-def pick_creative(page: dict, schedule: dict, when: datetime, hour_index: int) -> tuple[str, str]:
-    headlines = headline_candidates(page)
-    figure_heads = [h for h in headlines if re.search(r"£|\d%", h)]
-    other_heads = [h for h in headlines if h not in figure_heads]
+def pick_creative(page: dict, schedule: dict, when: datetime, hour_index: int) -> tuple[str, dict]:
+    hooks = list(page.get("hooks") or [])
+    if len(hooks) < 4:
+        raise SystemExit(f"ERROR   {page['slug']} has fewer than 4 pin angles")
     templates = list(TEMPLATES)
-    # Rotate the starting template and headline angle by hour so a day varies.
     start = hour_index % len(templates)
     ordered_templates = templates[start:] + templates[:start]
-    pool = figure_heads or other_heads
-    hstart = hour_index % len(pool)
-    ordered_heads = pool[hstart:] + pool[:hstart] + other_heads
+    hstart = hour_index % len(hooks)
+    ordered_hooks = hooks[hstart:] + hooks[:hstart]
     for template in ordered_templates:
-        for headline in ordered_heads:
-            if not combo_recent(schedule, page["slug"], template, headline, when):
-                return template, headline
-    template = ordered_templates[0]
-    headline = ordered_heads[0]
-    return template, headline
+        for hook in ordered_hooks:
+            if not combo_recent(schedule, page["slug"], template, hook["headline"], when):
+                return template, hook
+    return ordered_templates[0], ordered_hooks[0]
 
 
 def existing_feed_items() -> list[str]:
@@ -394,27 +390,64 @@ def day_already_done(schedule: dict, day: datetime) -> bool:
     return set(HOURS).issubset(hours)
 
 
-def generate_day(day: datetime, pages: list[dict], schedule: dict, codes: dict) -> list[dict]:
-    if day_already_done(schedule, day):
+def existing_code(codes: dict, guid: str) -> str | None:
+    rec = (codes.get("assigned") or {}).get(guid)
+    if rec and rec.get("code"):
+        return str(rec["code"])
+    return None
+
+
+def drop_day(schedule: dict, day: datetime) -> None:
+    stamp = day.date().isoformat()
+    kept = []
+    for pin in schedule.get("pins", []):
+        when = datetime.fromisoformat(pin["when"]).astimezone(LONDON)
+        if when.date().isoformat() == stamp:
+            path = os.path.join(PINS, pin.get("filename") or "")
+            if pin.get("filename") and os.path.isfile(path):
+                os.remove(path)
+            continue
+        kept.append(pin)
+    schedule["pins"] = kept
+
+
+def generate_day(
+    day: datetime,
+    pages: list[dict],
+    schedule: dict,
+    codes: dict,
+    rewrite: bool = False,
+) -> list[dict]:
+    if day_already_done(schedule, day) and not rewrite:
         print(f"pins  {day.date().isoformat()} already has 16 pins")
         return []
+    if rewrite:
+        drop_day(schedule, day)
     os.makedirs(PINS, exist_ok=True)
+    by_slug = {page["slug"]: page for page in pages}
     created = []
     day_used = set()
     for index, hour in enumerate(HOURS):
         when = day.replace(hour=hour, minute=0, second=0, microsecond=0)
         page = pick_page(pages, schedule, when, day_used)
-        template, headline = pick_creative(page, schedule, when, index)
-        code = next_code(codes)
+        if page["slug"] not in by_slug:
+            raise SystemExit(f"ERROR   {page['slug']} is not on the allowlist")
+        template, hook = pick_creative(page, schedule, when, index)
         guid = f"pin-{when.strftime('%Y%m%d-%H')}-{page['slug'].replace('/', '-')}"
+        code = existing_code(codes, guid) or str(next_code(codes))
         filename = f"{guid}.png"
         dest = os.path.join(PINS, filename)
-        render(page, headline, template, dest)
+        drawn = dict(page)
+        drawn["pin_stat"] = hook.get("stat") or ""
+        drawn["pin_subline"] = hook.get("subline") or ""
+        render(drawn, hook["headline"], template, dest)
+        description = hook["description"].rstrip(".") + ". Ad. Info only, not advice."
         pin = {
             "when": when.isoformat(),
             "slug": page["slug"],
-            "headline": headline,
-            "description": description_for(page, headline),
+            "headline": hook["headline"],
+            "subline": hook.get("subline") or "",
+            "description": description,
             "template": template,
             "guid": guid,
             "filename": filename,
@@ -429,7 +462,7 @@ def generate_day(day: datetime, pages: list[dict], schedule: dict, codes: dict) 
         }
         day_used.add(page["slug"])
         created.append(pin)
-        print(f"pins  {when.strftime('%Y-%m-%d %H:%M %Z')}  {page['slug']}  {headline}")
+        print(f"pins  {when.strftime('%Y-%m-%d %H:%M %Z')}  {page['slug']}  {hook['headline']}")
     return created
 
 
@@ -438,6 +471,7 @@ def main() -> int:
     parser.add_argument("--date", help="London date YYYY-MM-DD (default: today)")
     parser.add_argument("--tomorrow", action="store_true", help="Also generate the next London day")
     parser.add_argument("--today", action="store_true", help="Generate today (default if no --date)")
+    parser.add_argument("--rewrite", action="store_true", help="Rewrite pins for the chosen days")
     args = parser.parse_args()
 
     pages = load_pages()
@@ -462,7 +496,7 @@ def main() -> int:
 
     created_any = False
     for day in days:
-        created = generate_day(day, pages, schedule, codes)
+        created = generate_day(day, pages, schedule, codes, rewrite=args.rewrite)
         created_any = created_any or bool(created)
 
     write_feed(schedule)
