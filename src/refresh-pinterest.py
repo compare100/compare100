@@ -273,7 +273,10 @@ def main() -> int:
             shutil.copy2(canon, dest)
         length = os.path.getsize(dest)
         url = f"{SITE}/pins/{new_name}"
-        pub_date = rfc822(now)
+        # Hourly pins keep their scheduled pubDate. A fresh timestamp would
+        # publish every rewritten pin at once, before its London hour.
+        existing_pub = item_text(item_xml, "pubDate")
+        pub_date = existing_pub or rfc822(now)
         new_item = rewrite_item(item_xml, new_guid, pub_date, url, mime, length)
         if new_item == item_xml:
             raise SystemExit(f"ERROR   failed to rewrite Pinterest item {slug}")
