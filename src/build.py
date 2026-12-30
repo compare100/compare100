@@ -146,8 +146,6 @@ _TRADEMARK_REMOVED = {
     'lloyds-bank-club-lloyds-account',
     'lloyds-bank-mortgage-deals',
     'lloyds-bank-personal-loan',
-    # Scottish Widows is a Lloyds Banking Group brand. Same notice, same 410.
-    'scottish-widows-pension',
 }
 
 # Withdrawn 6 December 2026 on Andy's instruction, and handled the OPPOSITE way to
@@ -264,20 +262,6 @@ for _p in posts + pages:
             _ll_hits += 1
 if _ll_hits:
     print(f'scrub   brand removed from {_ll_hits} source field(s) on sibling pages')
-
-# Drop internal links to the withdrawn Scottish Widows page. The related-card
-# grid is built from bycat after REMOVED, so this only has to catch body copy.
-_SW_LINK = re.compile(
-    r'<a[^>]*href="[^"]*scottish-widows-pension/?"[^>]*>.*?</a>', re.I | re.S)
-_sw_hits = 0
-for _p in posts + pages:
-    for _f in ('content', 'excerpt'):
-        _v = _p.get(_f)
-        if isinstance(_v, str) and 'scottish-widows-pension' in _v:
-            _p[_f] = _SW_LINK.sub('', _v)
-            _sw_hits += 1
-if _sw_hits:
-    print(f'scrub   Scottish Widows links removed from {_sw_hits} source field(s)')
 
 # ---- affiliate link overrides -------------------------------------------
 # Paste your network deeplinks into the 'your_affiliate_url' column of

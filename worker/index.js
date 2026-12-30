@@ -217,7 +217,6 @@ export default {
       "/lloyds-bank-mortgage-deals/",
       // /lloyds-bank-personal-loan/ is not 410. Andy, 30 December 2026:
       // it 301s to /uk-personal-loan-calculator/ via _redirects.
-      "/scottish-widows-pension/",
       // the WordPress-era dated URLs that used to 301 into them
       "/2025/04/21/lloyds-bank-cash-isa/",
       "/2025/04/21/lloyds-bank-club-lloyds-account/",
