@@ -407,5 +407,10 @@
 /tag/family-camping/  /category/travel/campsites-and-resorts/  301
 /carphone-warehouse-no-contract-phones/  /carphone-warehouse-phones/  301
 /category/mobile-phones/page/3/  /compare-uk-mobile-deals/  301
-/category/house/  /  301
+# /category/house/ has no live hub. The Worker answers 410.
 /category/toplisting/  /  301
+# Lloyds Bank content stays unpublished. Andy, 30 December 2026: the old
+# personal-loan URL 301s to the loan calculator instead of answering 410.
+/lloyds-bank-personal-loan/  /uk-personal-loan-calculator/  301
+/lloyds-bank-personal-loan  /uk-personal-loan-calculator/  301
+/2025/04/21/lloyds-bank-personal-loan/  /uk-personal-loan-calculator/  301
