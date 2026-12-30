@@ -148,5 +148,58 @@ class GenerateDayFillTest(unittest.TestCase):
         self.assertNotIn(retired["guid"], self.codes.get("assigned", {}))
 
 
+class WriteFeedIdentityTest(unittest.TestCase):
+    def test_rewrite_keeps_published_guid_and_image(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        pins_dir = os.path.join(tmp.name, "pins")
+        os.makedirs(pins_dir)
+        feed = os.path.join(tmp.name, "pinterest.xml")
+        published = "amazon-smart-things-2026-12-30-v3"
+        with open(os.path.join(pins_dir, f"{published}.png"), "wb") as fh:
+            fh.write(b"published-png")
+        with open(os.path.join(pins_dir, "pin-20261231-07-amazon-smart-things.png"), "wb") as fh:
+            fh.write(b"schedule-png")
+        with open(feed, "w", encoding="utf-8") as fh:
+            fh.write(
+                '<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n'
+                "<channel>\n"
+                "<item>\n"
+                "<title>Smart home kit: four years of security updates</title>\n"
+                "<link>https://compare100.com/amazon-smart-things/?711016</link>\n"
+                "<description>Old description. Ad. Info only, not advice.</description>\n"
+                f'<guid isPermaLink="false">{published}</guid>\n'
+                "<pubDate>Thu, 31 Dec 2026 07:00:00 +0000</pubDate>\n"
+                f'<enclosure url="https://compare100.com/pins/{published}.png" type="image/png" length="13"/>\n'
+                f'<media:content url="https://compare100.com/pins/{published}.png" medium="image"/>\n'
+                "</item>\n"
+                "</channel>\n"
+                "</rss>\n"
+            )
+        schedule = {
+            "pins": [
+                {
+                    "when": "2026-12-31T07:00:00+00:00",
+                    "slug": "amazon-smart-things",
+                    "headline": "Smart lighting to set the mood in every room",
+                    "description": "Explore smart bulbs and lightstrips. Ad. Info only, not advice.",
+                    "guid": "pin-20261231-07-amazon-smart-things",
+                    "filename": "pin-20261231-07-amazon-smart-things.png",
+                    "code": "711016",
+                    "pubDate": "Thu, 31 Dec 2026 07:00:00 +0000",
+                }
+            ]
+        }
+        with patch.object(generate, "FEED", feed), patch.object(generate, "PINS", pins_dir):
+            generate.write_feed(schedule)
+        xml = open(feed, encoding="utf-8").read()
+        self.assertIn(f"<guid isPermaLink=\"false\">{published}</guid>", xml)
+        self.assertIn(f"https://compare100.com/pins/{published}.png", xml)
+        self.assertIn("Smart lighting to set the mood in every room", xml)
+        self.assertNotIn("pin-20261231-07-amazon-smart-things", xml)
+        self.assertIn('length="13"', xml)
+
+
 if __name__ == "__main__":
     unittest.main()

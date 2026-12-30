@@ -1,7 +1,7 @@
 # Pin photo credits
 
 Most photos are from Unsplash and used under the Unsplash License.
-`train-1.jpg` is from Pexels and used under the Pexels License.
+Some pin photos are from Pexels and used under the Pexels License.
 Commercial use is allowed. Attribution is not required.
 
 Unsplash Licence: https://unsplash.com/license
@@ -37,9 +37,9 @@ Pexels Licence: https://www.pexels.com/license/
 - `kitchen-1.jpg` and related copies: https://unsplash.com/photos/1556911220-bff31c812dba  
   Source image: https://images.unsplash.com/photo-1556911220-bff31c812dba
   Licence: Unsplash License, https://unsplash.com/license
-- `kitchen-2.jpg` and related copies: https://unsplash.com/photos/1556909114-f6e7ad7d3136  
-  Source image: https://images.unsplash.com/photo-1556909114-f6e7ad7d3136
-  Licence: Unsplash License, https://unsplash.com/license
+- `kitchen-2.jpg`: https://www.pexels.com/photo/espresso-machine-brewing-coffee-in-kitchen-29162221/  
+  Source image: https://images.pexels.com/photos/29162221/pexels-photo-29162221.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
 - `kitchen-3.jpg` and related copies: https://unsplash.com/photos/1556912173-46c336c7fd55  
   Source image: https://images.unsplash.com/photo-1556912173-46c336c7fd55
   Licence: Unsplash License, https://unsplash.com/license
@@ -49,9 +49,9 @@ Pexels Licence: https://www.pexels.com/license/
 - `fashion-2.jpg` and related copies: https://unsplash.com/photos/1490481651871-ab68de25d43d  
   Source image: https://images.unsplash.com/photo-1490481651871-ab68de25d43d
   Licence: Unsplash License, https://unsplash.com/license
-- `fashion-3.jpg` and related copies: https://unsplash.com/photos/1520639888713-7851133b1ed0  
-  Source image: https://images.unsplash.com/photo-1520639888713-7851133b1ed0
-  Licence: Unsplash License, https://unsplash.com/license
+- `fashion-3.jpg`: https://www.pexels.com/photo/botin-natural-27256457/  
+  Source image: https://images.pexels.com/photos/27256457/pexels-photo-27256457.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
 - `computer-1.jpg` and related copies: https://unsplash.com/photos/1496181133206-80ce9b88a853  
   Source image: https://images.unsplash.com/photo-1496181133206-80ce9b88a853
   Licence: Unsplash License, https://unsplash.com/license
@@ -70,15 +70,15 @@ Pexels Licence: https://www.pexels.com/license/
 - `fitness-3.jpg` and related copies: https://unsplash.com/photos/1576243345690-4e4b79b63288  
   Source image: https://images.unsplash.com/photo-1576243345690-4e4b79b63288
   Licence: Unsplash License, https://unsplash.com/license
-- `vacuum-1.jpg` and related copies: https://unsplash.com/photos/1558317374-067fb5f30001  
-  Source image: https://images.unsplash.com/photo-1558317374-067fb5f30001
-  Licence: Unsplash License, https://unsplash.com/license
-- `vacuum-2.jpg` and related copies: https://unsplash.com/photos/1527515637462-cff94eecc1ac  
-  Source image: https://images.unsplash.com/photo-1527515637462-cff94eecc1ac
-  Licence: Unsplash License, https://unsplash.com/license
-- `vacuum-3.jpg` and related copies: https://unsplash.com/photos/1581578731548-c64695cc6952  
-  Source image: https://images.unsplash.com/photo-1581578731548-c64695cc6952
-  Licence: Unsplash License, https://unsplash.com/license
+- `vacuum-1.jpg`: https://www.pexels.com/photo/4120479/  
+  Source image: https://images.pexels.com/photos/4120479/pexels-photo-4120479.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `vacuum-2.jpg`: https://www.pexels.com/photo/a-vacuum-cleaner-on-carpet-9462133/  
+  Source image: https://images.pexels.com/photos/9462133/pexels-photo-9462133.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `vacuum-3.jpg`: https://www.pexels.com/photo/blue-vacuum-cleaner-on-white-fur-carpet-9462316/  
+  Source image: https://images.pexels.com/photos/9462316/pexels-photo-9462316.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
 - `furniture-1.jpg` and related copies: https://unsplash.com/photos/1555041469-a586c61ea9bc  
   Source image: https://images.unsplash.com/photo-1555041469-a586c61ea9bc
   Licence: Unsplash License, https://unsplash.com/license
@@ -124,24 +124,42 @@ Pexels Licence: https://www.pexels.com/license/
 - `phone-3.jpg` and related copies: https://unsplash.com/photos/1523206489230-c012c64b2b48  
   Source image: https://images.unsplash.com/photo-1523206489230-c012c64b2b48
   Licence: Unsplash License, https://unsplash.com/license
-- `smart-1.jpg` and related copies: https://unsplash.com/photos/1558002038-1055907df827  
-  Source image: https://images.unsplash.com/photo-1558002038-1055907df827
-  Licence: Unsplash License, https://unsplash.com/license
-- `smart-2.jpg` and related copies: https://unsplash.com/photos/1558089687-f282ffcbc126  
-  Source image: https://images.unsplash.com/photo-1558089687-f282ffcbc126
-  Licence: Unsplash License, https://unsplash.com/license
-- `smart-3.jpg` and related copies: https://unsplash.com/photos/1606904825846-647eb07f5be2  
-  Source image: https://images.unsplash.com/photo-1606904825846-647eb07f5be2
-  Licence: Unsplash License, https://unsplash.com/license
-- `tv-1.jpg` and related copies: https://unsplash.com/photos/1593359677879-a4bb92f829d1  
-  Source image: https://images.unsplash.com/photo-1593359677879-a4bb92f829d1
-  Licence: Unsplash License, https://unsplash.com/license
-- `tv-2.jpg` and related copies: https://unsplash.com/photos/1593784991095-a205069470b6  
-  Source image: https://images.unsplash.com/photo-1593784991095-a205069470b6
-  Licence: Unsplash License, https://unsplash.com/license
-- `tv-3.jpg` and related copies: https://unsplash.com/photos/1571415060716-baff5f717c37  
-  Source image: https://images.unsplash.com/photo-1571415060716-baff5f717c37
-  Licence: Unsplash License, https://unsplash.com/license
+- `smart-1.jpg`: https://www.pexels.com/photo/led-10196789/  
+  Source image: https://images.pexels.com/photos/10196789/pexels-photo-10196789.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `smart-2.jpg`: https://www.pexels.com/photo/cozy-bedroom-lamp-casting-warm-glow-34036477/  
+  Source image: https://images.pexels.com/photos/34036477/pexels-photo-34036477.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `smart-3.jpg`: https://www.pexels.com/photo/smart-home-motion-sensor-17547230/  
+  Source image: https://images.pexels.com/photos/17547230/pexels-photo-17547230.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `tv-1.jpg`: https://www.pexels.com/photo/modern-tv-set-hanging-on-wall-6316063/  
+  Source image: https://images.pexels.com/photos/6316063/pexels-photo-6316063.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `tv-2.jpg`: https://www.pexels.com/photo/3016428/  
+  Source image: https://images.pexels.com/photos/3016428/pexels-photo-3016428.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `tv-3.jpg`: https://www.pexels.com/photo/8089166/  
+  Source image: https://images.pexels.com/photos/8089166/pexels-photo-8089166.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `kids_fashion-1.jpg`: https://www.pexels.com/photo/cozy-children-s-sweater-on-wooden-hanger-28259745/  
+  Source image: https://images.pexels.com/photos/28259745/pexels-photo-28259745.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `kids_fashion-2.jpg`: https://www.pexels.com/photo/children-s-fashion-clothing-on-unique-hangers-28907988/  
+  Source image: https://images.pexels.com/photos/28907988/pexels-photo-28907988.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `kids_fashion-3.jpg`: https://www.pexels.com/photo/clothes-in-wardrobe-19008043/  
+  Source image: https://images.pexels.com/photos/19008043/pexels-photo-19008043.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `mens_fashion-1.jpg`: https://www.pexels.com/photo/coat-hanging-on-hangers-16008693/  
+  Source image: https://images.pexels.com/photos/16008693/pexels-photo-16008693.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `mens_fashion-2.jpg`: https://www.pexels.com/photo/cozy-blue-and-white-sweaters-on-wooden-hangers-37420552/  
+  Source image: https://images.pexels.com/photos/37420552/pexels-photo-37420552.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
+- `mens_fashion-3.jpg`: https://www.pexels.com/photo/clothes-rack-with-warm-jacket-amidst-hanging-curtains-6045049/  
+  Source image: https://images.pexels.com/photos/6045049/pexels-photo-6045049.jpeg
+  Licence: Pexels License, https://www.pexels.com/license/
 - `parts-1.jpg` and related copies: https://unsplash.com/photos/1487754180451-c456f719a1fc  
   Source image: https://images.unsplash.com/photo-1487754180451-c456f719a1fc
   Licence: Unsplash License, https://unsplash.com/license
