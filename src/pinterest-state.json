@@ -187,10 +187,10 @@
       "sha256": "44da41726a17cc76233b9a3ffb1eb783ac75fed870a3707faea925ebf9a42586"
     },
     "amazon-smart-things": {
-      "filename": "pin-20261231-07-amazon-smart-things.png",
-      "guid": "pin-20261231-07-amazon-smart-things",
+      "filename": "amazon-smart-things-2026-12-30-v3.png",
+      "guid": "amazon-smart-things-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "sha256": "4628ecd36e1af87659a6a0f4e2beb93aa63bd58899193504ceffe847dbb75423"
+      "sha256": "c3671b4b12b7cf85c9002f230f4584a3911d1471da12eae923a5f2d6f39351c1"
     },
     "amazon-smart-things-2026-12-30-v2": {
       "filename": "amazon-smart-things-2026-12-30-v2.png",
@@ -202,7 +202,7 @@
       "filename": "amazon-smart-things-2026-12-30-v3.png",
       "guid": "amazon-smart-things-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "sha256": "c0705e7a922a72799832615fcfd6cdf240091ad0c69ebaa8e05cdf084732d292"
+      "sha256": "c3671b4b12b7cf85c9002f230f4584a3911d1471da12eae923a5f2d6f39351c1"
     },
     "amazon-smart-things-2026-12-30-v4": {
       "filename": "amazon-smart-things-2026-12-30-v4.png",
@@ -211,10 +211,10 @@
       "sha256": "c3671b4b12b7cf85c9002f230f4584a3911d1471da12eae923a5f2d6f39351c1"
     },
     "amazon-televisions": {
-      "filename": "pin-20261231-13-amazon-televisions.png",
-      "guid": "pin-20261231-13-amazon-televisions",
+      "filename": "amazon-televisions-2026-12-30-v3.png",
+      "guid": "amazon-televisions-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
-      "sha256": "a60b5d96ada72552a36e6cf4a318438991ee0b5c510e7ce95047b0b73a7540c5"
+      "sha256": "3abe72c943411f0ec9c42321e574692e57e1d8b5ac581ea061500edc44f43b1f"
     },
     "amazon-televisions-2026-12-30-v2": {
       "filename": "amazon-televisions-2026-12-30-v2.png",
@@ -226,7 +226,7 @@
       "filename": "amazon-televisions-2026-12-30-v3.png",
       "guid": "amazon-televisions-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
-      "sha256": "2dbdfb7364e08b56e8e16a8fd5cb1594517b240066ae1156c8d35ed9115f7d8d"
+      "sha256": "3abe72c943411f0ec9c42321e574692e57e1d8b5ac581ea061500edc44f43b1f"
     },
     "amazon-televisions-2026-12-30-v4": {
       "filename": "amazon-televisions-2026-12-30-v4.png",
@@ -235,10 +235,10 @@
       "sha256": "3abe72c943411f0ec9c42321e574692e57e1d8b5ac581ea061500edc44f43b1f"
     },
     "amazon-womens-fashion": {
-      "filename": "pin-20261231-14-amazon-womens-fashion.png",
-      "guid": "pin-20261231-14-amazon-womens-fashion",
+      "filename": "amazon-womens-fashion-2026-12-30-v3.png",
+      "guid": "amazon-womens-fashion-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
-      "sha256": "463f53c2a35d77005031257c0fec0622432facb2dfc61c4b9e34120bf151e726"
+      "sha256": "8819a422065ceb72247143179846baddc82ac1aab5ef109fe23592db151cf43c"
     },
     "amazon-womens-fashion-2026-12-30-v2": {
       "filename": "amazon-womens-fashion-2026-12-30-v2.png",
@@ -250,7 +250,7 @@
       "filename": "amazon-womens-fashion-2026-12-30-v3.png",
       "guid": "amazon-womens-fashion-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
-      "sha256": "8a78f1ad4b1ef72035e6f4eca39d910996e250f42240a041af1bbcc5bf8cbf69"
+      "sha256": "8819a422065ceb72247143179846baddc82ac1aab5ef109fe23592db151cf43c"
     },
     "amazon-womens-fashion-2026-12-30-v4": {
       "filename": "amazon-womens-fashion-2026-12-30-v4.png",
