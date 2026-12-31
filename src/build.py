@@ -3345,7 +3345,7 @@ LOAN_HOOK_TOP = (
     '<tr class="lhw"><td>&pound;7,500</td><td>6.8%</td><td>&pound;8,825.19</td></tr>'
     '</tbody></table>'
     '<a class="lhcta" href="#plc-calc">Check your own loan in the calculator</a>'
-    '<p class="lhnote">Example UK high-street lender rates over 5 years, checked 22 December 2026. '
+    '<p class="lhnote">Example UK high-street lender rates over 5 years, checked 31 December 2026. '
     'Your rate depends on the lender. Info only, not advice.</p>'
     '</section>'
 )
@@ -3534,7 +3534,7 @@ article .plc-meta{margin-bottom:12px;padding-bottom:10px}
 <thead><tr><th scope="col">Lender</th><th scope="col">APR</th><th scope="col">Monthly repayment</th><th scope="col">Total repayable</th><th scope="col">Total interest</th></tr></thead>
 <tbody id="plc-compare"></tbody>
 </table>
-<p class="plc-note">Only published rates for the selected amount and term are calculated here. Your own quote may be higher. Santander, Barclays and NatWest figures were checked on 22 December 2026; Tesco Bank figures were last recorded on 8 November 2026.</p>
+<p class="plc-note">Only published rates for the selected amount and term are calculated here. Your own quote may be higher. Santander, Barclays, NatWest and Tesco Bank figures were checked on 31 December 2026.</p>
 
 <details id="plc-terms-details" open>
 <summary>Compare every term from 1 to 7 years</summary>
@@ -3932,7 +3932,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
         if p.get('slug') == 'uk-personal-loan-calculator':
             body = (LOAN_HOOK_TOP + f'<h1>{esc(p["title"])}</h1>'
                     '<div class="meta plc-meta">By <a href="/about-us/#andrew-king">Andrew King</a>, Compare100.com. '
-                    'Rates checked 30 December 2026 &middot; '
+                    'Rates checked 31 December 2026 &middot; '
                     'Runs in your browser, no credit check &middot; '
                     '<a href="#how-we-calculate">How we calculate</a></div>'
                     + p.get('intro', '') + personal_loan_cta() + calc
