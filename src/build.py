@@ -3356,6 +3356,22 @@ LOAN_HOOK_TOP = (
 # Every figure is already on this page (ABI motor figures for July to September
 # 2026, published 9 November 2026, checked 28 December 2026). Colours are the
 # site palette only.
+CAR_RENEWAL_SOCIAL_EXAMPLE = (
+    '<section id="renewal-example" style="border:1px solid #cfe1fb;border-left:5px solid #1d4ed8;'
+    'border-radius:10px;background:#f2f7ff;padding:12px 14px;margin:2px 0 14px;color:#16202c">'
+    '<p style="margin:0 0 6px"><strong>Example: your £640 car insurance renewal</strong></p>'
+    '<table><caption>Example figures for illustration only, not a quote from a specific insurer.</caption>'
+    '<thead><tr><th scope="col">Example item</th><th scope="col">Amount</th></tr></thead>'
+    '<tbody><tr><td>Example renewal</td><td>£640</td></tr>'
+    '<tr><td>Example fresh quote</td><td>£560</td></tr>'
+    '<tr><td>Example difference staying in your pocket</td><td>£80</td></tr></tbody></table>'
+    '<p style="margin:8px 0 0">The average UK motor insurance premium was £562 from July to September 2026, '
+    'across more than 28 million policies, according to the '
+    '<a href="https://www.abi.org.uk/media-hub/news-post/motor-insurance-payouts-remain-at-32-billion-for-second-consecutive-quarter">'
+    'Association of British Insurers</a> (published 9 November 2026).</p>'
+    '</section>'
+)
+
 RENEWAL_ANSWER_TOP = (
     '<style>.cir-top{border:1px solid #cfe1fb;border-left:5px solid var(--brand);border-radius:10px;background:#f2f7ff;padding:8px 10px 6px;margin:2px 0 14px}'
     '.cir-top .cir-hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 3px}'
@@ -3952,6 +3968,7 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
             _answer = (p.get('answer') or '').strip()
             body = (f'<h1>{esc(p["title"])}</h1>'
                     + (f'<div class="answer">{_answer}</div>' if _answer else '')
+                    + CAR_RENEWAL_SOCIAL_EXAMPLE
                     + _meta
                     + disclosure_for(p) + render_alt_jump(p['slug'])
                     + facts + render_alt_table(p['slug'])
