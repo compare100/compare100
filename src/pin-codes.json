@@ -3,7 +3,7 @@
     "start": 711000,
     "end": 719999
   },
-  "next": 711047,
+  "next": 711063,
   "assigned": {
     "pin-20261230-07-admiral-car-insurance-review": {
       "code": "711000",
@@ -239,6 +239,86 @@
       "code": "711046",
       "slug": "purple-parking-airport-parking",
       "when": "2026-12-30T22:00:00+00:00"
+    },
+    "pin-20270101-07-admiral-car-insurance-review": {
+      "code": "711047",
+      "slug": "admiral-car-insurance-review",
+      "when": "2027-01-01T07:00:00+00:00"
+    },
+    "pin-20270101-08-amazon-appliances": {
+      "code": "711048",
+      "slug": "amazon-appliances",
+      "when": "2027-01-01T08:00:00+00:00"
+    },
+    "pin-20270101-09-backpackers-com-hostels": {
+      "code": "711049",
+      "slug": "backpackers-com-hostels",
+      "when": "2027-01-01T09:00:00+00:00"
+    },
+    "pin-20270101-10-admiral-home-insurance-review": {
+      "code": "711050",
+      "slug": "admiral-home-insurance-review",
+      "when": "2027-01-01T10:00:00+00:00"
+    },
+    "pin-20270101-11-aldermore-savings-account": {
+      "code": "711051",
+      "slug": "aldermore-savings-account",
+      "when": "2027-01-01T11:00:00+00:00"
+    },
+    "pin-20270101-12-compare-uk-mobile-deals": {
+      "code": "711052",
+      "slug": "compare-uk-mobile-deals",
+      "when": "2027-01-01T12:00:00+00:00"
+    },
+    "pin-20270101-13-trainline-train-tickets": {
+      "code": "711053",
+      "slug": "trainline-train-tickets",
+      "when": "2027-01-01T13:00:00+00:00"
+    },
+    "pin-20270101-14-amazon-computers": {
+      "code": "711054",
+      "slug": "amazon-computers",
+      "when": "2027-01-01T14:00:00+00:00"
+    },
+    "pin-20270101-15-amazon-floorcare": {
+      "code": "711055",
+      "slug": "amazon-floorcare",
+      "when": "2027-01-01T15:00:00+00:00"
+    },
+    "pin-20270101-16-amazon-furniture": {
+      "code": "711056",
+      "slug": "amazon-furniture",
+      "when": "2027-01-01T16:00:00+00:00"
+    },
+    "pin-20270101-17-amazon-gaming-and-accessories": {
+      "code": "711057",
+      "slug": "amazon-gaming-and-accessories",
+      "when": "2027-01-01T17:00:00+00:00"
+    },
+    "pin-20270101-18-amazon-groceries": {
+      "code": "711058",
+      "slug": "amazon-groceries",
+      "when": "2027-01-01T18:00:00+00:00"
+    },
+    "pin-20270101-19-amazon-health-and-beauty": {
+      "code": "711059",
+      "slug": "amazon-health-and-beauty",
+      "when": "2027-01-01T19:00:00+00:00"
+    },
+    "pin-20270101-20-amazon-mens-fashion": {
+      "code": "711060",
+      "slug": "amazon-mens-fashion",
+      "when": "2027-01-01T20:00:00+00:00"
+    },
+    "pin-20270101-21-coverwise-travel-insurance": {
+      "code": "711061",
+      "slug": "coverwise-travel-insurance",
+      "when": "2027-01-01T21:00:00+00:00"
+    },
+    "pin-20270101-22-game-over-bean-bags": {
+      "code": "711062",
+      "slug": "game-over-bean-bags",
+      "when": "2027-01-01T22:00:00+00:00"
     }
   }
 }
