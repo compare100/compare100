@@ -3935,11 +3935,24 @@ def render_rewritten(p, pc, parent, cr, sibs, cta=None):
                 + _meta_line
                 + p.get('intro','') + calc + facts + secs + faq_html)
         if p.get('slug') == 'car-insurance-renewal-went-up-uk':
+            # Reuse the exact commission CTA from /admiral-car-insurance-review/.
+            _adm = next(x for x in posts if x['slug'] == 'admiral-car-insurance-review')
+            _adm_rw = REWRITTEN.get(_adm['slug']) or {}
+            _adm_btn = (_adm_rw.get('btn') or '').strip() or _adm['btn']
+            _adm_note = ('We may earn a commission. It costs you nothing extra.'
+                         if not _adm_rw.get('disclosure') else 'It costs you nothing extra.')
+            _renewal_primary = ''
+            if _adm['offer_url']:
+                _renewal_primary = (
+                    f'<div class="cta"><div><strong>{esc("Check what you would pay")}</strong>'
+                    f'<span>Opens {esc(_adm["title"])} in a new tab. {_adm_note}</span></div>'
+                    f'<a class="btn" href="{_adm["offer_url"]}" rel="sponsored nofollow noopener" '
+                    f'target="_blank" data-partner="{esc(_adm["slug"])}">{esc(_adm_btn)}</a></div>')
             body = (f'<h1>{esc(p["title"])}</h1>'
                     + _meta_line
                     + RENEWAL_ANSWER_TOP
                     + disclosure_for(p)
-                    + p.get('intro','') + render_alt_table(p['slug'])
+                    + p.get('intro','') + _renewal_primary + render_alt_table(p['slug'])
                     + calc + facts + secs + faq_html
                     + '<p>Compare100 is an independent UK comparison site, run by one person and paid by '
                       'affiliate commission. We do not sell, arrange or advise on financial products, so we '
