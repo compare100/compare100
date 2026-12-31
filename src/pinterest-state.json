@@ -468,6 +468,12 @@
       "pubDate": "Thu, 31 Dec 2026 22:00:00 +0000",
       "sha256": "2ec3db1ed2356b32a1709ff3c299f76cb302364634ea37cc5498f088db765923"
     },
+    "coverwise-travel-insurance": {
+      "filename": "pin-20270101-21-coverwise-travel-insurance.png",
+      "guid": "pin-20270101-21-coverwise-travel-insurance",
+      "pubDate": "Fri, 01 Jan 2027 21:00:00 +0000",
+      "sha256": "33a2e9b407b25ca2476667d68165fcdb7f8c2c002f38464147daa7b363200572"
+    },
     "coverwise-travel-insurance-2027-01-02-v2": {
       "filename": "coverwise-travel-insurance-2027-01-02-v2.png",
       "guid": "coverwise-travel-insurance-2027-01-02-v2",
@@ -491,6 +497,12 @@
       "guid": "cynergy-bank-savings-account-2026-12-30-v3",
       "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000",
       "sha256": "2247cef2302efb50472d15c7745e6a8da5012f3c57c3b4720aeec6e2eda44265"
+    },
+    "game-over-bean-bags": {
+      "filename": "pin-20270101-22-game-over-bean-bags.png",
+      "guid": "pin-20270101-22-game-over-bean-bags",
+      "pubDate": "Fri, 01 Jan 2027 22:00:00 +0000",
+      "sha256": "49b40eb801f1821a2b6c7d727e0384b99c84cb71ab8acd452e982c800cab4678"
     },
     "hey-broadband": {
       "filename": "pin-20261231-11-hey-broadband.png",
@@ -839,6 +851,102 @@
       "guid": "pin-20261231-22-compare-uk-travel-deals",
       "pubDate": "Thu, 31 Dec 2026 22:00:00 +0000",
       "sha256": "62929572fd0fb5420523b284aa5a20b6b91185f4bf3568a2a7cb6fea6e72b0aa"
+    },
+    "pin-20270101-07-admiral-car-insurance-review": {
+      "filename": "pin-20270101-07-admiral-car-insurance-review.png",
+      "guid": "pin-20270101-07-admiral-car-insurance-review",
+      "pubDate": "Fri, 01 Jan 2027 07:00:00 +0000",
+      "sha256": "5b1b568253879ab098cf3abc1ed8d634521f179ee68782de8eeb352cb9ae6a60"
+    },
+    "pin-20270101-08-amazon-appliances": {
+      "filename": "pin-20270101-08-amazon-appliances.png",
+      "guid": "pin-20270101-08-amazon-appliances",
+      "pubDate": "Fri, 01 Jan 2027 08:00:00 +0000",
+      "sha256": "0fc61372858f5352d19fd012377342d93e0b95520b66e1e672d807a38b52105f"
+    },
+    "pin-20270101-09-backpackers-com-hostels": {
+      "filename": "pin-20270101-09-backpackers-com-hostels.png",
+      "guid": "pin-20270101-09-backpackers-com-hostels",
+      "pubDate": "Fri, 01 Jan 2027 09:00:00 +0000",
+      "sha256": "e252ae172f31cffa53a18b20c0421375fc3e6a4e1a26178d90480a0b8a9b0024"
+    },
+    "pin-20270101-10-admiral-home-insurance-review": {
+      "filename": "pin-20270101-10-admiral-home-insurance-review.png",
+      "guid": "pin-20270101-10-admiral-home-insurance-review",
+      "pubDate": "Fri, 01 Jan 2027 10:00:00 +0000",
+      "sha256": "0b0617f873c658ef3933c276e219b414fabed1e8ff2daeffd92cfcf5e9fa1c1d"
+    },
+    "pin-20270101-11-aldermore-savings-account": {
+      "filename": "pin-20270101-11-aldermore-savings-account.png",
+      "guid": "pin-20270101-11-aldermore-savings-account",
+      "pubDate": "Fri, 01 Jan 2027 11:00:00 +0000",
+      "sha256": "e359eb8fe54941eb4c361d5d2dcab2c51154670a06899f4174dc9503c2ae685c"
+    },
+    "pin-20270101-12-compare-uk-mobile-deals": {
+      "filename": "pin-20270101-12-compare-uk-mobile-deals.png",
+      "guid": "pin-20270101-12-compare-uk-mobile-deals",
+      "pubDate": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "sha256": "2943eab0f22789a388e8ae931e94789e8457bfbf4d9ecb4f6c384ba113ba8d0f"
+    },
+    "pin-20270101-13-trainline-train-tickets": {
+      "filename": "pin-20270101-13-trainline-train-tickets.png",
+      "guid": "pin-20270101-13-trainline-train-tickets",
+      "pubDate": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "sha256": "1b9c400baf7edf711e6b1d6e6568028424daf2f53af35fb5b9a0742ec0ca5873"
+    },
+    "pin-20270101-14-amazon-computers": {
+      "filename": "pin-20270101-14-amazon-computers.png",
+      "guid": "pin-20270101-14-amazon-computers",
+      "pubDate": "Fri, 01 Jan 2027 14:00:00 +0000",
+      "sha256": "4f56285bd38ed00025194c8905e05b6684ea38adf95466740d3b4b4359a2b211"
+    },
+    "pin-20270101-15-amazon-floorcare": {
+      "filename": "pin-20270101-15-amazon-floorcare.png",
+      "guid": "pin-20270101-15-amazon-floorcare",
+      "pubDate": "Fri, 01 Jan 2027 15:00:00 +0000",
+      "sha256": "4116be749fa7d55156ced350ae638270c0ddc936b71f47a473fa32b532708b74"
+    },
+    "pin-20270101-16-amazon-furniture": {
+      "filename": "pin-20270101-16-amazon-furniture.png",
+      "guid": "pin-20270101-16-amazon-furniture",
+      "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "sha256": "28800c321ab6cdab551fd759c074082507b9320d7f3036c698372b0ef10bfa1c"
+    },
+    "pin-20270101-17-amazon-gaming-and-accessories": {
+      "filename": "pin-20270101-17-amazon-gaming-and-accessories.png",
+      "guid": "pin-20270101-17-amazon-gaming-and-accessories",
+      "pubDate": "Fri, 01 Jan 2027 17:00:00 +0000",
+      "sha256": "475dc5adc4aa8b4056073392e10efd36e2eea5b85095679e82537dc7e4fdad4b"
+    },
+    "pin-20270101-18-amazon-groceries": {
+      "filename": "pin-20270101-18-amazon-groceries.png",
+      "guid": "pin-20270101-18-amazon-groceries",
+      "pubDate": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "sha256": "0d296d05eb936a9cfded5e368963cb06b4e6c0d97a19fe3aaa984adf5ed5b029"
+    },
+    "pin-20270101-19-amazon-health-and-beauty": {
+      "filename": "pin-20270101-19-amazon-health-and-beauty.png",
+      "guid": "pin-20270101-19-amazon-health-and-beauty",
+      "pubDate": "Fri, 01 Jan 2027 19:00:00 +0000",
+      "sha256": "8044353e05201745c0d30669168855b97fb898fa790e388996abb3a4e31458e8"
+    },
+    "pin-20270101-20-amazon-mens-fashion": {
+      "filename": "pin-20270101-20-amazon-mens-fashion.png",
+      "guid": "pin-20270101-20-amazon-mens-fashion",
+      "pubDate": "Fri, 01 Jan 2027 20:00:00 +0000",
+      "sha256": "277e8680670d693a500dec306e23533d58190b89f9cc4bc919edbf4dcdcb67a7"
+    },
+    "pin-20270101-21-coverwise-travel-insurance": {
+      "filename": "pin-20270101-21-coverwise-travel-insurance.png",
+      "guid": "pin-20270101-21-coverwise-travel-insurance",
+      "pubDate": "Fri, 01 Jan 2027 21:00:00 +0000",
+      "sha256": "33a2e9b407b25ca2476667d68165fcdb7f8c2c002f38464147daa7b363200572"
+    },
+    "pin-20270101-22-game-over-bean-bags": {
+      "filename": "pin-20270101-22-game-over-bean-bags.png",
+      "guid": "pin-20270101-22-game-over-bean-bags",
+      "pubDate": "Fri, 01 Jan 2027 22:00:00 +0000",
+      "sha256": "49b40eb801f1821a2b6c7d727e0384b99c84cb71ab8acd452e982c800cab4678"
     },
     "purple-parking-airport-parking": {
       "filename": "pin-20261230-22-purple-parking-airport-parking.png",
