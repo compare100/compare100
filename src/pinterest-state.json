@@ -504,6 +504,12 @@
       "pubDate": "Fri, 01 Jan 2027 22:00:00 +0000",
       "sha256": "49b40eb801f1821a2b6c7d727e0384b99c84cb71ab8acd452e982c800cab4678"
     },
+    "gusto-camp-campsites-and-resorts": {
+      "filename": "pin-20270102-07-gusto-camp-campsites-and-resorts.png",
+      "guid": "pin-20270102-07-gusto-camp-campsites-and-resorts",
+      "pubDate": "Sat, 02 Jan 2027 07:00:00 +0000",
+      "sha256": "b21f06a9f16dbd9ba9cb8bce5bc5eb774945ab80622b3f1ba41bc9ee8a16eb5a"
+    },
     "hey-broadband": {
       "filename": "pin-20261231-11-hey-broadband.png",
       "guid": "pin-20261231-11-hey-broadband",
@@ -546,6 +552,18 @@
       "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000",
       "sha256": "faa96168e168bb6ee614877f011d47c7e165eb8160f8475f17d315ea26371a6b"
     },
+    "hostelling-international-hostels": {
+      "filename": "pin-20270102-13-hostelling-international-hostels.png",
+      "guid": "pin-20270102-13-hostelling-international-hostels",
+      "pubDate": "Sat, 02 Jan 2027 13:00:00 +0000",
+      "sha256": "24e418ee1184f47eaceabd9901544d765bd26322f3546f583a84a63c8370fc31"
+    },
+    "hostelworld-hostels": {
+      "filename": "pin-20270102-14-hostelworld-hostels.png",
+      "guid": "pin-20270102-14-hostelworld-hostels",
+      "pubDate": "Sat, 02 Jan 2027 14:00:00 +0000",
+      "sha256": "f8622928b34420bc0d911dd01c553784282ef5cdc6a65835b1e80008560b8a34"
+    },
     "hotelplanner-hotels": {
       "filename": "pin-20261230-15-hotelplanner-hotels.png",
       "guid": "pin-20261230-15-hotelplanner-hotels",
@@ -569,6 +587,12 @@
       "guid": "kwik-fit-servicing-2026-12-27-v2",
       "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
       "sha256": "2f02d3229519cff369d2793e816f6a3b2f8a103fd6c7d9aa48e01b847a05b554"
+    },
+    "laterooms-hotel-deals": {
+      "filename": "pin-20270102-15-laterooms-hotel-deals.png",
+      "guid": "pin-20270102-15-laterooms-hotel-deals",
+      "pubDate": "Sat, 02 Jan 2027 15:00:00 +0000",
+      "sha256": "eccdb246a5fae8d4f88d2daf7c728cf24ec70dc6720c70f17237272127561c32"
     },
     "lg-uk-televisions": {
       "filename": "pin-20261230-17-lg-uk-televisions.png",
@@ -948,11 +972,119 @@
       "pubDate": "Fri, 01 Jan 2027 22:00:00 +0000",
       "sha256": "49b40eb801f1821a2b6c7d727e0384b99c84cb71ab8acd452e982c800cab4678"
     },
+    "pin-20270102-07-gusto-camp-campsites-and-resorts": {
+      "filename": "pin-20270102-07-gusto-camp-campsites-and-resorts.png",
+      "guid": "pin-20270102-07-gusto-camp-campsites-and-resorts",
+      "pubDate": "Sat, 02 Jan 2027 07:00:00 +0000",
+      "sha256": "b21f06a9f16dbd9ba9cb8bce5bc5eb774945ab80622b3f1ba41bc9ee8a16eb5a"
+    },
+    "pin-20270102-08-tyres-net": {
+      "filename": "pin-20270102-08-tyres-net.png",
+      "guid": "pin-20270102-08-tyres-net",
+      "pubDate": "Sat, 02 Jan 2027 08:00:00 +0000",
+      "sha256": "36825815b4a42ae3158fc4645b5c67d7211424144186d7b0628198bde691ac0e"
+    },
+    "pin-20270102-09-smart-cover-plumbing-insurance": {
+      "filename": "pin-20270102-09-smart-cover-plumbing-insurance.png",
+      "guid": "pin-20270102-09-smart-cover-plumbing-insurance",
+      "pubDate": "Sat, 02 Jan 2027 09:00:00 +0000",
+      "sha256": "859ed12aa412e82d0809c07635c5b817f9e97338cf61d2c403554ea778c12132"
+    },
+    "pin-20270102-10-uk-personal-loan-calculator": {
+      "filename": "pin-20270102-10-uk-personal-loan-calculator.png",
+      "guid": "pin-20270102-10-uk-personal-loan-calculator",
+      "pubDate": "Sat, 02 Jan 2027 10:00:00 +0000",
+      "sha256": "6b48eb551fddd55b326a9f6087d8e06d03eda282796a2731e222c26d354a85e8"
+    },
+    "pin-20270102-11-amazon-childrens-fashion": {
+      "filename": "pin-20270102-11-amazon-childrens-fashion.png",
+      "guid": "pin-20270102-11-amazon-childrens-fashion",
+      "pubDate": "Sat, 02 Jan 2027 11:00:00 +0000",
+      "sha256": "386aba6fb7b9377ce63a1a4e81a57cef3d24e4c9f97a43a2e8617c6cce2f722f"
+    },
+    "pin-20270102-12-hey-broadband": {
+      "filename": "pin-20270102-12-hey-broadband.png",
+      "guid": "pin-20270102-12-hey-broadband",
+      "pubDate": "Sat, 02 Jan 2027 12:00:00 +0000",
+      "sha256": "31c02b1766009fe69080bedd8a9f37c74d2a783220d54e94cea5d3f6f71aa314"
+    },
+    "pin-20270102-13-hostelling-international-hostels": {
+      "filename": "pin-20270102-13-hostelling-international-hostels.png",
+      "guid": "pin-20270102-13-hostelling-international-hostels",
+      "pubDate": "Sat, 02 Jan 2027 13:00:00 +0000",
+      "sha256": "24e418ee1184f47eaceabd9901544d765bd26322f3546f583a84a63c8370fc31"
+    },
+    "pin-20270102-14-hostelworld-hostels": {
+      "filename": "pin-20270102-14-hostelworld-hostels.png",
+      "guid": "pin-20270102-14-hostelworld-hostels",
+      "pubDate": "Sat, 02 Jan 2027 14:00:00 +0000",
+      "sha256": "f8622928b34420bc0d911dd01c553784282ef5cdc6a65835b1e80008560b8a34"
+    },
+    "pin-20270102-15-laterooms-hotel-deals": {
+      "filename": "pin-20270102-15-laterooms-hotel-deals.png",
+      "guid": "pin-20270102-15-laterooms-hotel-deals",
+      "pubDate": "Sat, 02 Jan 2027 15:00:00 +0000",
+      "sha256": "eccdb246a5fae8d4f88d2daf7c728cf24ec70dc6720c70f17237272127561c32"
+    },
+    "pin-20270102-16-saga-travel-insurance-review": {
+      "filename": "pin-20270102-16-saga-travel-insurance-review.png",
+      "guid": "pin-20270102-16-saga-travel-insurance-review",
+      "pubDate": "Sat, 02 Jan 2027 16:00:00 +0000",
+      "sha256": "63c9c35dc712ecaff9bbf485463f8284a4a6fa2fdd250e3cb8295ed4ca4b1f5b"
+    },
+    "pin-20270102-17-samboat-boat-rental": {
+      "filename": "pin-20270102-17-samboat-boat-rental.png",
+      "guid": "pin-20270102-17-samboat-boat-rental",
+      "pubDate": "Sat, 02 Jan 2027 17:00:00 +0000",
+      "sha256": "fc2343ae2aa4e2bcd5e0e72b4d7ef3bb5745face516f443638f4fcf57aa043a8"
+    },
+    "pin-20270102-18-secret-flight-club-cheap-flights": {
+      "filename": "pin-20270102-18-secret-flight-club-cheap-flights.png",
+      "guid": "pin-20270102-18-secret-flight-club-cheap-flights",
+      "pubDate": "Sat, 02 Jan 2027 18:00:00 +0000",
+      "sha256": "4bf599c8ed8df3c903631f7ea2e00b3b961499eebdea846cf291ab8094aee7ff"
+    },
+    "pin-20270102-19-st-christophers-inns-hostels": {
+      "filename": "pin-20270102-19-st-christophers-inns-hostels.png",
+      "guid": "pin-20270102-19-st-christophers-inns-hostels",
+      "pubDate": "Sat, 02 Jan 2027 19:00:00 +0000",
+      "sha256": "162aea569f17c40a4556f9f701e9c0b10092487d36d9c86ad83d182781252290"
+    },
+    "pin-20270102-20-trip-com-global-hotel-deals": {
+      "filename": "pin-20270102-20-trip-com-global-hotel-deals.png",
+      "guid": "pin-20270102-20-trip-com-global-hotel-deals",
+      "pubDate": "Sat, 02 Jan 2027 20:00:00 +0000",
+      "sha256": "1abf89f5eb342f004d3a70c9b33bc56fed11093ac49f4a9bf9dc6e4fe027e07b"
+    },
+    "pin-20270102-21-voyager-travel-insurance-review": {
+      "filename": "pin-20270102-21-voyager-travel-insurance-review.png",
+      "guid": "pin-20270102-21-voyager-travel-insurance-review",
+      "pubDate": "Sat, 02 Jan 2027 21:00:00 +0000",
+      "sha256": "c5c875176d6909cca95f8d553e53ed2a65f42e1c428230a41f82af1d1e5dce03"
+    },
+    "pin-20270102-22-hotelplanner-hotels": {
+      "filename": "pin-20270102-22-hotelplanner-hotels.png",
+      "guid": "pin-20270102-22-hotelplanner-hotels",
+      "pubDate": "Sat, 02 Jan 2027 22:00:00 +0000",
+      "sha256": "694f81273ec2f4d5280c2d6cc92798964d2c90de1a6ccf58eae03842f497f69a"
+    },
     "purple-parking-airport-parking": {
       "filename": "pin-20261230-22-purple-parking-airport-parking.png",
       "guid": "pin-20261230-22-purple-parking-airport-parking",
       "pubDate": "Wed, 30 Dec 2026 22:00:00 +0000",
       "sha256": "9076389fa6769f9ac2a9047b130cf318065384964d592cd3eacc8025b5b955f3"
+    },
+    "saga-travel-insurance-review": {
+      "filename": "pin-20270102-16-saga-travel-insurance-review.png",
+      "guid": "pin-20270102-16-saga-travel-insurance-review",
+      "pubDate": "Sat, 02 Jan 2027 16:00:00 +0000",
+      "sha256": "63c9c35dc712ecaff9bbf485463f8284a4a6fa2fdd250e3cb8295ed4ca4b1f5b"
+    },
+    "samboat-boat-rental": {
+      "filename": "pin-20270102-17-samboat-boat-rental.png",
+      "guid": "pin-20270102-17-samboat-boat-rental",
+      "pubDate": "Sat, 02 Jan 2027 17:00:00 +0000",
+      "sha256": "fc2343ae2aa4e2bcd5e0e72b4d7ef3bb5745face516f443638f4fcf57aa043a8"
     },
     "santander-personal-loan": {
       "filename": "santander-personal-loan.png",
@@ -960,11 +1092,23 @@
       "pubDate": "Thu, 24 Dec 2026 01:00:00 GMT",
       "sha256": "f467aa1aa5799ef9300f49e67d4dfc8aabffcf8b3645eea196fcbd9342343f35"
     },
+    "secret-flight-club-cheap-flights": {
+      "filename": "pin-20270102-18-secret-flight-club-cheap-flights.png",
+      "guid": "pin-20270102-18-secret-flight-club-cheap-flights",
+      "pubDate": "Sat, 02 Jan 2027 18:00:00 +0000",
+      "sha256": "4bf599c8ed8df3c903631f7ea2e00b3b961499eebdea846cf291ab8094aee7ff"
+    },
     "smart-cover-plumbing-insurance": {
       "filename": "pin-20261230-10-smart-cover-plumbing-insurance.png",
       "guid": "pin-20261230-10-smart-cover-plumbing-insurance",
       "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000",
       "sha256": "f9b6ba453d4cb30f0a8fc010fb9a3a46ea8ecafb4501e79f229400a9aad7bf94"
+    },
+    "st-christophers-inns-hostels": {
+      "filename": "pin-20270102-19-st-christophers-inns-hostels.png",
+      "guid": "pin-20270102-19-st-christophers-inns-hostels",
+      "pubDate": "Sat, 02 Jan 2027 19:00:00 +0000",
+      "sha256": "162aea569f17c40a4556f9f701e9c0b10092487d36d9c86ad83d182781252290"
     },
     "start-rescue-breakdown-insurance-review": {
       "filename": "start-rescue-breakdown-insurance-review.png",
@@ -990,6 +1134,18 @@
       "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
       "sha256": "83c29395dfc9ac48ee3e0e51bef5d0d566e21fa5797e66a235365b375896d9d3"
     },
+    "trip-com-global-hotel-deals": {
+      "filename": "pin-20270102-20-trip-com-global-hotel-deals.png",
+      "guid": "pin-20270102-20-trip-com-global-hotel-deals",
+      "pubDate": "Sat, 02 Jan 2027 20:00:00 +0000",
+      "sha256": "1abf89f5eb342f004d3a70c9b33bc56fed11093ac49f4a9bf9dc6e4fe027e07b"
+    },
+    "tyres-net": {
+      "filename": "pin-20270102-08-tyres-net.png",
+      "guid": "pin-20270102-08-tyres-net",
+      "pubDate": "Sat, 02 Jan 2027 08:00:00 +0000",
+      "sha256": "36825815b4a42ae3158fc4645b5c67d7211424144186d7b0628198bde691ac0e"
+    },
     "uk-balance-transfer-calculator": {
       "filename": "uk-balance-transfer-calculator.png",
       "guid": "uk-balance-transfer-calculator",
@@ -1001,6 +1157,12 @@
       "guid": "pin-20261230-11-uk-personal-loan-calculator",
       "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
       "sha256": "6ae6ff1b0ff699eb560870d32738561c00b046266f311419c76d24bcd7191865"
+    },
+    "voyager-travel-insurance-review": {
+      "filename": "pin-20270102-21-voyager-travel-insurance-review.png",
+      "guid": "pin-20270102-21-voyager-travel-insurance-review",
+      "pubDate": "Sat, 02 Jan 2027 21:00:00 +0000",
+      "sha256": "c5c875176d6909cca95f8d553e53ed2a65f42e1c428230a41f82af1d1e5dce03"
     }
   }
 }
