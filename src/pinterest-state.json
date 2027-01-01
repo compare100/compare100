@@ -36,6 +36,12 @@
       "pubDate": "Wed, 30 Dec 2026 08:00:00 +0000",
       "sha256": "e90d3b87e1cbb832dc0b6bbeb6099101d71ded1cfdd0242686ed925fb86fb213"
     },
+    "airport-parking-2027-01-01-v1": {
+      "filename": "airport-parking-2027-01-01-v1.png",
+      "guid": "airport-parking-2027-01-01-v1",
+      "pubDate": "Fri, 01 Jan 2027 18:21:37 +0000",
+      "sha256": "f5605be4eb4870fc350bdf397f127a1f09a4ed611a1d3a8b8051b55859cb520e"
+    },
     "aldermore-savings-account": {
       "filename": "aldermore-savings-account.png",
       "guid": "aldermore-savings-account",
