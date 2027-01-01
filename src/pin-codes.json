@@ -3,7 +3,7 @@
     "start": 711000,
     "end": 719999
   },
-  "next": 711063,
+  "next": 711079,
   "assigned": {
     "pin-20261230-07-admiral-car-insurance-review": {
       "code": "711000",
@@ -319,6 +319,86 @@
       "code": "711062",
       "slug": "game-over-bean-bags",
       "when": "2027-01-01T22:00:00+00:00"
+    },
+    "pin-20270102-07-gusto-camp-campsites-and-resorts": {
+      "code": "711063",
+      "slug": "gusto-camp-campsites-and-resorts",
+      "when": "2027-01-02T07:00:00+00:00"
+    },
+    "pin-20270102-08-tyres-net": {
+      "code": "711064",
+      "slug": "tyres-net",
+      "when": "2027-01-02T08:00:00+00:00"
+    },
+    "pin-20270102-09-smart-cover-plumbing-insurance": {
+      "code": "711065",
+      "slug": "smart-cover-plumbing-insurance",
+      "when": "2027-01-02T09:00:00+00:00"
+    },
+    "pin-20270102-10-uk-personal-loan-calculator": {
+      "code": "711066",
+      "slug": "uk-personal-loan-calculator",
+      "when": "2027-01-02T10:00:00+00:00"
+    },
+    "pin-20270102-11-amazon-childrens-fashion": {
+      "code": "711067",
+      "slug": "amazon-childrens-fashion",
+      "when": "2027-01-02T11:00:00+00:00"
+    },
+    "pin-20270102-12-hey-broadband": {
+      "code": "711068",
+      "slug": "hey-broadband",
+      "when": "2027-01-02T12:00:00+00:00"
+    },
+    "pin-20270102-13-hostelling-international-hostels": {
+      "code": "711069",
+      "slug": "hostelling-international-hostels",
+      "when": "2027-01-02T13:00:00+00:00"
+    },
+    "pin-20270102-14-hostelworld-hostels": {
+      "code": "711070",
+      "slug": "hostelworld-hostels",
+      "when": "2027-01-02T14:00:00+00:00"
+    },
+    "pin-20270102-15-laterooms-hotel-deals": {
+      "code": "711071",
+      "slug": "laterooms-hotel-deals",
+      "when": "2027-01-02T15:00:00+00:00"
+    },
+    "pin-20270102-16-saga-travel-insurance-review": {
+      "code": "711072",
+      "slug": "saga-travel-insurance-review",
+      "when": "2027-01-02T16:00:00+00:00"
+    },
+    "pin-20270102-17-samboat-boat-rental": {
+      "code": "711073",
+      "slug": "samboat-boat-rental",
+      "when": "2027-01-02T17:00:00+00:00"
+    },
+    "pin-20270102-18-secret-flight-club-cheap-flights": {
+      "code": "711074",
+      "slug": "secret-flight-club-cheap-flights",
+      "when": "2027-01-02T18:00:00+00:00"
+    },
+    "pin-20270102-19-st-christophers-inns-hostels": {
+      "code": "711075",
+      "slug": "st-christophers-inns-hostels",
+      "when": "2027-01-02T19:00:00+00:00"
+    },
+    "pin-20270102-20-trip-com-global-hotel-deals": {
+      "code": "711076",
+      "slug": "trip-com-global-hotel-deals",
+      "when": "2027-01-02T20:00:00+00:00"
+    },
+    "pin-20270102-21-voyager-travel-insurance-review": {
+      "code": "711077",
+      "slug": "voyager-travel-insurance-review",
+      "when": "2027-01-02T21:00:00+00:00"
+    },
+    "pin-20270102-22-hotelplanner-hotels": {
+      "code": "711078",
+      "slug": "hotelplanner-hotels",
+      "when": "2027-01-02T22:00:00+00:00"
     }
   }
 }
