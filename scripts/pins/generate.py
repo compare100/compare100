@@ -47,6 +47,7 @@ KEEP_EXISTING_GUIDS = {
     "admiral-car-insurance-2026-12-26-v2",
     "admiral-car-insurance-review",
     "aldermore-savings-account",
+    "airport-parking-2027-01-01-v1",
 }
 
 KNOCK = re.compile(
