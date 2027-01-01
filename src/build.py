@@ -4921,6 +4921,24 @@ NEUTRAL_TOP_TRAVEL = {
 }
 
 
+# Dated airport parking quotes from 30 Dec 2026 for the 1 Jan 2027 Short.
+TRAVEL_PARKING_QUOTES = (
+    '<section class="nftop" id="january-airport-parking-quotes" aria-labelledby="january-airport-parking-heading">'
+    '<h2 id="january-airport-parking-heading" style="margin:0 0 7px;font-size:20px;line-height:1.3">January airport parking quotes</h2>'
+    '<table class="nfc"><thead><tr><th>Airport and parking</th><th>Quoted price</th></tr></thead><tbody>'
+    '<tr><td><strong>Gatwick: Purple Parking</strong><span class="nfs">Saver fare</span></td><td class="nfp">From &pound;42.48</td></tr>'
+    '<tr><td><strong>Gatwick: Park and Go</strong><span class="nfs">Cophall Park and Ride, no extra fee</span></td><td class="nfp">&pound;48.96 total</td></tr>'
+    '<tr><td><strong>Heathrow: Park and Go</strong><span class="nfs">OnPark meet and greet</span></td><td class="nfp">&pound;75.00 total</td></tr>'
+    '</tbody></table>'
+    '<p class="nfv">Drop-off on Saturday 16 January 2027 at 10:00 and pick-up on Sunday 24 January 2027 at 18:00.</p>'
+    '<p class="nfv">Some Gatwick meet and greet deals add a &pound;7 exit fee on return, and Saver fares cannot usually be changed, so check the full total before you pay.</p>'
+    '<a class="nfcta" style="margin-top:8px" href="https://www.awin1.com/cread.php?s=2261341&v=12028&q=348197&r=1384599" rel="sponsored nofollow noopener" target="_blank" data-partner="purple-parking-airport-parking">Check Purple Parking prices</a>'
+    '<a class="nfcta" style="margin-top:8px" href="https://assets.ikhnaie.link/click.html?wglinkid=151372&wgcampaignid=122991" rel="sponsored nofollow noopener" target="_blank" data-partner="park-and-go-airport-parking">Check Park and Go prices</a>'
+    '<p class="nfad">Quotes checked 30 December 2026 for 16 to 24 January 2027; prices change, check your own dates.</p>'
+    '<p class="nfad">Ad: we may earn a commission if you buy through this link, at no extra cost to you.</p>'
+    '</section>'
+)
+
 # ---- Static indexable deal blocks for mobile & broadband category hubs (28 Dec 2026).
 # Renders deduplicated top deals as real static HTML so Google sees them without JS,
 # with progressive-enhancement filters loading /data/mobile-deals.json on mobile hubs.
@@ -5919,6 +5937,9 @@ for parent in TOP:
         ]}
     if parent in NEUTRAL_TOP_TRAVEL:
         body = body.replace('<main>', '<main>' + NEUTRAL_TOP_TRAVEL[parent], 1)
+    if parent == 'travel':
+        _travel_intro = '<div class="hub-intro">Browse every travel category on Compare100 and compare UK providers side by side.</div>'
+        body = body.replace(_travel_intro, _travel_intro + TRAVEL_PARKING_QUOTES, 1)
     n = write(_su, shell(_title, _desc, _su, body, _schema))
     _lm = max((x['modified'] for c in children[parent] for x in bycat.get(c, [])),
               default=datetime.now().strftime('%Y-%m-%d'))
