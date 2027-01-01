@@ -1224,12 +1224,78 @@ navigator.sendBeacon('/_v', new Blob([JSON.stringify({path:location.pathname,ref
 # field below is one Google lists as recommended, and we genuinely have all of
 # them. Breadcrumbs and FAQs are unaffected and still emitted.
 
+# Social cards used to reuse the HTML title and meta description. On 1 January
+# 2027 a LinkedIn comment linking to /hey-broadband/ unfurled as
+# "Hey! Broadband: £23 full fibre with matching upload speed", which names the
+# retailer beside the price. Readers then search for the retailer and skip
+# Compare100.com. Search titles, meta descriptions, visible copy, schema and
+# the Pinterest feed still use the page's own wording. Only Open Graph and
+# Twitter tags on retailer and provider review pages use the comparison copy
+# below, including pages added later by this build.
+_SOCIAL_CAT_FIX = {
+    "ISA's": 'ISA accounts',
+    "Over 50's Insurance": 'Over 50s Insurance',
+    "Landlord's Insurance": 'Landlord Insurance',
+}
+_SOCIAL_DESC = {
+    'insurance': 'Compare UK {cat} side by side on Compare100.com. Check cover, exclusions and published terms before you buy.',
+    'money': 'Compare UK {cat} side by side on Compare100.com. Check rates, fees and eligibility before you apply.',
+    'travel': 'Compare UK {cat} side by side on Compare100.com. Check what is included and what to look at before you book.',
+    'mobile-phones': 'Compare UK {cat} deals side by side on Compare100.com. Check data, contract length and the small print before you switch.',
+    'utilities': 'Compare UK {cat} providers side by side on Compare100.com. Check tariffs, contract length and exit fees before you switch.',
+    'motoring': 'Compare UK {cat} side by side on Compare100.com. Check what is included and the terms before you buy.',
+    'shopping': 'Compare UK {cat} retailers side by side on Compare100.com. Check delivery, returns and the published terms before you order.',
+}
+_SOCIAL_KEEP_CASE = {'ISA', 'ISAs', 'SIM', 'HPI', 'UK'}
+
+def social_category_label(pc, parent):
+    raw = (catname.get(pc) or NAVNAME.get(parent) or 'providers').strip()
+    raw = _SOCIAL_CAT_FIX.get(raw, raw).replace('&', 'and')
+    raw = re.sub(r'\s+', ' ', raw).strip()
+    # "UK Boating Holidays" already carries the country, so "Compare UK UK ..."
+    # would be the title otherwise.
+    if raw.lower().startswith('uk '):
+        raw = raw[3:].strip()
+    return raw
+
+def retailer_social_page(p):
+    """True for retailer and provider review posts, including future ones.
+
+    Calculators and editorial guides keep their own social tags. A rewritten
+    page with no pros and no verdict is treated as editorial. Unrewritten
+    posts stay in the retailer set, because those leftovers are still
+    provider pages.
+    """
+    slug = p.get('slug') or ''
+    if 'calculator' in slug:
+        return False
+    rw = REWRITTEN.get(slug)
+    if rw is not None and not rw.get('pros') and not (rw.get('verdict') or '').strip():
+        return False
+    return True
+
+def social_category_phrase(pc, parent):
+    words = []
+    for word in social_category_label(pc, parent).split():
+        words.append(word if word in _SOCIAL_KEEP_CASE else word.lower())
+    return ' '.join(words)
+
+def social_preview_copy(pc, parent):
+    cat = social_category_label(pc, parent)
+    title = f'Compare UK {cat} | Compare100.com'
+    tmpl = _SOCIAL_DESC.get(parent) or (
+        'Compare UK {cat} providers side by side on Compare100.com. '
+        'Check the published terms before you choose.')
+    return title, tmpl.format(cat=social_category_phrase(pc, parent))
+
 def shell(title, desc, canonical, body, schema=None, extra_head='',
           robots='index,follow,max-image-preview:large', share=None, og_type='website',
-          trim_title=True):
+          trim_title=True, og_title=None, og_desc=None):
     # trim_title is off only for How we compare (76 characters). fit_title would
     # cut that title at a separator and drop the half that earns the click.
     title = fit_title(title) if trim_title else (title or '').strip()
+    social_title = (og_title if og_title is not None else title) or title
+    social_desc = (og_desc if og_desc is not None else desc) or desc
     # A page with its own logo shares better than a generic card, but the platforms
     # crop to 1.91:1 and a 120px logo looks like a smudge. Only use a page image
     # where we know it is a real asset; otherwise fall back to the branded card.
@@ -1244,15 +1310,16 @@ def shell(title, desc, canonical, body, schema=None, extra_head='',
 <link rel="apple-touch-icon" sizes="180x180" href="{ICONS}/icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="{THEME}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
+<meta property="og:title" content="{esc(social_title)}"><meta property="og:description" content="{esc(social_desc)}">
 <meta property="og:url" content="{SITE}{canonical}"><meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Compare100"><meta property="og:locale" content="en_GB">
 <meta property="og:image" content="{SITE}{og_image}">
 <meta property="og:image:width" content="{og_w}"><meta property="og:image:height" content="{og_h}">
-<meta property="og:image:alt" content="{esc(title)}">
+<meta property="og:image:alt" content="{esc(social_title)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:title" content="{esc(social_title)}"><meta name="twitter:description" content="{esc(social_desc)}">
 <meta name="twitter:image" content="{SITE}{og_image}">
+<meta name="twitter:image:alt" content="{esc(social_title)}">
 <meta name="robots" content="{robots}">
 <style>{CSS}</style>{extra_head}{s}{GA}{CLARITY}{ADSENSE}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/"><img src="/wp-content/uploads/2025/08/Logo-450x82-1.webp" alt="Compare100.com" width="225" height="41"></a></div></header>
@@ -4515,11 +4582,15 @@ for p in posts:
     _pub = p.get('status', 'publish') == 'publish'
     _robots = ('noindex,follow' if p['slug'] in NOINDEX_SLUGS
                else ('index,follow,max-image-preview:large' if _pub else 'noindex,nofollow'))
+    _og_title = _og_desc = None
+    if retailer_social_page(p):
+        _og_title, _og_desc = social_preview_copy(pc, parent)
     n = write(f'/{p["slug"]}/', shell(p['seo_title'] or f'{p["title"]} | Compare100',
                                       p['seo_desc'] or f'Compare {p["title"]} with Compare100.',
                                       f'/{p["slug"]}/', main, schema,
                                       robots=_robots,
-                                      trim_title=(p['slug'] != 'uk-personal-loan-calculator')))
+                                      trim_title=(p['slug'] != 'uk-personal-loan-calculator'),
+                                      og_title=_og_title, og_desc=_og_desc))
     if _pub and p['slug'] not in NOINDEX_SLUGS:
         urls.append((f'/{p["slug"]}/', p['modified']))
     sizes.append(n)
