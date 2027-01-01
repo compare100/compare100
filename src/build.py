@@ -421,7 +421,25 @@ for _s, _rw in sorted(REWRITTEN.items()):
         _content, sort_keys=True, ensure_ascii=False, separators=(',', ':')
     ).encode('utf-8')).hexdigest()
     _previous = _previous_dates.get(_s)
-    if _previous and _previous.get('hash') == _digest:
+    # The 2027 rollover changed only these two headline years. Keep their
+    # existing content dates unless any other substantive content changes.
+    _rollover_titles = {
+        'audi-new-cars': (
+            'Audi New Cars Review 2027: Prices, Tax and Warranty Limits',
+            'Audi New Cars Review 2026: Prices, Tax and Warranty Limits'),
+        'mercedes-benz-new-cars': (
+            'Mercedes-Benz New Cars Review: What the Range Costs in 2027',
+            'Mercedes-Benz New Cars Review: What the Range Costs in 2026'),
+    }
+    _rollover_match = False
+    if (_previous and _previous.get('hash') != _digest and _s in _rollover_titles
+            and _content['title'] == _rollover_titles[_s][0]):
+        _prior_content = dict(_content, title=_rollover_titles[_s][1])
+        _prior_digest = hashlib.sha256(json.dumps(
+            _prior_content, sort_keys=True, ensure_ascii=False, separators=(',', ':')
+        ).encode('utf-8')).hexdigest()
+        _rollover_match = _previous.get('hash') == _prior_digest
+    if _previous and (_previous.get('hash') == _digest or _rollover_match):
         _content_dates[_s] = _previous
     else:
         _content_dates[_s] = {'hash': _digest, 'modified': _today}
