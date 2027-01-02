@@ -4806,18 +4806,18 @@ HUB_META = {
         'Cover, exclusions, excess and price side by side, before you get quotes.',
     ),
     '/category/insurance/uk-motorbike-insurance-providers/': (
-        'Compare UK Motorbike Insurance: 5 Providers Side by Side',
-        'Compare motorbike insurance from Admiral, Performance Direct, Quotezone and 2 more '
-        'UK providers. Cover and price side by side, before you buy.',
+        'Compare UK Motorbike Insurance: Admiral, AA and 3 More',
+        'Compare UK motorbike insurance from Admiral, Performance Direct, Quotezone, the AA '
+        'and Wicked Quotes. Cover levels, multi-bike options and fees side by side.',
     ),
     '/category/insurance/uk-life-insurance-deals/': (
         'Compare Life Insurance: 5 UK Providers | Compare100',
         None,
     ),
     '/compare-uk-utility-deals/': (
-        'Compare UK Energy and Broadband Deals: 34 Providers',
-        'Compare UK energy tariffs, dual fuel, gas, electricity and broadband from 34 '
-        'providers side by side. Find the right deal before you switch.',
+        'Compare UK Energy Tariffs and Broadband Deals: 34 Providers',
+        'Compare UK energy tariffs for dual fuel, gas and electricity, plus broadband and '
+        'satellite internet, from 34 providers. Check unit rates and standing charges.',
     ),
     '/category/insurance/uk-travel-insurance-providers/': (
         'Compare UK Travel Insurance: 7 Providers Side by Side',
