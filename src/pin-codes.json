@@ -3,7 +3,7 @@
     "start": 711000,
     "end": 719999
   },
-  "next": 711079,
+  "next": 711092,
   "assigned": {
     "pin-20261230-07-admiral-car-insurance-review": {
       "code": "711000",
@@ -399,6 +399,71 @@
       "code": "711078",
       "slug": "hotelplanner-hotels",
       "when": "2027-01-02T22:00:00+00:00"
+    },
+    "pin-20270103-07-home-emergency-assist-plumbing-insurance": {
+      "code": "711079",
+      "slug": "home-emergency-assist-plumbing-insurance",
+      "when": "2027-01-03T07:00:00+00:00"
+    },
+    "pin-20270103-08-amazon-fitness-wearables": {
+      "code": "711080",
+      "slug": "amazon-fitness-wearables",
+      "when": "2027-01-03T08:00:00+00:00"
+    },
+    "pin-20270103-09-lg-uk-televisions": {
+      "code": "711081",
+      "slug": "lg-uk-televisions",
+      "when": "2027-01-03T09:00:00+00:00"
+    },
+    "pin-20270103-10-luxury-escapes-exclusive-hotel-deals": {
+      "code": "711082",
+      "slug": "luxury-escapes-exclusive-hotel-deals",
+      "when": "2027-01-03T10:00:00+00:00"
+    },
+    "pin-20270103-11-aldermore-savings-account": {
+      "code": "711083",
+      "slug": "aldermore-savings-account",
+      "when": "2027-01-03T11:00:00+00:00"
+    },
+    "pin-20270103-12-compare-uk-mobile-deals": {
+      "code": "711084",
+      "slug": "compare-uk-mobile-deals",
+      "when": "2027-01-03T12:00:00+00:00"
+    },
+    "pin-20270103-13-trainline-train-tickets": {
+      "code": "711085",
+      "slug": "trainline-train-tickets",
+      "when": "2027-01-03T13:00:00+00:00"
+    },
+    "pin-20270103-14-mymoneycomparison-breakdown-insurance-review": {
+      "code": "711086",
+      "slug": "mymoneycomparison-breakdown-insurance-review",
+      "when": "2027-01-03T14:00:00+00:00"
+    },
+    "pin-20270103-15-online-car-parts-uk-vehicle-parts": {
+      "code": "711087",
+      "slug": "online-car-parts-uk-vehicle-parts",
+      "when": "2027-01-03T15:00:00+00:00"
+    },
+    "pin-20270103-16-park-and-go-airport-parking": {
+      "code": "711088",
+      "slug": "park-and-go-airport-parking",
+      "when": "2027-01-03T16:00:00+00:00"
+    },
+    "pin-20270103-17-purple-parking-airport-parking": {
+      "code": "711089",
+      "slug": "purple-parking-airport-parking",
+      "when": "2027-01-03T17:00:00+00:00"
+    },
+    "pin-20270103-18-amazon-smart-things": {
+      "code": "711090",
+      "slug": "amazon-smart-things",
+      "when": "2027-01-03T18:00:00+00:00"
+    },
+    "pin-20270103-22-autodoc-vehicle-parts": {
+      "code": "711091",
+      "slug": "autodoc-vehicle-parts",
+      "when": "2027-01-03T22:00:00+00:00"
     }
   }
 }
